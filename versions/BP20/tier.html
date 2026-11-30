@@ -94,10 +94,24 @@ th.num{text-align:right;font-variant-numeric:tabular-nums}
   .header{padding:28px 18px 24px}
   .container{padding:14px 12px 40px}
 }
+  .top-toggle { display: none; }
+  @media (max-width: 768px) {
+    .top-toggle {
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      width: 100%; margin: 0 0 10px; padding: 11px 14px;
+      background: #1b2233; color: #e6edf7; border: 1px solid #2c3a52;
+      border-radius: 10px; font-size: 14px; cursor: pointer;
+    }
+    .top-toggle:active { background: #243049; }
+    #top-panel.collapsed { display: none; }
+    #top-panel .header h1 { font-size: 20px; line-height: 1.35; }
+  }
 </style>
 </head>
 <body>
 <div class="container">
+  <button type="button" id="top-toggle" class="top-toggle" aria-expanded="true">☰ 收起顶部</button>
+  <div id="top-panel">
   <div class="header">
     <h1>BP20 卡组梯度表</h1>
     <div class="subtitle">数据来源 bushi-navi.com · decklog</div>
@@ -113,6 +127,23 @@ th.num{text-align:right;font-variant-numeric:tabular-nums}
       <div class="label">有卡表的卡组总数（另有 35 种类型上位数不足未列入）</div>
     </div>
   </div>
+  </div><!-- /top-panel -->
+  <script>
+  (function () {
+    var btn = document.getElementById('top-toggle');
+    var panel = document.getElementById('top-panel');
+    if (!btn || !panel) return;
+    function render(collapsed) {
+      panel.classList.toggle('collapsed', collapsed);
+      btn.textContent = collapsed ? '☰ 展开顶部' : '☰ 收起顶部';
+      btn.setAttribute('aria-expanded', String(!collapsed));
+    }
+    render(window.matchMedia('(max-width: 768px)').matches);
+    btn.addEventListener('click', function () {
+      render(!panel.classList.contains('collapsed'));
+    });
+  })();
+  </script>
 
   <div class="section">
     <h2>梯度分层</h2>

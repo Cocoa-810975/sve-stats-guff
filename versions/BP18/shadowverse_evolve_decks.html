@@ -114,6 +114,8 @@
 </head>
 <body>
 <div class="container">
+  <button type="button" id="top-toggle" class="top-toggle" aria-expanded="true">☰ 收起顶部</button>
+  <div id="top-panel">
   <div class="header">
     <h1>Shadowverse EVOLVE BP18 大会卡组统计</h1>
     <div class="subtitle">数据来源: bushi-navi.com | 查询版本: BP18 | 时间范围: 2025年11月21日-2026年1月29日（含首尾日期）</div>
@@ -136,6 +138,24 @@
     <button type="button" id="expand-all">展开全部职业</button>
     <button type="button" id="collapse-all">收起全部职业</button>
   </div>
+  </div><!-- /top-panel -->
+  <script>
+  (function () {
+    var btn = document.getElementById('top-toggle');
+    var panel = document.getElementById('top-panel');
+    if (!btn || !panel) return;
+    function render(collapsed) {
+      panel.classList.toggle('collapsed', collapsed);
+      btn.textContent = collapsed ? '☰ 展开顶部' : '☰ 收起顶部';
+      btn.setAttribute('aria-expanded', String(!collapsed));
+    }
+    // 手机上默认收起，桌面端保持展开
+    render(window.matchMedia('(max-width: 768px)').matches);
+    btn.addEventListener('click', function () {
+      render(!panel.classList.contains('collapsed'));
+    });
+  })();
+  </script>
   <div class="section" id="pie-charts">
     <h2>职业分布饼图</h2>
     <div class="chart-grid">
