@@ -103,7 +103,14 @@ th.num{text-align:right;font-variant-numeric:tabular-nums}
       border-radius: 10px; font-size: 14px; cursor: pointer;
     }
     .top-toggle:active { background: #243049; }
-    #top-panel.collapsed { display: none; }
+    /* 收起时保留大标题，只隐藏占地方的几块 */
+    #top-panel.collapsed .subtitle,
+    #top-panel.collapsed .tier-entry,
+    #top-panel.collapsed .scope-panel,
+    #top-panel.collapsed .summary-grid,
+    #top-panel.collapsed .nav,
+    #top-panel.collapsed .toolbar { display: none; }
+    #top-panel.collapsed .header { margin-bottom: 6px; }
     #top-panel .header h1 { font-size: 20px; line-height: 1.35; }
   }
 </style>
