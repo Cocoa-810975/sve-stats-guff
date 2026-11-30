@@ -66,11 +66,29 @@
       table { font-size: 11px; }
       th, td { padding: 6px 8px; }
     }
+
+  .top-toggle { display: none; }
+  @media (max-width: 768px) {
+    .top-toggle {
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      width: 100%; margin: 0 0 10px; padding: 11px 14px;
+      background: #1b2233; color: #e6edf7; border: 1px solid #2c3a52;
+      border-radius: 10px; font-size: 14px; cursor: pointer;
+    }
+    .top-toggle:active { background: #243049; }
+    #top-panel.collapsed .subtitle,
+    #top-panel.collapsed .selector-wrap,
+    #top-panel.collapsed .stat-row,
+    #top-panel.collapsed .stats-grid,
+    #top-panel.collapsed .mode-bar,
+    #top-panel.collapsed .legend { display: none; }
+  }
   </style>
 </head>
 <body>
   <div class="container">
-    
+    <button type="button" id="top-toggle" class="top-toggle" aria-expanded="true">☰ 收起顶部</button>
+    <div id="top-panel">
     <h1>Shadowverse EVOLVE 双职业大会卡组统计</h1>
     <div class="subtitle">数据来源: bushi-navi.com | 格式: 双职业 | 时间范围: 2026年9月起 | 更新日期: 2026/11/30</div>
 
@@ -80,6 +98,15 @@
       <div class="stat-card"><div class="num">445</div><div class="label">参赛总人次</div></div>
       <div class="stat-card"><div class="num">11</div><div class="label">职业组合数</div></div>
     </div>
+    </div><!-- /top-panel -->
+<script>
+(function(){var b=document.getElementById('top-toggle'),p=document.getElementById('top-panel');
+if(!b||!p)return;function r(c){p.classList.toggle('collapsed',c);
+b.textContent=c?'☰ 展开顶部':'☰ 收起顶部';
+b.setAttribute('aria-expanded',String(!c));}
+r(window.matchMedia('(max-width: 768px)').matches);
+b.addEventListener('click',function(){r(!p.classList.contains('collapsed'));});})();
+</script>
 
     <div class="section">
       <h2>职业组合分布</h2>

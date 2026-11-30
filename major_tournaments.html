@@ -45,10 +45,29 @@
       .selector-wrap select { min-width: 100%; }
       .deck-table { font-size: 12px; min-width: 600px; }
     }
+
+  .top-toggle { display: none; }
+  @media (max-width: 768px) {
+    .top-toggle {
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      width: 100%; margin: 0 0 10px; padding: 11px 14px;
+      background: #1b2233; color: #e6edf7; border: 1px solid #2c3a52;
+      border-radius: 10px; font-size: 14px; cursor: pointer;
+    }
+    .top-toggle:active { background: #243049; }
+    #top-panel.collapsed .subtitle,
+    #top-panel.collapsed .selector-wrap,
+    #top-panel.collapsed .stat-row,
+    #top-panel.collapsed .stats-grid,
+    #top-panel.collapsed .mode-bar,
+    #top-panel.collapsed .legend { display: none; }
+  }
   </style>
 </head>
 <body>
   <div class="container">
+    <button type="button" id="top-toggle" class="top-toggle" aria-expanded="true">☰ 收起顶部</button>
+    <div id="top-panel">
     <div class="header">
       
       <h1>🏆 大赛卡组统计（100人以上）</h1>
@@ -59,6 +78,15 @@
       </div>
       <div class="stat-row" id="stat-row"></div>
     </div>
+    </div><!-- /top-panel -->
+<script>
+(function(){var b=document.getElementById('top-toggle'),p=document.getElementById('top-panel');
+if(!b||!p)return;function r(c){p.classList.toggle('collapsed',c);
+b.textContent=c?'☰ 展开顶部':'☰ 收起顶部';
+b.setAttribute('aria-expanded',String(!c));}
+r(window.matchMedia('(max-width: 768px)').matches);
+b.addEventListener('click',function(){r(!p.classList.contains('collapsed'));});})();
+</script>
 
     <div class="section">
       <h2>职业分布（上位）</h2>
