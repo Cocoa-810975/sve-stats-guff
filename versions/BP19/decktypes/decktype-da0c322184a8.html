@@ -100,21 +100,6 @@
     .card-modal .card-effect-loading { font-size: 12px; color: #8899aa; margin-top: 12px; }
     .card-zoomable { cursor: pointer; transition: transform 0.15s ease; }
     .card-zoomable:hover { transform: scale(1.05); }
-
-  /* 顶部折叠：只在手机上出现，默认收起，给正文让出空间 */
-  .top-toggle { display: none; }
-  @media (max-width: 768px) {
-    .top-toggle {
-      display: flex; align-items: center; justify-content: center; gap: 6px;
-      width: 100%; margin: 0 0 10px; padding: 11px 14px;
-      background: #1b2233; color: #e6edf7; border: 1px solid #2c3a52;
-      border-radius: 10px; font-size: 14px; cursor: pointer;
-    }
-    .top-toggle:active { background: #243049; }
-    #top-panel.collapsed { display: none; }
-    #top-panel .header h1 { font-size: 20px; line-height: 1.35; }
-    #top-panel .header .subtitle { font-size: 12px; }
-  }
   </style>
 </head>
 <body>
