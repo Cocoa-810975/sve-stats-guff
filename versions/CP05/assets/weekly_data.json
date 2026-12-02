@@ -2,14 +2,14 @@
   {
     "key": "total",
     "label": "总数据",
-    "event_count": 27,
-    "deck_count": 180,
-    "top8_count": 180,
-    "top1_count": 29,
+    "event_count": 31,
+    "deck_count": 208,
+    "top8_count": 208,
+    "top1_count": 33,
     "class_distribution": [
       {
         "name": "🐲 碧蓝幻想",
-        "value": 109,
+        "value": 130,
         "itemStyle": {
           "color": "#3f8fd1"
         },
@@ -17,7 +17,7 @@
       },
       {
         "name": "🐉 龙族",
-        "value": 19,
+        "value": 20,
         "itemStyle": {
           "color": "#e67e22"
         },
@@ -25,7 +25,7 @@
       },
       {
         "name": "⚔️ 皇家护卫",
-        "value": 17,
+        "value": 19,
         "itemStyle": {
           "color": "#3498db"
         },
@@ -33,7 +33,7 @@
       },
       {
         "name": "⛪ 主教",
-        "value": 11,
+        "value": 13,
         "itemStyle": {
           "color": "#f1c40f"
         },
@@ -41,7 +41,7 @@
       },
       {
         "name": "🔮 巫师",
-        "value": 10,
+        "value": 11,
         "itemStyle": {
           "color": "#9b59b6"
         },
@@ -49,7 +49,7 @@
       },
       {
         "name": "💀 梦魇",
-        "value": 7,
+        "value": 8,
         "itemStyle": {
           "color": "#2c3e50"
         },
@@ -75,69 +75,75 @@
     "type_distribution": [
       {
         "name": "碧蓝幻想｜暗gbf",
-        "value": 34,
+        "value": 39,
         "link": "decktypes/decktype-99ca9d5f3c13.html",
         "image": "../../assets/cards/CP05-SL19.jpg"
       },
       {
         "name": "碧蓝幻想｜风gbf",
-        "value": 23,
+        "value": 29,
         "link": "decktypes/decktype-94d56da6fdf5.html",
         "image": "../../assets/cards/CP05-SL03.jpg"
       },
       {
-        "name": "碧蓝幻想｜光gbf",
-        "value": 22,
-        "link": "decktypes/decktype-c8c31a762ed2.html",
-        "image": "../../assets/cards/CP05-U01.jpg"
-      },
-      {
         "name": "碧蓝幻想｜水gbf",
-        "value": 20,
+        "value": 24,
         "link": "decktypes/decktype-acdd830042ac.html",
         "image": "../../assets/cards/CP05-039.jpg"
       },
       {
+        "name": "碧蓝幻想｜光gbf",
+        "value": 24,
+        "link": "decktypes/decktype-c8c31a762ed2.html",
+        "image": "../../assets/cards/CP05-U01.jpg"
+      },
+      {
         "name": "龙族｜五妹龙",
-        "value": 18,
+        "value": 19,
         "link": "decktypes/decktype-7e3b69cd0c30.html",
         "image": "../../assets/cards/BP15-U04.jpg"
       },
       {
         "name": "皇家护卫｜雷维翁皇",
-        "value": 14,
+        "value": 15,
         "link": "decktypes/decktype-593b0d7a6099.html",
         "image": "../../assets/cards/BP21-SL08.jpg"
       },
       {
         "name": "主教｜守护教",
-        "value": 6,
+        "value": 7,
         "link": "decktypes/decktype-75396de72bcf.html",
         "image": "../../assets/cards/BP15-096.jpg"
       },
       {
+        "name": "碧蓝幻想｜风水gbf",
+        "value": 6,
+        "link": "decktypes/decktype-186a790847f6.html",
+        "image": "../../assets/cards/CP05-SL03.jpg"
+      },
+      {
         "name": "碧蓝幻想｜土gbf",
-        "value": 5,
+        "value": 6,
         "link": "decktypes/decktype-313c6e6a9522.html",
         "image": "../../assets/cards/CP05-091.jpg"
       },
       {
         "name": "巫师｜二妹法",
-        "value": 4,
+        "value": 5,
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
       },
       {
         "name": "梦魇｜哥布林梦",
-        "value": 4,
+        "value": 5,
         "link": "decktypes/decktype-f0af484e4c57.html",
         "image": "../../assets/cards/PR-310.jpg"
       },
       {
-        "name": "碧蓝幻想｜风水gbf",
+        "name": "皇家护卫｜金币皇",
         "value": 3,
-        "link": "decktypes/decktype-186a790847f6.html",
-        "image": "../../assets/cards/CP05-SL03.jpg"
+        "link": "decktypes/decktype-bab8fae9b582.html",
+        "image": "../../assets/cards/BP14-022.jpg"
       },
       {
         "name": "梦魇｜永火梦",
@@ -152,22 +158,16 @@
         "image": "../../assets/cards/PR-364.jpg"
       },
       {
+        "name": "主教｜控教",
+        "value": 3,
+        "link": "decktypes/decktype-da0c322184a8.html",
+        "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
         "name": "巫师｜八狱法",
         "value": 3,
         "link": "decktypes/decktype-058fd7f22075.html",
         "image": "../../assets/cards/BP19-SL10.jpg"
-      },
-      {
-        "name": "皇家护卫｜金币皇",
-        "value": 2,
-        "link": "decktypes/decktype-bab8fae9b582.html",
-        "image": "../../assets/cards/BP14-022.jpg"
-      },
-      {
-        "name": "主教｜控教",
-        "value": 2,
-        "link": "decktypes/decktype-da0c322184a8.html",
-        "image": "../../assets/cards/BP15-SL24.jpg"
       },
       {
         "name": "精灵｜猎人妖",
@@ -252,7 +252,7 @@
       {
         "class": "碧蓝幻想",
         "category": "暗gbf",
-        "count": 34,
+        "count": 39,
         "best": "1/51",
         "link": "decktypes/decktype-99ca9d5f3c13.html",
         "image": "../../assets/cards/CP05-SL19.jpg"
@@ -260,31 +260,31 @@
       {
         "class": "碧蓝幻想",
         "category": "风gbf",
-        "count": 23,
+        "count": 29,
         "best": "2/53",
         "link": "decktypes/decktype-94d56da6fdf5.html",
         "image": "../../assets/cards/CP05-SL03.jpg"
       },
       {
         "class": "碧蓝幻想",
-        "category": "光gbf",
-        "count": 22,
-        "best": "1/19",
-        "link": "decktypes/decktype-c8c31a762ed2.html",
-        "image": "../../assets/cards/CP05-U01.jpg"
-      },
-      {
-        "class": "碧蓝幻想",
         "category": "水gbf",
-        "count": 20,
+        "count": 24,
         "best": "1/38",
         "link": "decktypes/decktype-acdd830042ac.html",
         "image": "../../assets/cards/CP05-039.jpg"
       },
       {
+        "class": "碧蓝幻想",
+        "category": "光gbf",
+        "count": 24,
+        "best": "1/19",
+        "link": "decktypes/decktype-c8c31a762ed2.html",
+        "image": "../../assets/cards/CP05-U01.jpg"
+      },
+      {
         "class": "龙族",
         "category": "五妹龙",
-        "count": 18,
+        "count": 19,
         "best": "1/40",
         "link": "decktypes/decktype-7e3b69cd0c30.html",
         "image": "../../assets/cards/BP15-U04.jpg"
@@ -292,7 +292,7 @@
       {
         "class": "皇家护卫",
         "category": "雷维翁皇",
-        "count": 14,
+        "count": 15,
         "best": "1/22",
         "link": "decktypes/decktype-593b0d7a6099.html",
         "image": "../../assets/cards/BP21-SL08.jpg"
@@ -300,15 +300,23 @@
       {
         "class": "主教",
         "category": "守护教",
-        "count": 6,
+        "count": 7,
         "best": "2/23",
         "link": "decktypes/decktype-75396de72bcf.html",
         "image": "../../assets/cards/BP15-096.jpg"
       },
       {
         "class": "碧蓝幻想",
+        "category": "风水gbf",
+        "count": 6,
+        "best": "1/53",
+        "link": "decktypes/decktype-186a790847f6.html",
+        "image": "../../assets/cards/CP05-SL03.jpg"
+      },
+      {
+        "class": "碧蓝幻想",
         "category": "土gbf",
-        "count": 5,
+        "count": 6,
         "best": "2/13",
         "link": "decktypes/decktype-313c6e6a9522.html",
         "image": "../../assets/cards/CP05-091.jpg"
@@ -316,7 +324,7 @@
       {
         "class": "巫师",
         "category": "二妹法",
-        "count": 4,
+        "count": 5,
         "best": "2/51",
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
@@ -324,41 +332,33 @@
       {
         "class": "梦魇",
         "category": "哥布林梦",
-        "count": 4,
+        "count": 5,
         "best": "2/10",
         "link": "decktypes/decktype-f0af484e4c57.html",
         "image": "../../assets/cards/PR-310.jpg"
       },
       {
-        "class": "碧蓝幻想",
-        "category": "风水gbf",
+        "class": "皇家护卫",
+        "category": "金币皇",
         "count": 3,
-        "best": "1/53",
-        "link": "decktypes/decktype-186a790847f6.html",
-        "image": "../../assets/cards/CP05-SL03.jpg"
-      },
-      {
-        "class": "梦魇",
-        "category": "永火梦",
-        "count": 3,
-        "best": "1/22",
-        "link": "decktypes/decktype-71c5492994cc.html",
-        "image": "../../assets/cards/BP14-072.jpg"
+        "best": "1/27",
+        "link": "decktypes/decktype-bab8fae9b582.html",
+        "image": "../../assets/cards/BP14-022.jpg"
       }
     ],
-    "scope_summary": "截至本次周一早上9点的最后一次数据统计，总数据共收录27场有效赛事、180套有排名记录的卡组，其中上位卡组180套、冠军卡组29套。从上位职业分布看，碧蓝幻想109套（60.6%）、龙族19套（10.6%）构成本范围的主要出场面，冠军侧则以碧蓝幻想18套（62.1%）、皇家护卫4套（13.8%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」34套（18.9%，最好1/51）、碧蓝幻想「风gbf」23套（12.8%，最好2/53）、碧蓝幻想「光gbf」22套（12.2%，最好1/19）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「风水gbf」，由ハセガワ使用，成绩为1/53，成绩系数0.0189。整体来看，前10%成绩卡组共有75套，占全部记录41.7%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "截至本次周一早上9点的最后一次数据统计，总数据共收录31场有效赛事、208套有排名记录的卡组，其中上位卡组208套、冠军卡组33套。从上位职业分布看，碧蓝幻想130套（62.5%）、龙族20套（9.6%）构成本范围的主要出场面，冠军侧则以碧蓝幻想22套（66.7%）、皇家护卫4套（12.1%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」39套（18.8%，最好1/51）、碧蓝幻想「风gbf」29套（13.9%，最好2/53）、碧蓝幻想「水gbf」24套（11.5%，最好1/38）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「风水gbf」，由ハセガワ使用，成绩为1/53，成绩系数0.0189。整体来看，前10%成绩卡组共有84套，占全部记录40.4%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2026/11/27",
     "label": "2026/11/27-2026/12/03",
-    "event_count": 27,
-    "deck_count": 180,
-    "top8_count": 180,
-    "top1_count": 29,
+    "event_count": 31,
+    "deck_count": 208,
+    "top8_count": 208,
+    "top1_count": 33,
     "class_distribution": [
       {
         "name": "🐲 碧蓝幻想",
-        "value": 109,
+        "value": 130,
         "itemStyle": {
           "color": "#3f8fd1"
         },
@@ -366,7 +366,7 @@
       },
       {
         "name": "🐉 龙族",
-        "value": 19,
+        "value": 20,
         "itemStyle": {
           "color": "#e67e22"
         },
@@ -374,7 +374,7 @@
       },
       {
         "name": "⚔️ 皇家护卫",
-        "value": 17,
+        "value": 19,
         "itemStyle": {
           "color": "#3498db"
         },
@@ -382,7 +382,7 @@
       },
       {
         "name": "⛪ 主教",
-        "value": 11,
+        "value": 13,
         "itemStyle": {
           "color": "#f1c40f"
         },
@@ -390,7 +390,7 @@
       },
       {
         "name": "🔮 巫师",
-        "value": 10,
+        "value": 11,
         "itemStyle": {
           "color": "#9b59b6"
         },
@@ -398,7 +398,7 @@
       },
       {
         "name": "💀 梦魇",
-        "value": 7,
+        "value": 8,
         "itemStyle": {
           "color": "#2c3e50"
         },
@@ -424,69 +424,75 @@
     "type_distribution": [
       {
         "name": "碧蓝幻想｜暗gbf",
-        "value": 34,
+        "value": 39,
         "link": "decktypes/decktype-99ca9d5f3c13.html",
         "image": "../../assets/cards/CP05-SL19.jpg"
       },
       {
         "name": "碧蓝幻想｜风gbf",
-        "value": 23,
+        "value": 29,
         "link": "decktypes/decktype-94d56da6fdf5.html",
         "image": "../../assets/cards/CP05-SL03.jpg"
       },
       {
-        "name": "碧蓝幻想｜光gbf",
-        "value": 22,
-        "link": "decktypes/decktype-c8c31a762ed2.html",
-        "image": "../../assets/cards/CP05-U01.jpg"
-      },
-      {
         "name": "碧蓝幻想｜水gbf",
-        "value": 20,
+        "value": 24,
         "link": "decktypes/decktype-acdd830042ac.html",
         "image": "../../assets/cards/CP05-039.jpg"
       },
       {
+        "name": "碧蓝幻想｜光gbf",
+        "value": 24,
+        "link": "decktypes/decktype-c8c31a762ed2.html",
+        "image": "../../assets/cards/CP05-U01.jpg"
+      },
+      {
         "name": "龙族｜五妹龙",
-        "value": 18,
+        "value": 19,
         "link": "decktypes/decktype-7e3b69cd0c30.html",
         "image": "../../assets/cards/BP15-U04.jpg"
       },
       {
         "name": "皇家护卫｜雷维翁皇",
-        "value": 14,
+        "value": 15,
         "link": "decktypes/decktype-593b0d7a6099.html",
         "image": "../../assets/cards/BP21-SL08.jpg"
       },
       {
         "name": "主教｜守护教",
-        "value": 6,
+        "value": 7,
         "link": "decktypes/decktype-75396de72bcf.html",
         "image": "../../assets/cards/BP15-096.jpg"
       },
       {
+        "name": "碧蓝幻想｜风水gbf",
+        "value": 6,
+        "link": "decktypes/decktype-186a790847f6.html",
+        "image": "../../assets/cards/CP05-SL03.jpg"
+      },
+      {
         "name": "碧蓝幻想｜土gbf",
-        "value": 5,
+        "value": 6,
         "link": "decktypes/decktype-313c6e6a9522.html",
         "image": "../../assets/cards/CP05-091.jpg"
       },
       {
         "name": "巫师｜二妹法",
-        "value": 4,
+        "value": 5,
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
       },
       {
         "name": "梦魇｜哥布林梦",
-        "value": 4,
+        "value": 5,
         "link": "decktypes/decktype-f0af484e4c57.html",
         "image": "../../assets/cards/PR-310.jpg"
       },
       {
-        "name": "碧蓝幻想｜风水gbf",
+        "name": "皇家护卫｜金币皇",
         "value": 3,
-        "link": "decktypes/decktype-186a790847f6.html",
-        "image": "../../assets/cards/CP05-SL03.jpg"
+        "link": "decktypes/decktype-bab8fae9b582.html",
+        "image": "../../assets/cards/BP14-022.jpg"
       },
       {
         "name": "梦魇｜永火梦",
@@ -501,22 +507,16 @@
         "image": "../../assets/cards/PR-364.jpg"
       },
       {
+        "name": "主教｜控教",
+        "value": 3,
+        "link": "decktypes/decktype-da0c322184a8.html",
+        "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
         "name": "巫师｜八狱法",
         "value": 3,
         "link": "decktypes/decktype-058fd7f22075.html",
         "image": "../../assets/cards/BP19-SL10.jpg"
-      },
-      {
-        "name": "皇家护卫｜金币皇",
-        "value": 2,
-        "link": "decktypes/decktype-bab8fae9b582.html",
-        "image": "../../assets/cards/BP14-022.jpg"
-      },
-      {
-        "name": "主教｜控教",
-        "value": 2,
-        "link": "decktypes/decktype-da0c322184a8.html",
-        "image": "../../assets/cards/BP15-SL24.jpg"
       },
       {
         "name": "精灵｜猎人妖",
@@ -601,7 +601,7 @@
       {
         "class": "碧蓝幻想",
         "category": "暗gbf",
-        "count": 34,
+        "count": 39,
         "best": "1/51",
         "link": "decktypes/decktype-99ca9d5f3c13.html",
         "image": "../../assets/cards/CP05-SL19.jpg"
@@ -609,31 +609,31 @@
       {
         "class": "碧蓝幻想",
         "category": "风gbf",
-        "count": 23,
+        "count": 29,
         "best": "2/53",
         "link": "decktypes/decktype-94d56da6fdf5.html",
         "image": "../../assets/cards/CP05-SL03.jpg"
       },
       {
         "class": "碧蓝幻想",
-        "category": "光gbf",
-        "count": 22,
-        "best": "1/19",
-        "link": "decktypes/decktype-c8c31a762ed2.html",
-        "image": "../../assets/cards/CP05-U01.jpg"
-      },
-      {
-        "class": "碧蓝幻想",
         "category": "水gbf",
-        "count": 20,
+        "count": 24,
         "best": "1/38",
         "link": "decktypes/decktype-acdd830042ac.html",
         "image": "../../assets/cards/CP05-039.jpg"
       },
       {
+        "class": "碧蓝幻想",
+        "category": "光gbf",
+        "count": 24,
+        "best": "1/19",
+        "link": "decktypes/decktype-c8c31a762ed2.html",
+        "image": "../../assets/cards/CP05-U01.jpg"
+      },
+      {
         "class": "龙族",
         "category": "五妹龙",
-        "count": 18,
+        "count": 19,
         "best": "1/40",
         "link": "decktypes/decktype-7e3b69cd0c30.html",
         "image": "../../assets/cards/BP15-U04.jpg"
@@ -641,7 +641,7 @@
       {
         "class": "皇家护卫",
         "category": "雷维翁皇",
-        "count": 14,
+        "count": 15,
         "best": "1/22",
         "link": "decktypes/decktype-593b0d7a6099.html",
         "image": "../../assets/cards/BP21-SL08.jpg"
@@ -649,15 +649,23 @@
       {
         "class": "主教",
         "category": "守护教",
-        "count": 6,
+        "count": 7,
         "best": "2/23",
         "link": "decktypes/decktype-75396de72bcf.html",
         "image": "../../assets/cards/BP15-096.jpg"
       },
       {
         "class": "碧蓝幻想",
+        "category": "风水gbf",
+        "count": 6,
+        "best": "1/53",
+        "link": "decktypes/decktype-186a790847f6.html",
+        "image": "../../assets/cards/CP05-SL03.jpg"
+      },
+      {
+        "class": "碧蓝幻想",
         "category": "土gbf",
-        "count": 5,
+        "count": 6,
         "best": "2/13",
         "link": "decktypes/decktype-313c6e6a9522.html",
         "image": "../../assets/cards/CP05-091.jpg"
@@ -665,7 +673,7 @@
       {
         "class": "巫师",
         "category": "二妹法",
-        "count": 4,
+        "count": 5,
         "best": "2/51",
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
@@ -673,28 +681,20 @@
       {
         "class": "梦魇",
         "category": "哥布林梦",
-        "count": 4,
+        "count": 5,
         "best": "2/10",
         "link": "decktypes/decktype-f0af484e4c57.html",
         "image": "../../assets/cards/PR-310.jpg"
       },
       {
-        "class": "碧蓝幻想",
-        "category": "风水gbf",
+        "class": "皇家护卫",
+        "category": "金币皇",
         "count": 3,
-        "best": "1/53",
-        "link": "decktypes/decktype-186a790847f6.html",
-        "image": "../../assets/cards/CP05-SL03.jpg"
-      },
-      {
-        "class": "梦魇",
-        "category": "永火梦",
-        "count": 3,
-        "best": "1/22",
-        "link": "decktypes/decktype-71c5492994cc.html",
-        "image": "../../assets/cards/BP14-072.jpg"
+        "best": "1/27",
+        "link": "decktypes/decktype-bab8fae9b582.html",
+        "image": "../../assets/cards/BP14-022.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/11/27-2026/12/03共收录27场有效赛事、180套有排名记录的卡组，其中上位卡组180套、冠军卡组29套。从上位职业分布看，碧蓝幻想109套（60.6%）、龙族19套（10.6%）构成本范围的主要出场面，冠军侧则以碧蓝幻想18套（62.1%）、皇家护卫4套（13.8%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」34套（18.9%，最好1/51）、碧蓝幻想「风gbf」23套（12.8%，最好2/53）、碧蓝幻想「光gbf」22套（12.2%，最好1/19）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「风水gbf」，由ハセガワ使用，成绩为1/53，成绩系数0.0189。整体来看，前10%成绩卡组共有75套，占全部记录41.7%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/11/27-2026/12/03共收录31场有效赛事、208套有排名记录的卡组，其中上位卡组208套、冠军卡组33套。从上位职业分布看，碧蓝幻想130套（62.5%）、龙族20套（9.6%）构成本范围的主要出场面，冠军侧则以碧蓝幻想22套（66.7%）、皇家护卫4套（12.1%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」39套（18.8%，最好1/51）、碧蓝幻想「风gbf」29套（13.9%，最好2/53）、碧蓝幻想「水gbf」24套（11.5%，最好1/38）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「风水gbf」，由ハセガワ使用，成绩为1/53，成绩系数0.0189。整体来看，前10%成绩卡组共有84套，占全部记录40.4%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   }
 ]
