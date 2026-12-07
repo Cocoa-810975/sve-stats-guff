@@ -100,16 +100,16 @@
         "image": "../../assets/cards/BP19-SL05.jpg"
       },
       {
-        "name": "精灵｜人偶妖",
-        "value": 142,
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "name": "巫师｜二妹法",
         "value": 133,
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "name": "精灵｜人偶妖",
+        "value": 84,
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
       },
       {
         "name": "梦魇｜骰子梦",
@@ -122,6 +122,12 @@
         "value": 79,
         "link": "decktypes/decktype-b9263fb83a8a.html",
         "image": "../../assets/cards/BP06-SL08.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 58,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "精灵｜兽妖",
@@ -480,20 +486,20 @@
         "image": "../../assets/cards/BP19-SL05.jpg"
       },
       {
-        "class": "精灵",
-        "category": "人偶妖",
-        "count": 142,
-        "best": "4/298",
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "class": "巫师",
         "category": "二妹法",
         "count": 133,
         "best": "2/298",
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "人偶妖",
+        "count": 84,
+        "best": "4/298",
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
       },
       {
         "class": "梦魇",
@@ -510,6 +516,14 @@
         "best": "1/298",
         "link": "decktypes/decktype-b9263fb83a8a.html",
         "image": "../../assets/cards/BP06-SL08.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "连击人偶妖",
+        "count": 58,
+        "best": "1/35",
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "class": "精灵",
@@ -542,14 +556,6 @@
         "best": "5/298",
         "link": "decktypes/decktype-deb2d8e95565.html",
         "image": "../../assets/cards/CP04-SL03.jpg"
-      },
-      {
-        "class": "主教",
-        "category": "守护教",
-        "count": 18,
-        "best": "2/37",
-        "link": "decktypes/decktype-75396de72bcf.html",
-        "image": "../../assets/cards/BP15-SL26.jpg"
       }
     ],
     "scope_summary": "截至本次周一早上9点的最后一次数据统计，总数据共收录223场有效赛事、1573套有排名记录的卡组，其中上位卡组1573套、冠军卡组268套。从上位职业分布看，皇家护卫518套（32.9%）、龙族312套（19.8%）构成本范围的主要出场面，冠军侧则以皇家护卫97套（36.2%）、龙族49套（18.3%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」341套（21.7%，最好2/298）、龙族「五妹龙」293套（18.6%，最好1/298）、皇家护卫「财宝皇」145套（9.2%，最好1/298）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是皇家护卫「财宝皇」，由いおりぃ使用，成绩为1/298，成绩系数0.0034。整体来看，前10%成绩卡组共有663套，占全部记录42.1%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
@@ -659,12 +665,6 @@
         "image": "../../assets/cards/BP06-SL08.jpg"
       },
       {
-        "name": "精灵｜人偶妖",
-        "value": 6,
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "name": "巫师｜二妹法",
         "value": 6,
         "link": "decktypes/decktype-f04045f27752.html",
@@ -675,6 +675,12 @@
         "value": 5,
         "link": "decktypes/decktype-71c5492994cc.html",
         "image": "../../assets/cards/BP14-SL16.jpg"
+      },
+      {
+        "name": "精灵｜人偶妖",
+        "value": 5,
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
       },
       {
         "name": "梦魇｜骰子梦",
@@ -717,6 +723,12 @@
         "value": 2,
         "link": "decktypes/decktype-deb2d8e95565.html",
         "image": "../../assets/cards/CP04-SL03.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 1,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "赛马娘｜横马",
@@ -833,14 +845,6 @@
         "image": "../../assets/cards/BP06-SL08.jpg"
       },
       {
-        "class": "精灵",
-        "category": "人偶妖",
-        "count": 6,
-        "best": "1/19",
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "class": "巫师",
         "category": "二妹法",
         "count": 6,
@@ -855,6 +859,14 @@
         "best": "1/24",
         "link": "decktypes/decktype-71c5492994cc.html",
         "image": "../../assets/cards/BP14-SL16.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "人偶妖",
+        "count": 5,
+        "best": "1/19",
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
       },
       {
         "class": "梦魇",
@@ -990,12 +1002,6 @@
         "image": "../../assets/cards/BP06-SL08.jpg"
       },
       {
-        "name": "精灵｜人偶妖",
-        "value": 13,
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "name": "巫师｜二妹法",
         "value": 12,
         "link": "decktypes/decktype-f04045f27752.html",
@@ -1011,6 +1017,18 @@
         "name": "精灵｜连击妖",
         "value": 8,
         "link": "decktypes/decktype-826de03f0f61.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
+        "name": "精灵｜人偶妖",
+        "value": 7,
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 6,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
@@ -1168,14 +1186,6 @@
         "image": "../../assets/cards/BP06-SL08.jpg"
       },
       {
-        "class": "精灵",
-        "category": "人偶妖",
-        "count": 13,
-        "best": "1/8",
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "class": "巫师",
         "category": "二妹法",
         "count": 12,
@@ -1197,6 +1207,22 @@
         "count": 8,
         "best": "1/18",
         "link": "decktypes/decktype-826de03f0f61.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "人偶妖",
+        "count": 7,
+        "best": "2/11",
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "连击人偶妖",
+        "count": 6,
+        "best": "1/8",
+        "link": "decktypes/decktype-159e13c8ed5d.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
@@ -1222,14 +1248,6 @@
         "best": "2/23",
         "link": "decktypes/decktype-ed7dbad0b4d0.html",
         "image": "../../assets/cards/BP07-SL04.jpg"
-      },
-      {
-        "class": "皇家护卫",
-        "category": "铺场皇",
-        "count": 2,
-        "best": "1/10",
-        "link": "decktypes/decktype-73a3a8508e82.html",
-        "image": "../../assets/cards/BP09-018.jpg"
       }
     ],
     "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/09/18-2026/09/24共收录27场有效赛事、205套有排名记录的卡组，其中上位卡组205套、冠军卡组39套。从上位职业分布看，皇家护卫67套（32.7%）、龙族51套（24.9%）构成本范围的主要出场面，冠军侧则以皇家护卫15套（38.5%）、龙族12套（30.8%）表现最突出。卡组类型方面，龙族「五妹龙」48套（23.4%，最好1/26）、皇家护卫「雷维翁皇」40套（19.5%，最好1/23）、皇家护卫「财宝皇」19套（9.3%，最好1/19）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是龙族「五妹龙」，由フナ使用，成绩为1/26，成绩系数0.0385。整体来看，前10%成绩卡组共有65套，占全部记录31.7%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
@@ -1326,7 +1344,7 @@
       },
       {
         "name": "精灵｜人偶妖",
-        "value": 10,
+        "value": 7,
         "link": "decktypes/decktype-4347111b0e67.html",
         "image": "../../assets/cards/BP16-SL03.jpg"
       },
@@ -1365,6 +1383,12 @@
         "value": 3,
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 3,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "公主连结Re:Dive｜法术PCR",
@@ -1511,7 +1535,7 @@
       {
         "class": "精灵",
         "category": "人偶妖",
-        "count": 10,
+        "count": 7,
         "best": "1/9",
         "link": "decktypes/decktype-4347111b0e67.html",
         "image": "../../assets/cards/BP16-SL03.jpg"
@@ -1565,12 +1589,12 @@
         "image": "../../assets/cards/BP15-SL11.jpg"
       },
       {
-        "class": "公主连结Re:Dive",
-        "category": "法术PCR",
-        "count": 2,
-        "best": "1/12",
-        "link": "decktypes/decktype-deb2d8e95565.html",
-        "image": "../../assets/cards/CP04-SL03.jpg"
+        "class": "精灵",
+        "category": "连击人偶妖",
+        "count": 3,
+        "best": "3/15",
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       }
     ],
     "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/09/11-2026/09/17共收录27场有效赛事、148套有排名记录的卡组，其中上位卡组148套、冠军卡组35套。从上位职业分布看，皇家护卫58套（39.2%）、龙族31套（20.9%）构成本范围的主要出场面，冠军侧则以皇家护卫13套（37.1%）、龙族7套（20.0%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」39套（26.4%，最好1/14）、龙族「五妹龙」29套（19.6%，最好1/16）、皇家护卫「财宝皇」14套（9.5%，最好1/12）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是梦魇「骰子梦」，由きたあかり使用，成绩为1/20，成绩系数0.0500。整体来看，前10%成绩卡组共有54套，占全部记录36.5%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
@@ -1664,22 +1688,28 @@
         "image": "../../assets/cards/BP14-SL16.jpg"
       },
       {
-        "name": "精灵｜人偶妖",
-        "value": 4,
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "name": "梦魇｜骰子梦",
         "value": 2,
         "link": "decktypes/decktype-96191bb3b6d4.html",
         "image": "../../assets/cards/BP21-SL19.jpg"
       },
       {
+        "name": "精灵｜人偶妖",
+        "value": 2,
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
+      },
+      {
         "name": "巫师｜二妹法",
         "value": 2,
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 2,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "精灵｜宇宙妖",
@@ -1838,14 +1868,6 @@
         "image": "../../assets/cards/BP14-SL16.jpg"
       },
       {
-        "class": "精灵",
-        "category": "人偶妖",
-        "count": 4,
-        "best": "2/18",
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "class": "梦魇",
         "category": "骰子梦",
         "count": 2,
@@ -1854,12 +1876,28 @@
         "image": "../../assets/cards/BP21-SL19.jpg"
       },
       {
+        "class": "精灵",
+        "category": "人偶妖",
+        "count": 2,
+        "best": "2/18",
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
+      },
+      {
         "class": "巫师",
         "category": "二妹法",
         "count": 2,
         "best": "2/17",
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "连击人偶妖",
+        "count": 2,
+        "best": "2/12",
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "class": "精灵",
@@ -1884,14 +1922,6 @@
         "best": "2/8",
         "link": "decktypes/decktype-c2ac43fe870c.html",
         "image": "../../assets/cards/BP21-SL01.jpg"
-      },
-      {
-        "class": "精灵",
-        "category": "连击妖",
-        "count": 1,
-        "best": "1/11",
-        "link": "decktypes/decktype-826de03f0f61.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
       }
     ],
     "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/09/04-2026/09/10共收录21场有效赛事、104套有排名记录的卡组，其中上位卡组104套、冠军卡组21套。从上位职业分布看，皇家护卫43套（41.3%）、巫师20套（19.2%）构成本范围的主要出场面，冠军侧则以皇家护卫10套（47.6%）、巫师5套（23.8%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」30套（28.8%，最好1/18）、龙族「五妹龙」17套（16.3%，最好1/24）、巫师「学院法」13套（12.5%，最好1/12）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是龙族「五妹龙」，由ポナンズ使用，成绩为1/24，成绩系数0.0417。整体来看，前10%成绩卡组共有39套，占全部记录37.5%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
@@ -1975,22 +2005,28 @@
         "image": "../../assets/cards/BP15-SL15.jpg"
       },
       {
-        "name": "精灵｜人偶妖",
-        "value": 13,
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "name": "巫师｜二妹法",
         "value": 7,
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
       },
       {
+        "name": "精灵｜连击人偶妖",
+        "value": 7,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
         "name": "皇家护卫｜财宝皇",
         "value": 6,
         "link": "decktypes/decktype-9e477d88228e.html",
         "image": "../../assets/cards/BP19-SL05.jpg"
+      },
+      {
+        "name": "精灵｜人偶妖",
+        "value": 6,
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
       },
       {
         "name": "梦魇｜骰子梦",
@@ -2083,14 +2119,6 @@
         "image": "../../assets/cards/BP15-SL15.jpg"
       },
       {
-        "class": "精灵",
-        "category": "人偶妖",
-        "count": 13,
-        "best": "4/298",
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "class": "巫师",
         "category": "二妹法",
         "count": 7,
@@ -2099,12 +2127,28 @@
         "image": "../../assets/cards/BP15-SL11.jpg"
       },
       {
+        "class": "精灵",
+        "category": "连击人偶妖",
+        "count": 7,
+        "best": "2/65",
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
         "class": "皇家护卫",
         "category": "财宝皇",
         "count": 6,
         "best": "1/298",
         "link": "decktypes/decktype-9e477d88228e.html",
         "image": "../../assets/cards/BP19-SL05.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "人偶妖",
+        "count": 6,
+        "best": "4/298",
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
       },
       {
         "class": "梦魇",
@@ -2153,17 +2197,9 @@
         "best": "5/298",
         "link": "decktypes/decktype-deb2d8e95565.html",
         "image": "../../assets/cards/CP04-SL03.jpg"
-      },
-      {
-        "class": "皇家护卫",
-        "category": "自然皇",
-        "count": 1,
-        "best": "5/298",
-        "link": "decktypes/decktype-ed7dbad0b4d0.html",
-        "image": "../../assets/cards/BP07-SL04.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/08/28-2026/09/03共收录4场有效赛事、116套有排名记录的卡组，其中上位卡组116套、冠军卡组6套。从上位职业分布看，皇家护卫43套（37.1%）、龙族30套（25.9%）构成本范围的主要出场面，冠军侧则以皇家护卫4套（66.7%）、龙族1套（16.7%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」36套（31.0%，最好2/298）、龙族「五妹龙」30套（25.9%，最好1/298）、精灵「人偶妖」13套（11.2%，最好4/298）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是皇家护卫「财宝皇」，由いおりぃ使用，成绩为1/298，成绩系数0.0034。整体来看，前10%成绩卡组共有100套，占全部记录86.2%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/08/28-2026/09/03共收录4场有效赛事、116套有排名记录的卡组，其中上位卡组116套、冠军卡组6套。从上位职业分布看，皇家护卫43套（37.1%）、龙族30套（25.9%）构成本范围的主要出场面，冠军侧则以皇家护卫4套（66.7%）、龙族1套（16.7%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」36套（31.0%，最好2/298）、龙族「五妹龙」30套（25.9%，最好1/298）、巫师「二妹法」7套（6.0%，最好2/298）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是皇家护卫「财宝皇」，由いおりぃ使用，成绩为1/298，成绩系数0.0034。整体来看，前10%成绩卡组共有100套，占全部记录86.2%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2026/08/21",
@@ -2244,22 +2280,28 @@
         "image": "../../assets/cards/BP15-SL15.jpg"
       },
       {
-        "name": "精灵｜人偶妖",
-        "value": 25,
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "name": "巫师｜二妹法",
         "value": 17,
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
       },
       {
+        "name": "精灵｜人偶妖",
+        "value": 14,
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
+      },
+      {
         "name": "皇家护卫｜财宝皇",
         "value": 12,
         "link": "decktypes/decktype-9e477d88228e.html",
         "image": "../../assets/cards/BP19-SL05.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 11,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "梦魇｜骰子梦",
@@ -2424,14 +2466,6 @@
         "image": "../../assets/cards/BP15-SL15.jpg"
       },
       {
-        "class": "精灵",
-        "category": "人偶妖",
-        "count": 25,
-        "best": "2/37",
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "class": "巫师",
         "category": "二妹法",
         "count": 17,
@@ -2440,12 +2474,28 @@
         "image": "../../assets/cards/BP15-SL11.jpg"
       },
       {
+        "class": "精灵",
+        "category": "人偶妖",
+        "count": 14,
+        "best": "2/37",
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
+      },
+      {
         "class": "皇家护卫",
         "category": "财宝皇",
         "count": 12,
         "best": "1/34",
         "link": "decktypes/decktype-9e477d88228e.html",
         "image": "../../assets/cards/BP19-SL05.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "连击人偶妖",
+        "count": 11,
+        "best": "1/14",
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "class": "梦魇",
@@ -2494,17 +2544,9 @@
         "best": "1/8",
         "link": "decktypes/decktype-6ea288eb8275.html",
         "image": "../../assets/cards/PR-513.jpg"
-      },
-      {
-        "class": "公主连结Re:Dive",
-        "category": "法术PCR",
-        "count": 2,
-        "best": "2/11",
-        "link": "decktypes/decktype-deb2d8e95565.html",
-        "image": "../../assets/cards/CP04-SL03.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/08/21-2026/08/27共收录27场有效赛事、212套有排名记录的卡组，其中上位卡组212套、冠军卡组33套。从上位职业分布看，皇家护卫80套（37.7%）、龙族43套（20.3%）构成本范围的主要出场面，冠军侧则以皇家护卫15套（45.5%）、精灵6套（18.2%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」64套（30.2%，最好1/33）、龙族「五妹龙」41套（19.3%，最好1/37）、精灵「人偶妖」25套（11.8%，最好2/37）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是龙族「五妹龙」，由カイ使用，成绩为1/37，成绩系数0.0270。整体来看，前10%成绩卡组共有83套，占全部记录39.2%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/08/21-2026/08/27共收录27场有效赛事、212套有排名记录的卡组，其中上位卡组212套、冠军卡组33套。从上位职业分布看，皇家护卫80套（37.7%）、龙族43套（20.3%）构成本范围的主要出场面，冠军侧则以皇家护卫15套（45.5%）、精灵6套（18.2%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」64套（30.2%，最好1/33）、龙族「五妹龙」41套（19.3%，最好1/37）、巫师「二妹法」17套（8.0%，最好1/14）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是龙族「五妹龙」，由カイ使用，成绩为1/37，成绩系数0.0270。整体来看，前10%成绩卡组共有83套，占全部记录39.2%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2026/08/14",
@@ -2579,22 +2621,28 @@
         "image": "../../assets/cards/BP21-SL08.jpg"
       },
       {
-        "name": "精灵｜人偶妖",
-        "value": 36,
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "name": "龙族｜五妹龙",
         "value": 28,
         "link": "decktypes/decktype-7e3b69cd0c30.html",
         "image": "../../assets/cards/BP15-SL15.jpg"
       },
       {
+        "name": "精灵｜人偶妖",
+        "value": 23,
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
+      },
+      {
         "name": "巫师｜二妹法",
         "value": 21,
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 13,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "皇家护卫｜财宝皇",
@@ -2721,14 +2769,6 @@
         "image": "../../assets/cards/BP21-SL08.jpg"
       },
       {
-        "class": "精灵",
-        "category": "人偶妖",
-        "count": 36,
-        "best": "1/47",
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "class": "龙族",
         "category": "五妹龙",
         "count": 28,
@@ -2737,12 +2777,28 @@
         "image": "../../assets/cards/BP15-SL15.jpg"
       },
       {
+        "class": "精灵",
+        "category": "人偶妖",
+        "count": 23,
+        "best": "1/47",
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
+      },
+      {
         "class": "巫师",
         "category": "二妹法",
         "count": 21,
         "best": "1/41",
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "连击人偶妖",
+        "count": 13,
+        "best": "1/31",
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "class": "皇家护卫",
@@ -2799,17 +2855,9 @@
         "best": "2/15",
         "link": "decktypes/decktype-71c5492994cc.html",
         "image": "../../assets/cards/BP14-SL16.jpg"
-      },
-      {
-        "class": "梦魇",
-        "category": "2c梦",
-        "count": 3,
-        "best": "5/40",
-        "link": "decktypes/decktype-75305287827c.html",
-        "image": "../../assets/cards/BP18-SL19.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/08/14-2026/08/20共收录30场有效赛事、205套有排名记录的卡组，其中上位卡组205套、冠军卡组32套。从上位职业分布看，皇家护卫67套（32.7%）、精灵48套（23.4%）构成本范围的主要出场面，冠军侧则以精灵14套（43.8%）、皇家护卫7套（21.9%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」54套（26.3%，最好1/27）、精灵「人偶妖」36套（17.6%，最好1/47）、龙族「五妹龙」28套（13.7%，最好2/41）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是精灵「人偶妖」，由az使用，成绩为1/47，成绩系数0.0213。整体来看，前10%成绩卡组共有82套，占全部记录40.0%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/08/14-2026/08/20共收录30场有效赛事、205套有排名记录的卡组，其中上位卡组205套、冠军卡组32套。从上位职业分布看，皇家护卫67套（32.7%）、精灵48套（23.4%）构成本范围的主要出场面，冠军侧则以精灵14套（43.8%）、皇家护卫7套（21.9%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」54套（26.3%，最好1/27）、龙族「五妹龙」28套（13.7%，最好2/41）、精灵「人偶妖」23套（11.2%，最好1/47）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是精灵「人偶妖」，由az使用，成绩为1/47，成绩系数0.0213。整体来看，前10%成绩卡组共有82套，占全部记录40.0%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2026/08/07",
@@ -2841,7 +2889,7 @@
         "itemStyle": {
           "color": "#27ae60"
         },
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "🔮 巫师",
@@ -2902,12 +2950,6 @@
         "image": "../../assets/cards/BP19-SL05.jpg"
       },
       {
-        "name": "精灵｜人偶妖",
-        "value": 23,
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "name": "梦魇｜骰子梦",
         "value": 21,
         "link": "decktypes/decktype-96191bb3b6d4.html",
@@ -2920,10 +2962,22 @@
         "image": "../../assets/cards/BP21-SL01.jpg"
       },
       {
+        "name": "精灵｜连击人偶妖",
+        "value": 13,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
         "name": "梦魇｜永火梦",
         "value": 10,
         "link": "decktypes/decktype-71c5492994cc.html",
         "image": "../../assets/cards/BP14-SL16.jpg"
+      },
+      {
+        "name": "精灵｜人偶妖",
+        "value": 10,
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
       },
       {
         "name": "巫师｜学院法",
@@ -3080,14 +3134,6 @@
         "image": "../../assets/cards/BP19-SL05.jpg"
       },
       {
-        "class": "精灵",
-        "category": "人偶妖",
-        "count": 23,
-        "best": "1/35",
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "class": "梦魇",
         "category": "骰子梦",
         "count": 21,
@@ -3104,12 +3150,28 @@
         "image": "../../assets/cards/BP21-SL01.jpg"
       },
       {
+        "class": "精灵",
+        "category": "连击人偶妖",
+        "count": 13,
+        "best": "1/35",
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
         "class": "梦魇",
         "category": "永火梦",
         "count": 10,
         "best": "1/14",
         "link": "decktypes/decktype-71c5492994cc.html",
         "image": "../../assets/cards/BP14-SL16.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "人偶妖",
+        "count": 10,
+        "best": "4/52",
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
       },
       {
         "class": "巫师",
@@ -3134,14 +3196,6 @@
         "best": "2/37",
         "link": "decktypes/decktype-75396de72bcf.html",
         "image": "../../assets/cards/BP15-SL26.jpg"
-      },
-      {
-        "class": "公主连结Re:Dive",
-        "category": "跳费PCR",
-        "count": 3,
-        "best": "1/28",
-        "link": "decktypes/decktype-bfb6320cd8c6.html",
-        "image": "../../assets/cards/CP04-SL15.jpg"
       }
     ],
     "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/08/07-2026/08/13共收录39场有效赛事、255套有排名记录的卡组，其中上位卡组255套、冠军卡组44套。从上位职业分布看，皇家护卫74套（29.0%）、龙族53套（20.8%）构成本范围的主要出场面，冠军侧则以皇家护卫17套（38.6%）、龙族9套（20.5%）表现最突出。卡组类型方面，龙族「五妹龙」49套（19.2%，最好1/37）、皇家护卫「雷维翁皇」44套（17.3%，最好1/58）、巫师「二妹法」30套（11.8%，最好1/52）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是皇家护卫「雷维翁皇」，由一度だけの恋なら使用，成绩为1/58，成绩系数0.0172。整体来看，前10%成绩卡组共有106套，占全部记录41.6%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
@@ -3244,7 +3298,7 @@
       },
       {
         "name": "精灵｜人偶妖",
-        "value": 12,
+        "value": 10,
         "link": "decktypes/decktype-4347111b0e67.html",
         "image": "../../assets/cards/BP16-SL03.jpg"
       },
@@ -3295,6 +3349,12 @@
         "value": 3,
         "link": "decktypes/decktype-da0c322184a8.html",
         "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 2,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "皇家护卫｜铺场皇",
@@ -3437,8 +3497,8 @@
       {
         "class": "精灵",
         "category": "人偶妖",
-        "count": 12,
-        "best": "1/21",
+        "count": 10,
+        "best": "1/18",
         "link": "decktypes/decktype-4347111b0e67.html",
         "image": "../../assets/cards/BP16-SL03.jpg"
       },

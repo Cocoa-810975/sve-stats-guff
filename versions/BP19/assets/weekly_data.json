@@ -173,7 +173,7 @@
       },
       {
         "name": "精灵｜人偶妖",
-        "value": 40,
+        "value": 38,
         "link": "decktypes/decktype-4347111b0e67.html",
         "image": "../../assets/cards/BP16-SL03.jpg"
       },
@@ -362,6 +362,12 @@
         "value": 2,
         "link": "decktypes/decktype-75305287827c.html",
         "image": "../../assets/cards/BP18-079.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 2,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "精灵｜法术妖",
@@ -1788,12 +1794,6 @@
         "image": "../../assets/cards/BP18-SL01.jpg"
       },
       {
-        "name": "精灵｜人偶妖",
-        "value": 4,
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
         "name": "梦魇｜机械梦",
         "value": 4,
         "link": "decktypes/decktype-42a5c2f5e134.html",
@@ -1804,6 +1804,12 @@
         "value": 3,
         "link": "decktypes/decktype-73a3a8508e82.html",
         "image": "../../assets/cards/BP09-SL04.jpg"
+      },
+      {
+        "name": "精灵｜人偶妖",
+        "value": 3,
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP16-SL03.jpg"
       },
       {
         "name": "皇家护卫｜自然皇",
@@ -1912,6 +1918,12 @@
         "value": 1,
         "link": "decktypes/decktype-75396de72bcf.html",
         "image": "../../assets/cards/BP15-SL26.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 1,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "精灵｜法术妖",
@@ -2597,7 +2609,7 @@
       },
       {
         "name": "精灵｜人偶妖",
-        "value": 7,
+        "value": 6,
         "link": "decktypes/decktype-4347111b0e67.html",
         "image": "../../assets/cards/BP16-SL03.jpg"
       },
@@ -2702,6 +2714,12 @@
         "value": 1,
         "link": "decktypes/decktype-ed7dbad0b4d0.html",
         "image": "../../assets/cards/BP07-SL04.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 1,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "公主连结Re:Dive｜涅妃PCR",
