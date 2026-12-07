@@ -241,13 +241,19 @@
         // 只排带 data-* 的行（"暂无数据" 的占位行保持在最后）
         var dataRows = rows.filter(function (r) { return r.hasAttribute('data-count'); });
         if (dataRows.length < 2) return;
-        dataRows.sort(function (a, b) {
+        var sorted = dataRows.slice().sort(function (a, b) {
           var x = valOf(a, state.key), y = valOf(b, state.key);
           if (x === y) return 0;
           return (x < y ? -1 : 1) * state.dir;
         });
+        // 顺序没变就别动 DOM —— 否则 MutationObserver 会被自己的重排再次触发，死循环
+        var same = true;
+        for (var i = 0; i < sorted.length; i++) {
+          if (sorted[i] !== dataRows[i]) { same = false; break; }
+        }
+        if (same) { paintIndicators(); return; }
         busy = true;
-        dataRows.forEach(function (r) { tbody.appendChild(r); });
+        sorted.forEach(function (r) { tbody.appendChild(r); });
         busy = false;
         paintIndicators();
       }
