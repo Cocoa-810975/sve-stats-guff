@@ -214,31 +214,42 @@
       var tbody = table.tBodies[0];
       var ths = table.tHead.rows[0].cells;
       var state = { key: null, dir: -1 };
+      var busy = false;
 
       function valOf(tr, key) {
         var v = parseFloat(tr.getAttribute('data-' + key));
         return isNaN(v) ? -Infinity : v;
       }
 
-      function apply(key, dir) {
-        var rows = Array.prototype.slice.call(tbody.rows);
-        rows.sort(function (a, b) {
-          var x = valOf(a, key), y = valOf(b, key);
-          if (x === y) return 0;
-          return (x < y ? -1 : 1) * dir;
-        });
-        rows.forEach(function (r) { tbody.appendChild(r); });
+      function paintIndicators() {
         Array.prototype.forEach.call(ths, function (th) {
           var ind = th.querySelector('.sort-ind');
           if (!ind) return;
           th.classList.remove('sorted-asc', 'sorted-desc');
-          if (th.getAttribute('data-key') === key) {
-            th.classList.add(dir > 0 ? 'sorted-asc' : 'sorted-desc');
-            ind.textContent = dir > 0 ? '▲' : '▼';
+          if (state.key && th.getAttribute('data-key') === state.key) {
+            th.classList.add(state.dir > 0 ? 'sorted-asc' : 'sorted-desc');
+            ind.textContent = state.dir > 0 ? '▲' : '▼';
           } else {
             ind.textContent = '';
           }
         });
+      }
+
+      function applySort() {
+        if (!state.key) return;
+        var rows = Array.prototype.slice.call(tbody.rows);
+        // 只排带 data-* 的行（"暂无数据" 的占位行保持在最后）
+        var dataRows = rows.filter(function (r) { return r.hasAttribute('data-count'); });
+        if (dataRows.length < 2) return;
+        dataRows.sort(function (a, b) {
+          var x = valOf(a, state.key), y = valOf(b, state.key);
+          if (x === y) return 0;
+          return (x < y ? -1 : 1) * state.dir;
+        });
+        busy = true;
+        dataRows.forEach(function (r) { tbody.appendChild(r); });
+        busy = false;
+        paintIndicators();
       }
 
       Array.prototype.forEach.call(ths, function (th) {
@@ -252,9 +263,16 @@
             // 上位数 / 胜率默认从高到低；最好成绩默认从好到差（比值升序）
             state.dir = key === 'best' ? 1 : -1;
           }
-          apply(state.key, state.dir);
+          applySort();
         });
       });
+
+      // 切换统计范围时 charts.js 会重建 tbody，重建后按当前排序重新排一次
+      if (window.MutationObserver) {
+        new MutationObserver(function () {
+          if (!busy) applySort();
+        }).observe(tbody, { childList: true });
+      }
     })();
     </script>
   </div>
@@ -401,7 +419,7 @@
   });
 </script>
 <script src="./_shared/js/echarts.min.js" defer></script>
-<script src="./assets/charts.js?v=d5d88cc50d" defer></script>
+<script src="./assets/charts.js?v=b69a431e57" defer></script>
 <script src="./assets/collapse.js?v=a1db077bc1" defer></script>
 </body>
 </html>
