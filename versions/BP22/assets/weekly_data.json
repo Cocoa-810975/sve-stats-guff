@@ -45,7 +45,7 @@
         "itemStyle": {
           "color": "#27ae60"
         },
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "⛪ 主教",
@@ -161,21 +161,15 @@
       },
       {
         "name": "精灵｜人偶妖",
-        "value": 20,
+        "value": 21,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "公主连结Re:Dive｜法术PCR",
         "value": 17,
         "link": "decktypes/decktype-deb2d8e95565.html",
         "image": "../../assets/cards/CP04-SP02.jpg"
-      },
-      {
-        "name": "精灵｜连击妖",
-        "value": 17,
-        "link": "decktypes/decktype-826de03f0f61.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "巫师｜星星法",
@@ -188,6 +182,12 @@
         "value": 15,
         "link": "decktypes/decktype-da0c322184a8.html",
         "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "name": "精灵｜连击妖",
+        "value": 15,
+        "link": "decktypes/decktype-826de03f0f61.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "梦魇｜nc梦",
@@ -203,7 +203,7 @@
       },
       {
         "name": "精灵｜连击人偶妖",
-        "value": 11,
+        "value": 12,
         "link": "decktypes/decktype-159e13c8ed5d.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
@@ -220,6 +220,12 @@
         "image": "../../assets/cards/CP04-SL15.jpg"
       },
       {
+        "name": "赛马娘｜loop马",
+        "value": 7,
+        "link": "decktypes/decktype-7358073c5024.html",
+        "image": "../../assets/cards/CP01-SP03.jpg"
+      },
+      {
         "name": "梦魇｜骰子梦",
         "value": 7,
         "link": "decktypes/decktype-96191bb3b6d4.html",
@@ -230,12 +236,6 @@
         "value": 6,
         "link": "decktypes/decktype-2b0efb008539.html",
         "image": "../../assets/cards/PR-233.jpg"
-      },
-      {
-        "name": "赛马娘｜loop马",
-        "value": 6,
-        "link": "decktypes/decktype-7358073c5024.html",
-        "image": "../../assets/cards/CP01-SP03.jpg"
       },
       {
         "name": "梦魇｜机械梦",
@@ -392,12 +392,6 @@
         "value": 1,
         "link": "decktypes/decktype-07544eb64d36.html",
         "image": "../../assets/cards/CP01-068.jpg"
-      },
-      {
-        "name": "赛马娘｜法术马",
-        "value": 1,
-        "link": "decktypes/decktype-1ef829252684.html",
-        "image": "../../assets/cards/CP01-057.jpg"
       },
       {
         "name": "龙族｜学院龙",
@@ -674,7 +668,7 @@
         "name": "精灵｜人偶妖",
         "value": 3,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "公主连结Re:Dive｜法术PCR",
@@ -852,7 +846,7 @@
         "count": 3,
         "best": "5/34",
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "class": "公主连结Re:Dive",
@@ -1133,7 +1127,7 @@
         "name": "精灵｜人偶妖",
         "value": 1,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "梦魇｜八狱梦",
@@ -1302,7 +1296,7 @@
         "itemStyle": {
           "color": "#27ae60"
         },
-        "image": "../../assets/cards/ECP02-SL04.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "💎 公主连结Re:Dive",
@@ -1359,6 +1353,12 @@
         "image": "../../assets/cards/BP14-SL16.jpg"
       },
       {
+        "name": "精灵｜人偶妖",
+        "value": 4,
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP19-008.jpg"
+      },
+      {
         "name": "精灵｜猎人妖",
         "value": 4,
         "link": "decktypes/decktype-44ce1ca73386.html",
@@ -1375,18 +1375,6 @@
         "value": 3,
         "link": "decktypes/decktype-058fd7f22075.html",
         "image": "../../assets/cards/BP19-SL10.jpg"
-      },
-      {
-        "name": "精灵｜人偶妖",
-        "value": 3,
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
-        "name": "精灵｜连击人偶妖",
-        "value": 2,
-        "link": "decktypes/decktype-159e13c8ed5d.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "巫师｜消失法",
@@ -1435,6 +1423,12 @@
         "value": 1,
         "link": "decktypes/decktype-96191bb3b6d4.html",
         "image": "../../assets/cards/BP21-SL19.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 1,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "龙族｜小凤龙",
@@ -1536,6 +1530,14 @@
       },
       {
         "class": "精灵",
+        "category": "人偶妖",
+        "count": 4,
+        "best": "1/23",
+        "link": "decktypes/decktype-4347111b0e67.html",
+        "image": "../../assets/cards/BP19-008.jpg"
+      },
+      {
+        "class": "精灵",
         "category": "猎人妖",
         "count": 4,
         "best": "1/14",
@@ -1559,28 +1561,20 @@
         "image": "../../assets/cards/BP19-SL10.jpg"
       },
       {
-        "class": "精灵",
-        "category": "人偶妖",
-        "count": 3,
-        "best": "6/36",
-        "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
-      },
-      {
-        "class": "精灵",
-        "category": "连击人偶妖",
-        "count": 2,
-        "best": "1/23",
-        "link": "decktypes/decktype-159e13c8ed5d.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
-      },
-      {
         "class": "巫师",
         "category": "消失法",
         "count": 2,
         "best": "1/22",
         "link": "decktypes/decktype-90c874a554cb.html",
         "image": "../../assets/cards/BP18-SL09.jpg"
+      },
+      {
+        "class": "巫师",
+        "category": "二妹法",
+        "count": 2,
+        "best": "4/41",
+        "link": "decktypes/decktype-f04045f27752.html",
+        "image": "../../assets/cards/BP15-SL11.jpg"
       }
     ],
     "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/11/06-2026/11/12共收录20场有效赛事、128套有排名记录的卡组，其中上位卡组128套、冠军卡组20套。从上位职业分布看，皇家护卫31套（24.2%）、龙族25套（19.5%）构成本范围的主要出场面，冠军侧则以龙族8套（40.0%）、巫师6套（30.0%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」28套（21.9%，最好1/28）、龙族「五妹龙」23套（18.0%，最好1/41）、巫师「学院法」14套（10.9%，最好1/31）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是龙族「五妹龙」，由だいち使用，成绩为1/41，成绩系数0.0244。整体来看，前10%成绩卡组共有49套，占全部记录38.3%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
@@ -1639,7 +1633,7 @@
         "itemStyle": {
           "color": "#27ae60"
         },
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "💎 公主连结Re:Dive",
@@ -1737,7 +1731,7 @@
         "name": "精灵｜人偶妖",
         "value": 2,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "巫师｜星星法",
@@ -1955,7 +1949,7 @@
         "count": 2,
         "best": "2/26",
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       }
     ],
     "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/10/30-2026/11/05共收录29场有效赛事、180套有排名记录的卡组，其中上位卡组180套、冠军卡组32套。从上位职业分布看，皇家护卫54套（30.0%）、巫师41套（22.8%）构成本范围的主要出场面，冠军侧则以皇家护卫11套（34.4%）、龙族8套（25.0%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」47套（26.1%，最好1/52）、龙族「五妹龙」38套（21.1%，最好1/36）、巫师「学院法」17套（9.4%，最好1/49）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是皇家护卫「雷维翁皇」，由ラルド使用，成绩为1/52，成绩系数0.0192。整体来看，前10%成绩卡组共有72套，占全部记录40.0%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
@@ -1998,7 +1992,7 @@
         "itemStyle": {
           "color": "#27ae60"
         },
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "💀 梦魇",
@@ -2078,7 +2072,7 @@
         "name": "精灵｜人偶妖",
         "value": 3,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "皇家护卫｜金币皇",
@@ -2206,7 +2200,7 @@
         "count": 3,
         "best": "5/556",
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "class": "皇家护卫",
@@ -2370,16 +2364,16 @@
         "image": "../../assets/cards/BP14-SL16.jpg"
       },
       {
-        "name": "精灵｜连击妖",
-        "value": 6,
-        "link": "decktypes/decktype-826de03f0f61.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
-      },
-      {
         "name": "巫师｜学院法",
         "value": 4,
         "link": "decktypes/decktype-b9263fb83a8a.html",
         "image": "../../assets/cards/BP06-SL08.jpg"
+      },
+      {
+        "name": "精灵｜连击妖",
+        "value": 4,
+        "link": "decktypes/decktype-826de03f0f61.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "精灵｜妖精妖",
@@ -2398,6 +2392,12 @@
         "value": 3,
         "link": "decktypes/decktype-da0c322184a8.html",
         "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 3,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "巫师｜星星法",
@@ -2427,7 +2427,7 @@
         "name": "精灵｜人偶妖",
         "value": 2,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "梦魇｜2c梦",
@@ -2482,12 +2482,6 @@
         "value": 1,
         "link": "decktypes/decktype-25097831eeb5.html",
         "image": "../../assets/cards/BP19-005.jpg"
-      },
-      {
-        "name": "精灵｜连击人偶妖",
-        "value": 1,
-        "link": "decktypes/decktype-159e13c8ed5d.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "龙族｜荒野龙",
@@ -2578,20 +2572,20 @@
         "image": "../../assets/cards/BP14-SL16.jpg"
       },
       {
-        "class": "精灵",
-        "category": "连击妖",
-        "count": 6,
-        "best": "2/32",
-        "link": "decktypes/decktype-826de03f0f61.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
-      },
-      {
         "class": "巫师",
         "category": "学院法",
         "count": 4,
         "best": "2/45",
         "link": "decktypes/decktype-b9263fb83a8a.html",
         "image": "../../assets/cards/BP06-SL08.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "连击妖",
+        "count": 4,
+        "best": "2/32",
+        "link": "decktypes/decktype-826de03f0f61.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       }
     ],
     "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/10/16-2026/10/22共收录28场有效赛事、195套有排名记录的卡组，其中上位卡组195套、冠军卡组32套。从上位职业分布看，皇家护卫52套（26.7%）、龙族45套（23.1%）构成本范围的主要出场面，冠军侧则以皇家护卫10套（31.3%）、龙族6套（18.8%）表现最突出。卡组类型方面，皇家护卫「雷维翁皇」44套（22.6%，最好1/36）、龙族「五妹龙」41套（21.0%，最好1/60）、主教「守护教」12套（6.2%，最好1/40）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是龙族「五妹龙」，由ラルド使用，成绩为1/60，成绩系数0.0167。整体来看，前10%成绩卡组共有79套，占全部记录40.5%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
@@ -2752,7 +2746,7 @@
         "name": "精灵｜人偶妖",
         "value": 5,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "梦魇｜永火梦",
@@ -3035,7 +3029,7 @@
         "itemStyle": {
           "color": "#27ae60"
         },
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "🏇 赛马娘",
@@ -3140,6 +3134,12 @@
         "image": "../../assets/cards/PR-399.jpg"
       },
       {
+        "name": "赛马娘｜loop马",
+        "value": 3,
+        "link": "decktypes/decktype-7358073c5024.html",
+        "image": "../../assets/cards/CP01-SP03.jpg"
+      },
+      {
         "name": "巫师｜土法",
         "value": 3,
         "link": "decktypes/decktype-f4843d4577ae.html",
@@ -3170,12 +3170,6 @@
         "image": "../../assets/cards/CP04-SL15.jpg"
       },
       {
-        "name": "赛马娘｜loop马",
-        "value": 2,
-        "link": "decktypes/decktype-7358073c5024.html",
-        "image": "../../assets/cards/CP01-SP03.jpg"
-      },
-      {
         "name": "巫师｜星星法",
         "value": 2,
         "link": "decktypes/decktype-87a84038db1f.html",
@@ -3191,7 +3185,7 @@
         "name": "精灵｜人偶妖",
         "value": 1,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-SL03.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "主教｜节奏教",
@@ -3234,12 +3228,6 @@
         "value": 1,
         "link": "decktypes/decktype-6ea288eb8275.html",
         "image": "../../assets/cards/BP17-041.jpg"
-      },
-      {
-        "name": "赛马娘｜法术马",
-        "value": 1,
-        "link": "decktypes/decktype-1ef829252684.html",
-        "image": "../../assets/cards/CP01-057.jpg"
       },
       {
         "name": "巫师｜八狱法",

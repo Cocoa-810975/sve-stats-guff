@@ -74,16 +74,16 @@
     ],
     "type_distribution": [
       {
+        "name": "精灵｜连击妖",
+        "value": 267,
+        "link": "decktypes/decktype-826de03f0f61.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
         "name": "梦魇｜机械梦",
         "value": 265,
         "link": "decktypes/decktype-42a5c2f5e134.html",
         "image": "../../assets/cards/BP07-SL13.jpg"
-      },
-      {
-        "name": "精灵｜连击妖",
-        "value": 256,
-        "link": "decktypes/decktype-826de03f0f61.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "梦魇｜nc梦",
@@ -170,12 +170,6 @@
         "image": "../../assets/cards/BP18-SL09.jpg"
       },
       {
-        "name": "精灵｜兽妖",
-        "value": 19,
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP13-SL01.jpg"
-      },
-      {
         "name": "主教｜护符教",
         "value": 19,
         "link": "decktypes/decktype-79c6992b28db.html",
@@ -242,6 +236,12 @@
         "image": "../../assets/cards/CP01-SL18.jpg"
       },
       {
+        "name": "精灵｜兽妖",
+        "value": 6,
+        "link": "decktypes/decktype-c2ac43fe870c.html",
+        "image": "../../assets/cards/BP13-SL01.jpg"
+      },
+      {
         "name": "梦魇｜削手梦",
         "value": 5,
         "link": "decktypes/decktype-dfb30b7dc558.html",
@@ -302,6 +302,12 @@
         "image": "../../assets/cards/ECP01-SP13.jpg"
       },
       {
+        "name": "精灵｜アネモネタイガー型",
+        "value": 2,
+        "link": "decktypes/decktype-4be3bbd0e315.html",
+        "image": "../../assets/cards/BP15-SL04.jpg"
+      },
+      {
         "name": "主教｜教皇透京教",
         "value": 2,
         "link": "decktypes/decktype-c91bb9637ff9.html",
@@ -312,12 +318,6 @@
         "value": 2,
         "link": "decktypes/decktype-7e3b69cd0c30.html",
         "image": "../../assets/cards/BP15-U04.jpg"
-      },
-      {
-        "name": "精灵｜EX妖",
-        "value": 2,
-        "link": "decktypes/decktype-b9d7b2c5bb5d.html",
-        "image": "../../assets/cards/PR-297.jpg"
       },
       {
         "name": "巫师｜小卖部法",
@@ -332,6 +332,12 @@
         "image": "../../assets/cards/BP07-052.jpg"
       },
       {
+        "name": "精灵｜连击人偶妖",
+        "value": 2,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
         "name": "偶像大师｜cute",
         "value": 1,
         "link": "decktypes/decktype-947b288c17ea.html",
@@ -342,6 +348,12 @@
         "value": 1,
         "link": "decktypes/decktype-7ea4d7128729.html",
         "image": "../../assets/cards/BP11-052.jpg"
+      },
+      {
+        "name": "精灵｜EX妖",
+        "value": 1,
+        "link": "decktypes/decktype-b9d7b2c5bb5d.html",
+        "image": "../../assets/cards/PR-297.jpg"
       },
       {
         "name": "偶像大师｜连击偶像",
@@ -402,15 +414,17 @@
         "value": 1,
         "link": "decktypes/decktype-87a84038db1f.html",
         "image": "../../assets/cards/BP11-035.jpg"
-      },
-      {
-        "name": "精灵｜连击人偶妖",
-        "value": 1,
-        "link": "decktypes/decktype-159e13c8ed5d.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
       }
     ],
     "top_types": [
+      {
+        "class": "精灵",
+        "category": "连击妖",
+        "count": 267,
+        "best": "1/248",
+        "link": "decktypes/decktype-826de03f0f61.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
       {
         "class": "梦魇",
         "category": "机械梦",
@@ -418,14 +432,6 @@
         "best": "1/248",
         "link": "decktypes/decktype-42a5c2f5e134.html",
         "image": "../../assets/cards/BP07-SL13.jpg"
-      },
-      {
-        "class": "精灵",
-        "category": "连击妖",
-        "count": 256,
-        "best": "1/248",
-        "link": "decktypes/decktype-826de03f0f61.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "class": "梦魇",
@@ -508,7 +514,7 @@
         "image": "../../assets/cards/BP18-SL19.jpg"
       }
     ],
-    "scope_summary": "截至本次周一早上9点的最后一次数据统计，总数据共收录261场有效赛事、1863套有排名记录的卡组，其中上位卡组1863套、冠军卡组317套。从上位职业分布看，梦魇673套（36.1%）、龙族364套（19.5%）构成本范围的主要出场面，冠军侧则以梦魇120套（37.9%）、精灵75套（23.7%）表现最突出。卡组类型方面，梦魇「机械梦」265套（14.2%，最好1/248）、精灵「连击妖」256套（13.7%，最好1/248）、梦魇「nc梦」253套（13.6%，最好4/248）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是梦魇「机械梦」，由ヒスイ使用，成绩为1/248，成绩系数0.0040。整体来看，前10%成绩卡组共有716套，占全部记录38.4%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "截至本次周一早上9点的最后一次数据统计，总数据共收录261场有效赛事、1863套有排名记录的卡组，其中上位卡组1863套、冠军卡组317套。从上位职业分布看，梦魇673套（36.1%）、龙族364套（19.5%）构成本范围的主要出场面，冠军侧则以梦魇120套（37.9%）、精灵75套（23.7%）表现最突出。卡组类型方面，精灵「连击妖」267套（14.3%，最好1/248）、梦魇「机械梦」265套（14.2%，最好1/248）、梦魇「nc梦」253套（13.6%，最好4/248）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是梦魇「机械梦」，由ヒスイ使用，成绩为1/248，成绩系数0.0040。整体来看，前10%成绩卡组共有716套，占全部记录38.4%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2026/01/23",
@@ -578,7 +584,7 @@
     "type_distribution": [
       {
         "name": "精灵｜连击妖",
-        "value": 22,
+        "value": 24,
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
@@ -647,12 +653,6 @@
         "value": 3,
         "link": "decktypes/decktype-61f597ab3315.html",
         "image": "../../assets/cards/BP18-SL05.jpg"
-      },
-      {
-        "name": "精灵｜兽妖",
-        "value": 2,
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP13-SL01.jpg"
       },
       {
         "name": "梦魇｜真红梦",
@@ -767,7 +767,7 @@
       {
         "class": "精灵",
         "category": "连击妖",
-        "count": 22,
+        "count": 24,
         "best": "1/30",
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
@@ -861,7 +861,7 @@
         "image": "../../assets/cards/BP18-SL05.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/01/23-2026/01/29共收录19场有效赛事、136套有排名记录的卡组，其中上位卡组136套、冠军卡组25套。从上位职业分布看，梦魇39套（28.7%）、精灵30套（22.1%）构成本范围的主要出场面，冠军侧则以梦魇10套（40.0%）、精灵7套（28.0%）表现最突出。卡组类型方面，精灵「连击妖」22套（16.2%，最好1/30）、梦魇「机械梦」19套（14.0%，最好1/22）、梦魇「nc梦」14套（10.3%，最好1/28）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是精灵「连击妖」，由まつだ使用，成绩为1/30，成绩系数0.0333。整体来看，前10%成绩卡组共有45套，占全部记录33.1%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/01/23-2026/01/29共收录19场有效赛事、136套有排名记录的卡组，其中上位卡组136套、冠军卡组25套。从上位职业分布看，梦魇39套（28.7%）、精灵30套（22.1%）构成本范围的主要出场面，冠军侧则以梦魇10套（40.0%）、精灵7套（28.0%）表现最突出。卡组类型方面，精灵「连击妖」24套（17.6%，最好1/30）、梦魇「机械梦」19套（14.0%，最好1/22）、梦魇「nc梦」14套（10.3%，最好1/28）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是精灵「连击妖」，由まつだ使用，成绩为1/30，成绩系数0.0333。整体来看，前10%成绩卡组共有45套，占全部记录33.1%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2026/01/16",
@@ -931,7 +931,7 @@
     "type_distribution": [
       {
         "name": "精灵｜连击妖",
-        "value": 33,
+        "value": 36,
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
@@ -982,12 +982,6 @@
         "value": 6,
         "link": "decktypes/decktype-61f597ab3315.html",
         "image": "../../assets/cards/BP18-SL05.jpg"
-      },
-      {
-        "name": "精灵｜兽妖",
-        "value": 4,
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP13-SL01.jpg"
       },
       {
         "name": "主教｜节奏教",
@@ -1056,6 +1050,12 @@
         "image": "../../assets/cards/PR-343.jpg"
       },
       {
+        "name": "精灵｜兽妖",
+        "value": 1,
+        "link": "decktypes/decktype-c2ac43fe870c.html",
+        "image": "../../assets/cards/BP13-SL01.jpg"
+      },
+      {
         "name": "皇家护卫｜荒野皇",
         "value": 1,
         "link": "decktypes/decktype-592a6c9d3e95.html",
@@ -1090,7 +1090,7 @@
       {
         "class": "精灵",
         "category": "连击妖",
-        "count": 33,
+        "count": 36,
         "best": "1/23",
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
@@ -1160,14 +1160,6 @@
         "image": "../../assets/cards/BP18-SL05.jpg"
       },
       {
-        "class": "精灵",
-        "category": "兽妖",
-        "count": 4,
-        "best": "1/22",
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP13-SL01.jpg"
-      },
-      {
         "class": "主教",
         "category": "节奏教",
         "count": 4,
@@ -1182,9 +1174,17 @@
         "best": "2/22",
         "link": "decktypes/decktype-522ba9eb9548.html",
         "image": "../../assets/cards/BP18-SL20.jpg"
+      },
+      {
+        "class": "皇家护卫",
+        "category": "篡夺皇",
+        "count": 2,
+        "best": "1/16",
+        "link": "decktypes/decktype-b5d06bda5b15.html",
+        "image": "../../assets/cards/BP05-SL04.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/01/16-2026/01/22共收录28场有效赛事、176套有排名记录的卡组，其中上位卡组176套、冠军卡组34套。从上位职业分布看，梦魇58套（33.0%）、精灵43套（24.4%）构成本范围的主要出场面，冠军侧则以精灵11套（32.4%）、梦魇11套（32.4%）表现最突出。卡组类型方面，精灵「连击妖」33套（18.8%，最好1/23）、梦魇「nc梦」32套（18.2%，最好1/26）、梦魇「机械梦」20套（11.4%，最好1/16）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是梦魇「nc梦」，由NG201使用，成绩为1/26，成绩系数0.0385。整体来看，前10%成绩卡组共有68套，占全部记录38.6%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/01/16-2026/01/22共收录28场有效赛事、176套有排名记录的卡组，其中上位卡组176套、冠军卡组34套。从上位职业分布看，梦魇58套（33.0%）、精灵43套（24.4%）构成本范围的主要出场面，冠军侧则以精灵11套（32.4%）、梦魇11套（32.4%）表现最突出。卡组类型方面，精灵「连击妖」36套（20.5%，最好1/23）、梦魇「nc梦」32套（18.2%，最好1/26）、梦魇「机械梦」20套（11.4%，最好1/16）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是梦魇「nc梦」，由NG201使用，成绩为1/26，成绩系数0.0385。整体来看，前10%成绩卡组共有68套，占全部记录38.6%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2026/01/09",
@@ -1268,7 +1268,7 @@
       },
       {
         "name": "精灵｜连击妖",
-        "value": 36,
+        "value": 37,
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
@@ -1399,12 +1399,6 @@
         "image": "../../assets/cards/BP16-SL15.jpg"
       },
       {
-        "name": "精灵｜兽妖",
-        "value": 1,
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP13-SL01.jpg"
-      },
-      {
         "name": "梦魇｜削手梦",
         "value": 1,
         "link": "decktypes/decktype-dfb30b7dc558.html",
@@ -1483,7 +1477,7 @@
       {
         "class": "精灵",
         "category": "连击妖",
-        "count": 36,
+        "count": 37,
         "best": "1/38",
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
@@ -1569,7 +1563,7 @@
         "image": "../../assets/cards/BP18-SL01.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/01/09-2026/01/15共收录37场有效赛事、256套有排名记录的卡组，其中上位卡组256套、冠军卡组45套。从上位职业分布看，梦魇100套（39.1%）、龙族47套（18.4%）构成本范围的主要出场面，冠军侧则以梦魇17套（37.8%）、龙族9套（20.0%）表现最突出。卡组类型方面，梦魇「nc梦」46套（18.0%，最好1/22）、精灵「连击妖」36套（14.1%，最好1/38）、梦魇「机械梦」36套（14.1%，最好1/23）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是精灵「连击妖」，由くりくす使用，成绩为1/38，成绩系数0.0263。整体来看，前10%成绩卡组共有95套，占全部记录37.1%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/01/09-2026/01/15共收录37场有效赛事、256套有排名记录的卡组，其中上位卡组256套、冠军卡组45套。从上位职业分布看，梦魇100套（39.1%）、龙族47套（18.4%）构成本范围的主要出场面，冠军侧则以梦魇17套（37.8%）、龙族9套（20.0%）表现最突出。卡组类型方面，梦魇「nc梦」46套（18.0%，最好1/22）、精灵「连击妖」37套（14.5%，最好1/38）、梦魇「机械梦」36套（14.1%，最好1/23）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是精灵「连击妖」，由くりくす使用，成绩为1/38，成绩系数0.0263。整体来看，前10%成绩卡组共有95套，占全部记录37.1%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2026/01/02",
@@ -1936,7 +1930,7 @@
     "type_distribution": [
       {
         "name": "精灵｜连击妖",
-        "value": 31,
+        "value": 32,
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
@@ -2031,12 +2025,6 @@
         "image": "../../assets/cards/BP05-SL04.jpg"
       },
       {
-        "name": "精灵｜兽妖",
-        "value": 2,
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP13-SL01.jpg"
-      },
-      {
         "name": "主教｜机械教",
         "value": 2,
         "link": "decktypes/decktype-d93287d60ff1.html",
@@ -2065,6 +2053,12 @@
         "value": 2,
         "link": "decktypes/decktype-e966f3ffc9bd.html",
         "image": "../../assets/cards/BP16-SL15.jpg"
+      },
+      {
+        "name": "精灵｜兽妖",
+        "value": 1,
+        "link": "decktypes/decktype-c2ac43fe870c.html",
+        "image": "../../assets/cards/BP13-SL01.jpg"
       },
       {
         "name": "偶像大师｜cute",
@@ -2125,7 +2119,7 @@
       {
         "class": "精灵",
         "category": "连击妖",
-        "count": 31,
+        "count": 32,
         "best": "1/28",
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
@@ -2219,7 +2213,7 @@
         "image": "../../assets/cards/BP18-SL01.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2025/12/26-2026/01/01共收录32场有效赛事、212套有排名记录的卡组，其中上位卡组212套、冠军卡组36套。从上位职业分布看，梦魇72套（34.0%）、龙族41套（19.3%）构成本范围的主要出场面，冠军侧则以龙族10套（27.8%）、梦魇9套（25.0%）表现最突出。卡组类型方面，精灵「连击妖」31套（14.6%，最好1/28）、梦魇「nc梦」28套（13.2%，最好1/13）、梦魇「机械梦」24套（11.3%，最好1/25）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是精灵「连击妖」，由瀧さん使用，成绩为1/28，成绩系数0.0357。整体来看，前10%成绩卡组共有71套，占全部记录33.5%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2025/12/26-2026/01/01共收录32场有效赛事、212套有排名记录的卡组，其中上位卡组212套、冠军卡组36套。从上位职业分布看，梦魇72套（34.0%）、龙族41套（19.3%）构成本范围的主要出场面，冠军侧则以龙族10套（27.8%）、梦魇9套（25.0%）表现最突出。卡组类型方面，精灵「连击妖」32套（15.1%，最好1/28）、梦魇「nc梦」28套（13.2%，最好1/13）、梦魇「机械梦」24套（11.3%，最好1/25）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是精灵「连击妖」，由瀧さん使用，成绩为1/28，成绩系数0.0357。整体来看，前10%成绩卡组共有71套，占全部记录33.5%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2025/12/19",
@@ -2624,7 +2618,7 @@
       },
       {
         "name": "精灵｜连击妖",
-        "value": 25,
+        "value": 27,
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
@@ -2693,12 +2687,6 @@
         "value": 3,
         "link": "decktypes/decktype-6ea288eb8275.html",
         "image": "../../assets/cards/BP17-041.jpg"
-      },
-      {
-        "name": "精灵｜兽妖",
-        "value": 2,
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP13-SL01.jpg"
       },
       {
         "name": "精灵｜透京妖",
@@ -2775,7 +2763,7 @@
       {
         "class": "精灵",
         "category": "连击妖",
-        "count": 25,
+        "count": 27,
         "best": "1/19",
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
@@ -2853,7 +2841,7 @@
         "image": "../../assets/cards/BP11-SL05.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2025/12/12-2025/12/18共收录28场有效赛事、176套有排名记录的卡组，其中上位卡组176套、冠军卡组32套。从上位职业分布看，梦魇74套（42.0%）、精灵29套（16.5%）构成本范围的主要出场面，冠军侧则以梦魇11套（34.4%）、主教8套（25.0%）表现最突出。卡组类型方面，梦魇「机械梦」34套（19.3%，最好1/24）、梦魇「nc梦」27套（15.3%，最好1/26）、精灵「连击妖」25套（14.2%，最好1/19）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是主教「节奏教」，由魚使用，成绩为1/29，成绩系数0.0345。整体来看，前10%成绩卡组共有66套，占全部记录37.5%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2025/12/12-2025/12/18共收录28场有效赛事、176套有排名记录的卡组，其中上位卡组176套、冠军卡组32套。从上位职业分布看，梦魇74套（42.0%）、精灵29套（16.5%）构成本范围的主要出场面，冠军侧则以梦魇11套（34.4%）、主教8套（25.0%）表现最突出。卡组类型方面，梦魇「机械梦」34套（19.3%，最好1/24）、梦魇「nc梦」27套（15.3%，最好1/26）、精灵「连击妖」27套（15.3%，最好1/19）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是主教「节奏教」，由魚使用，成绩为1/29，成绩系数0.0345。整体来看，前10%成绩卡组共有66套，占全部记录37.5%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2025/12/05",
@@ -2923,7 +2911,7 @@
     "type_distribution": [
       {
         "name": "精灵｜连击妖",
-        "value": 30,
+        "value": 29,
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
@@ -3006,22 +2994,28 @@
         "image": "../../assets/cards/BP07-SL04.jpg"
       },
       {
-        "name": "精灵｜兽妖",
-        "value": 2,
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP13-SL01.jpg"
-      },
-      {
         "name": "巫师｜消失法",
         "value": 2,
         "link": "decktypes/decktype-90c874a554cb.html",
         "image": "../../assets/cards/BP18-SL09.jpg"
       },
       {
+        "name": "精灵｜兽妖",
+        "value": 2,
+        "link": "decktypes/decktype-c2ac43fe870c.html",
+        "image": "../../assets/cards/BP13-SL01.jpg"
+      },
+      {
         "name": "皇家护卫｜荒野皇",
         "value": 1,
         "link": "decktypes/decktype-592a6c9d3e95.html",
         "image": "../../assets/cards/BP11-SL05.jpg"
+      },
+      {
+        "name": "精灵｜アネモネタイガー型",
+        "value": 1,
+        "link": "decktypes/decktype-4be3bbd0e315.html",
+        "image": "../../assets/cards/BP15-SL04.jpg"
       },
       {
         "name": "梦魇｜真红梦",
@@ -3066,6 +3060,12 @@
         "image": "../../assets/cards/BP07-052.jpg"
       },
       {
+        "name": "精灵｜连击人偶妖",
+        "value": 1,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
         "name": "梦魇｜削手梦",
         "value": 1,
         "link": "decktypes/decktype-dfb30b7dc558.html",
@@ -3082,19 +3082,13 @@
         "value": 1,
         "link": "decktypes/decktype-e966f3ffc9bd.html",
         "image": "../../assets/cards/BP16-SL15.jpg"
-      },
-      {
-        "name": "精灵｜EX妖",
-        "value": 1,
-        "link": "decktypes/decktype-b9d7b2c5bb5d.html",
-        "image": "../../assets/cards/PR-297.jpg"
       }
     ],
     "top_types": [
       {
         "class": "精灵",
         "category": "连击妖",
-        "count": 30,
+        "count": 29,
         "best": "1/248",
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
@@ -3188,7 +3182,7 @@
         "image": "../../assets/cards/BP17-041.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2025/12/05-2025/12/11共收录15场有效赛事、192套有排名记录的卡组，其中上位卡组192套、冠军卡组23套。从上位职业分布看，梦魇60套（31.3%）、龙族51套（26.6%）构成本范围的主要出场面，冠军侧则以梦魇9套（39.1%）、精灵7套（30.4%）表现最突出。卡组类型方面，精灵「连击妖」30套（15.6%，最好1/248）、梦魇「机械梦」26套（13.5%，最好1/248）、龙族「武斗龙」25套（13.0%，最好3/248）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是梦魇「机械梦」，由ヒスイ使用，成绩为1/248，成绩系数0.0040。整体来看，前10%成绩卡组共有113套，占全部记录58.9%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2025/12/05-2025/12/11共收录15场有效赛事、192套有排名记录的卡组，其中上位卡组192套、冠军卡组23套。从上位职业分布看，梦魇60套（31.3%）、龙族51套（26.6%）构成本范围的主要出场面，冠军侧则以梦魇9套（39.1%）、精灵7套（30.4%）表现最突出。卡组类型方面，精灵「连击妖」29套（15.1%，最好1/248）、梦魇「机械梦」26套（13.5%，最好1/248）、龙族「武斗龙」25套（13.0%，最好3/248）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是梦魇「机械梦」，由ヒスイ使用，成绩为1/248，成绩系数0.0040。整体来看，前10%成绩卡组共有113套，占全部记录58.9%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2025/11/28",
@@ -3263,16 +3257,16 @@
         "image": "../../assets/cards/BP07-SL13.jpg"
       },
       {
+        "name": "精灵｜连击妖",
+        "value": 37,
+        "link": "decktypes/decktype-826de03f0f61.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
         "name": "龙族｜大哥龙",
         "value": 36,
         "link": "decktypes/decktype-cd6d71f47cfb.html",
         "image": "../../assets/cards/BP16-SL15.jpg"
-      },
-      {
-        "name": "精灵｜连击妖",
-        "value": 35,
-        "link": "decktypes/decktype-826de03f0f61.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "梦魇｜nc梦",
@@ -3365,12 +3359,6 @@
         "image": "../../assets/cards/BP17-SL21.jpg"
       },
       {
-        "name": "精灵｜兽妖",
-        "value": 3,
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP13-SL01.jpg"
-      },
-      {
         "name": "主教｜教皇透京教",
         "value": 2,
         "link": "decktypes/decktype-c91bb9637ff9.html",
@@ -3401,6 +3389,12 @@
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
+        "name": "精灵｜兽妖",
+        "value": 1,
+        "link": "decktypes/decktype-c2ac43fe870c.html",
+        "image": "../../assets/cards/BP13-SL01.jpg"
+      },
+      {
         "name": "皇家护卫｜金币皇",
         "value": 1,
         "link": "decktypes/decktype-bab8fae9b582.html",
@@ -3429,20 +3423,20 @@
         "image": "../../assets/cards/BP07-SL13.jpg"
       },
       {
+        "class": "精灵",
+        "category": "连击妖",
+        "count": 37,
+        "best": "1/34",
+        "link": "decktypes/decktype-826de03f0f61.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
         "class": "龙族",
         "category": "大哥龙",
         "count": 36,
         "best": "1/25",
         "link": "decktypes/decktype-cd6d71f47cfb.html",
         "image": "../../assets/cards/BP16-SL15.jpg"
-      },
-      {
-        "class": "精灵",
-        "category": "连击妖",
-        "count": 35,
-        "best": "1/34",
-        "link": "decktypes/decktype-826de03f0f61.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "class": "梦魇",
@@ -3517,7 +3511,7 @@
         "image": "../../assets/cards/PR-415.jpg"
       }
     ],
-    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2025/11/28-2025/12/04共收录32场有效赛事、260套有排名记录的卡组，其中上位卡组260套、冠军卡组40套。从上位职业分布看，梦魇92套（35.4%）、龙族58套（22.3%）构成本范围的主要出场面，冠军侧则以梦魇14套（35.0%）、精灵12套（30.0%）表现最突出。卡组类型方面，梦魇「机械梦」41套（15.8%，最好1/33）、龙族「大哥龙」36套（13.8%，最好1/25）、精灵「连击妖」35套（13.5%，最好1/34）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是梦魇「蝙蝠梦」，由OROCHI使用，成绩为1/45，成绩系数0.0222。整体来看，前10%成绩卡组共有87套，占全部记录33.5%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2025/11/28-2025/12/04共收录32场有效赛事、260套有排名记录的卡组，其中上位卡组260套、冠军卡组40套。从上位职业分布看，梦魇92套（35.4%）、龙族58套（22.3%）构成本范围的主要出场面，冠军侧则以梦魇14套（35.0%）、精灵12套（30.0%）表现最突出。卡组类型方面，梦魇「机械梦」41套（15.8%，最好1/33）、精灵「连击妖」37套（14.2%，最好1/34）、龙族「大哥龙」36套（13.8%，最好1/25）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是梦魇「蝙蝠梦」，由OROCHI使用，成绩为1/45，成绩系数0.0222。整体来看，前10%成绩卡组共有87套，占全部记录33.5%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2025/11/21",
@@ -3549,7 +3543,7 @@
         "itemStyle": {
           "color": "#27ae60"
         },
-        "image": "../../assets/cards/BP13-SL01.jpg"
+        "image": "../../assets/cards/BP15-SL04.jpg"
       },
       {
         "name": "⛪ 主教",
@@ -3613,7 +3607,7 @@
       },
       {
         "name": "精灵｜连击妖",
-        "value": 24,
+        "value": 25,
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"
       },
@@ -3690,12 +3684,6 @@
         "image": "../../assets/cards/BP15-SL24.jpg"
       },
       {
-        "name": "精灵｜兽妖",
-        "value": 3,
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP13-SL01.jpg"
-      },
-      {
         "name": "主教｜护符教",
         "value": 3,
         "link": "decktypes/decktype-79c6992b28db.html",
@@ -3726,6 +3714,12 @@
         "image": "../../assets/cards/CSD02b-001.jpg"
       },
       {
+        "name": "精灵｜アネモネタイガー型",
+        "value": 1,
+        "link": "decktypes/decktype-4be3bbd0e315.html",
+        "image": "../../assets/cards/BP15-SL04.jpg"
+      },
+      {
         "name": "梦魇｜削手梦",
         "value": 1,
         "link": "decktypes/decktype-dfb30b7dc558.html",
@@ -3748,6 +3742,12 @@
         "value": 1,
         "link": "decktypes/decktype-2b0efb008539.html",
         "image": "../../assets/cards/PR-233.jpg"
+      },
+      {
+        "name": "精灵｜兽妖",
+        "value": 1,
+        "link": "decktypes/decktype-c2ac43fe870c.html",
+        "image": "../../assets/cards/BP13-SL01.jpg"
       },
       {
         "name": "龙族｜快攻龙",
@@ -3796,7 +3796,7 @@
       {
         "class": "精灵",
         "category": "连击妖",
-        "count": 24,
+        "count": 25,
         "best": "3/59",
         "link": "decktypes/decktype-826de03f0f61.html",
         "image": "../../assets/cards/ECP02-SL04.jpg"

@@ -3,14 +3,14 @@
   {
     "key": "total",
     "label": "总数据",
-    "event_count": 111,
-    "deck_count": 720,
-    "top8_count": 720,
-    "top1_count": 131,
+    "event_count": 129,
+    "deck_count": 836,
+    "top8_count": 836,
+    "top1_count": 153,
     "class_distribution": [
       {
         "name": "🐲 碧蓝幻想",
-        "value": 458,
+        "value": 527,
         "itemStyle": {
           "color": "#3f8fd1"
         },
@@ -18,7 +18,7 @@
       },
       {
         "name": "🐉 龙族",
-        "value": 72,
+        "value": 84,
         "itemStyle": {
           "color": "#e67e22"
         },
@@ -26,7 +26,7 @@
       },
       {
         "name": "🔮 巫师",
-        "value": 58,
+        "value": 68,
         "itemStyle": {
           "color": "#9b59b6"
         },
@@ -34,7 +34,7 @@
       },
       {
         "name": "⚔️ 皇家护卫",
-        "value": 44,
+        "value": 55,
         "itemStyle": {
           "color": "#3498db"
         },
@@ -42,7 +42,7 @@
       },
       {
         "name": "⛪ 主教",
-        "value": 38,
+        "value": 44,
         "itemStyle": {
           "color": "#f1c40f"
         },
@@ -50,7 +50,7 @@
       },
       {
         "name": "💀 梦魇",
-        "value": 27,
+        "value": 31,
         "itemStyle": {
           "color": "#2c3e50"
         },
@@ -58,7 +58,7 @@
       },
       {
         "name": "🍃 精灵",
-        "value": 18,
+        "value": 21,
         "itemStyle": {
           "color": "#27ae60"
         },
@@ -66,11 +66,11 @@
       },
       {
         "name": "💎 公主连结Re:Dive",
-        "value": 4,
+        "value": 5,
         "itemStyle": {
           "color": "#e91e63"
         },
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       },
       {
         "name": "🏇 赛马娘",
@@ -84,45 +84,57 @@
     "type_distribution": [
       {
         "name": "碧蓝幻想｜暗gbf",
-        "value": 175,
+        "value": 206,
         "link": "decktypes/decktype-99ca9d5f3c13.html",
         "image": "../../assets/cards/CP05-SL19.jpg"
       },
       {
         "name": "碧蓝幻想｜水gbf",
-        "value": 85,
+        "value": 101,
         "link": "decktypes/decktype-acdd830042ac.html",
         "image": "../../assets/cards/CP05-SL11.jpg"
       },
       {
         "name": "碧蓝幻想｜光gbf",
-        "value": 77,
+        "value": 88,
         "link": "decktypes/decktype-c8c31a762ed2.html",
         "image": "../../assets/cards/CP05-SL01.jpg"
       },
       {
         "name": "碧蓝幻想｜风gbf",
-        "value": 75,
+        "value": 85,
         "link": "decktypes/decktype-94d56da6fdf5.html",
         "image": "../../assets/cards/CP05-SL03.jpg"
       },
       {
         "name": "龙族｜五妹龙",
-        "value": 63,
+        "value": 75,
         "link": "decktypes/decktype-7e3b69cd0c30.html",
         "image": "../../assets/cards/BP15-SL15.jpg"
       },
       {
         "name": "皇家护卫｜雷维翁皇",
-        "value": 36,
+        "value": 44,
         "link": "decktypes/decktype-593b0d7a6099.html",
         "image": "../../assets/cards/BP21-SL08.jpg"
       },
       {
         "name": "巫师｜二妹法",
-        "value": 30,
+        "value": 34,
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "name": "主教｜控教",
+        "value": 19,
+        "link": "decktypes/decktype-da0c322184a8.html",
+        "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "name": "主教｜守护教",
+        "value": 18,
+        "link": "decktypes/decktype-75396de72bcf.html",
+        "image": "../../assets/cards/BP15-SL26.jpg"
       },
       {
         "name": "碧蓝幻想｜风水gbf",
@@ -131,46 +143,34 @@
         "image": "../../assets/cards/CP05-SL03.jpg"
       },
       {
-        "name": "主教｜守护教",
-        "value": 16,
-        "link": "decktypes/decktype-75396de72bcf.html",
-        "image": "../../assets/cards/BP15-SL26.jpg"
-      },
-      {
-        "name": "主教｜控教",
-        "value": 15,
-        "link": "decktypes/decktype-da0c322184a8.html",
-        "image": "../../assets/cards/BP15-SL24.jpg"
-      },
-      {
-        "name": "碧蓝幻想｜土gbf",
-        "value": 13,
-        "link": "decktypes/decktype-313c6e6a9522.html",
-        "image": "../../assets/cards/CP05-091.jpg"
-      },
-      {
         "name": "巫师｜学院法",
-        "value": 13,
+        "value": 15,
         "link": "decktypes/decktype-b9263fb83a8a.html",
         "image": "../../assets/cards/BP06-SL08.jpg"
       },
       {
+        "name": "碧蓝幻想｜土gbf",
+        "value": 14,
+        "link": "decktypes/decktype-313c6e6a9522.html",
+        "image": "../../assets/cards/CP05-091.jpg"
+      },
+      {
+        "name": "梦魇｜哥布林梦",
+        "value": 13,
+        "link": "decktypes/decktype-f0af484e4c57.html",
+        "image": "../../assets/cards/PR-310.jpg"
+      },
+      {
         "name": "巫师｜八狱法",
-        "value": 11,
+        "value": 12,
         "link": "decktypes/decktype-058fd7f22075.html",
         "image": "../../assets/cards/BP19-SL10.jpg"
       },
       {
         "name": "梦魇｜永火梦",
-        "value": 11,
+        "value": 12,
         "link": "decktypes/decktype-71c5492994cc.html",
         "image": "../../assets/cards/BP14-SL16.jpg"
-      },
-      {
-        "name": "梦魇｜哥布林梦",
-        "value": 11,
-        "link": "decktypes/decktype-f0af484e4c57.html",
-        "image": "../../assets/cards/PR-310.jpg"
       },
       {
         "name": "碧蓝幻想｜火gbf",
@@ -180,13 +180,13 @@
       },
       {
         "name": "皇家护卫｜金币皇",
-        "value": 7,
+        "value": 9,
         "link": "decktypes/decktype-bab8fae9b582.html",
         "image": "../../assets/cards/BP14-022.jpg"
       },
       {
         "name": "精灵｜猎人妖",
-        "value": 6,
+        "value": 8,
         "link": "decktypes/decktype-44ce1ca73386.html",
         "image": "../../assets/cards/BP20-SL01.jpg"
       },
@@ -197,16 +197,28 @@
         "image": "../../assets/cards/BP16-SL15.jpg"
       },
       {
+        "name": "梦魇｜nc梦",
+        "value": 4,
+        "link": "decktypes/decktype-bbc8f17f6035.html",
+        "image": "../../assets/cards/PR-399.jpg"
+      },
+      {
+        "name": "巫师｜超越法",
+        "value": 4,
+        "link": "decktypes/decktype-7459bf557907.html",
+        "image": "../../assets/cards/BP01-057.jpg"
+      },
+      {
         "name": "碧蓝幻想｜水火gbf",
         "value": 4,
         "link": "decktypes/decktype-68652bfd1f96.html",
         "image": "../../assets/cards/CP05-SL10.jpg"
       },
       {
-        "name": "梦魇｜nc梦",
-        "value": 3,
-        "link": "decktypes/decktype-bbc8f17f6035.html",
-        "image": "../../assets/cards/PR-399.jpg"
+        "name": "公主连结Re:Dive｜法术PCR",
+        "value": 4,
+        "link": "decktypes/decktype-deb2d8e95565.html",
+        "image": "../../assets/cards/CP04-SP02.jpg"
       },
       {
         "name": "精灵｜透京妖",
@@ -215,16 +227,10 @@
         "image": "../../assets/cards/BP18-SL01.jpg"
       },
       {
-        "name": "巫师｜超越法",
+        "name": "主教｜纹章教",
         "value": 3,
-        "link": "decktypes/decktype-7459bf557907.html",
-        "image": "../../assets/cards/BP01-057.jpg"
-      },
-      {
-        "name": "公主连结Re:Dive｜法术PCR",
-        "value": 3,
-        "link": "decktypes/decktype-deb2d8e95565.html",
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "link": "decktypes/decktype-c068a8ef6610.html",
+        "image": "../../assets/cards/BP20-093.jpg"
       },
       {
         "name": "精灵｜妖精妖",
@@ -239,12 +245,6 @@
         "image": "../../assets/cards/CP05-SL19.jpg"
       },
       {
-        "name": "主教｜水gbf",
-        "value": 2,
-        "link": "decktypes/decktype-9f7b929bf9b4.html",
-        "image": "../../assets/cards/CP05-SL21.jpg"
-      },
-      {
         "name": "精灵｜连击妖",
         "value": 2,
         "link": "decktypes/decktype-826de03f0f61.html",
@@ -254,7 +254,13 @@
         "name": "精灵｜人偶妖",
         "value": 2,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-U01.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
+      },
+      {
+        "name": "精灵｜兽妖",
+        "value": 2,
+        "link": "decktypes/decktype-c2ac43fe870c.html",
+        "image": "../../assets/cards/BP21-001.jpg"
       },
       {
         "name": "龙族｜小凤龙",
@@ -263,16 +269,16 @@
         "image": "../../assets/cards/BP16-SL15.jpg"
       },
       {
+        "name": "巫师｜星星法",
+        "value": 2,
+        "link": "decktypes/decktype-87a84038db1f.html",
+        "image": "../../assets/cards/BP11-035.jpg"
+      },
+      {
         "name": "精灵｜哥布林妖",
         "value": 2,
         "link": "decktypes/decktype-786184f4fedc.html",
         "image": "../../assets/cards/PR-310.jpg"
-      },
-      {
-        "name": "主教｜纹章教",
-        "value": 2,
-        "link": "decktypes/decktype-c068a8ef6610.html",
-        "image": "../../assets/cards/BP20-093.jpg"
       },
       {
         "name": "皇家护卫｜天使皇",
@@ -293,16 +299,16 @@
         "image": "../../assets/cards/PR-415.jpg"
       },
       {
-        "name": "精灵｜兽妖",
+        "name": "巫师｜小卖部法",
         "value": 1,
-        "link": "decktypes/decktype-c2ac43fe870c.html",
-        "image": "../../assets/cards/BP21-001.jpg"
+        "link": "decktypes/decktype-aa7a697c0ec2.html",
+        "image": "../../assets/cards/BP09-041.jpg"
       },
       {
-        "name": "巫师｜星星法",
+        "name": "主教｜护符教",
         "value": 1,
-        "link": "decktypes/decktype-87a84038db1f.html",
-        "image": "../../assets/cards/BP11-035.jpg"
+        "link": "decktypes/decktype-79c6992b28db.html",
+        "image": "../../assets/cards/BP19-SL23.jpg"
       },
       {
         "name": "赛马娘｜横马",
@@ -345,13 +351,19 @@
         "value": 1,
         "link": "decktypes/decktype-c4187e008e9c.html",
         "image": "../../assets/cards/BP18-058.jpg"
+      },
+      {
+        "name": "皇家护卫｜铺场皇",
+        "value": 1,
+        "link": "decktypes/decktype-73a3a8508e82.html",
+        "image": "../../assets/cards/BP06-SL05.jpg"
       }
     ],
     "top_types": [
       {
         "class": "碧蓝幻想",
         "category": "暗gbf",
-        "count": 175,
+        "count": 206,
         "best": "1/51",
         "link": "decktypes/decktype-99ca9d5f3c13.html",
         "image": "../../assets/cards/CP05-SL19.jpg"
@@ -359,7 +371,7 @@
       {
         "class": "碧蓝幻想",
         "category": "水gbf",
-        "count": 85,
+        "count": 101,
         "best": "1/38",
         "link": "decktypes/decktype-acdd830042ac.html",
         "image": "../../assets/cards/CP05-SL11.jpg"
@@ -367,7 +379,7 @@
       {
         "class": "碧蓝幻想",
         "category": "光gbf",
-        "count": 77,
+        "count": 88,
         "best": "1/38",
         "link": "decktypes/decktype-c8c31a762ed2.html",
         "image": "../../assets/cards/CP05-SL01.jpg"
@@ -375,7 +387,7 @@
       {
         "class": "碧蓝幻想",
         "category": "风gbf",
-        "count": 75,
+        "count": 85,
         "best": "2/53",
         "link": "decktypes/decktype-94d56da6fdf5.html",
         "image": "../../assets/cards/CP05-SL03.jpg"
@@ -383,7 +395,7 @@
       {
         "class": "龙族",
         "category": "五妹龙",
-        "count": 63,
+        "count": 75,
         "best": "1/40",
         "link": "decktypes/decktype-7e3b69cd0c30.html",
         "image": "../../assets/cards/BP15-SL15.jpg"
@@ -391,7 +403,7 @@
       {
         "class": "皇家护卫",
         "category": "雷维翁皇",
-        "count": 36,
+        "count": 44,
         "best": "1/22",
         "link": "decktypes/decktype-593b0d7a6099.html",
         "image": "../../assets/cards/BP21-SL08.jpg"
@@ -399,10 +411,26 @@
       {
         "class": "巫师",
         "category": "二妹法",
-        "count": 30,
+        "count": 34,
         "best": "2/51",
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "class": "主教",
+        "category": "控教",
+        "count": 19,
+        "best": "4/53",
+        "link": "decktypes/decktype-da0c322184a8.html",
+        "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "class": "主教",
+        "category": "守护教",
+        "count": 18,
+        "best": "3/37",
+        "link": "decktypes/decktype-75396de72bcf.html",
+        "image": "../../assets/cards/BP15-SL26.jpg"
       },
       {
         "class": "碧蓝幻想",
@@ -413,39 +441,342 @@
         "image": "../../assets/cards/CP05-SL03.jpg"
       },
       {
-        "class": "主教",
-        "category": "守护教",
-        "count": 16,
-        "best": "3/37",
-        "link": "decktypes/decktype-75396de72bcf.html",
-        "image": "../../assets/cards/BP15-SL26.jpg"
-      },
-      {
-        "class": "主教",
-        "category": "控教",
+        "class": "巫师",
+        "category": "学院法",
         "count": 15,
-        "best": "4/53",
-        "link": "decktypes/decktype-da0c322184a8.html",
-        "image": "../../assets/cards/BP15-SL24.jpg"
+        "best": "1/18",
+        "link": "decktypes/decktype-b9263fb83a8a.html",
+        "image": "../../assets/cards/BP06-SL08.jpg"
       },
       {
         "class": "碧蓝幻想",
         "category": "土gbf",
-        "count": 13,
+        "count": 14,
         "best": "1/18",
+        "link": "decktypes/decktype-313c6e6a9522.html",
+        "image": "../../assets/cards/CP05-091.jpg"
+      }
+    ],
+    "scope_summary": "截至本次周一早上9点的最后一次数据统计，总数据共收录129场有效赛事、836套有排名记录的卡组，其中上位卡组836套、冠军卡组153套。从上位职业分布看，碧蓝幻想527套（63.0%）、龙族84套（10.0%）构成本范围的主要出场面，冠军侧则以碧蓝幻想99套（64.7%）、龙族19套（12.4%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」206套（24.6%，最好1/51）、碧蓝幻想「水gbf」101套（12.1%，最好1/38）、碧蓝幻想「光gbf」88套（10.5%，最好1/38）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「风水gbf」，由ハセガワ使用，成绩为1/53，成绩系数0.0189。整体来看，前10%成绩卡组共有306套，占全部记录36.6%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+  },
+  {
+    "key": "2026/12/25",
+    "label": "2026/12/25-2026/12/31",
+    "event_count": 18,
+    "deck_count": 116,
+    "top8_count": 116,
+    "top1_count": 22,
+    "class_distribution": [
+      {
+        "name": "🐲 碧蓝幻想",
+        "value": 69,
+        "itemStyle": {
+          "color": "#3f8fd1"
+        },
+        "image": "../../assets/cards/PR-643.jpg"
+      },
+      {
+        "name": "🐉 龙族",
+        "value": 12,
+        "itemStyle": {
+          "color": "#e67e22"
+        },
+        "image": "../../assets/cards/BP15-SL15.jpg"
+      },
+      {
+        "name": "⚔️ 皇家护卫",
+        "value": 11,
+        "itemStyle": {
+          "color": "#3498db"
+        },
+        "image": "../../assets/cards/BP21-SL08.jpg"
+      },
+      {
+        "name": "🔮 巫师",
+        "value": 10,
+        "itemStyle": {
+          "color": "#9b59b6"
+        },
+        "image": "../../assets/cards/BP06-SL08.jpg"
+      },
+      {
+        "name": "⛪ 主教",
+        "value": 6,
+        "itemStyle": {
+          "color": "#f1c40f"
+        },
+        "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "name": "💀 梦魇",
+        "value": 4,
+        "itemStyle": {
+          "color": "#2c3e50"
+        },
+        "image": "../../assets/cards/PR-310.jpg"
+      },
+      {
+        "name": "🍃 精灵",
+        "value": 3,
+        "itemStyle": {
+          "color": "#27ae60"
+        },
+        "image": "../../assets/cards/BP20-SL01.jpg"
+      },
+      {
+        "name": "💎 公主连结Re:Dive",
+        "value": 1,
+        "itemStyle": {
+          "color": "#e91e63"
+        },
+        "image": "../../assets/cards/CP04-SP02.jpg"
+      }
+    ],
+    "type_distribution": [
+      {
+        "name": "碧蓝幻想｜暗gbf",
+        "value": 31,
+        "link": "decktypes/decktype-99ca9d5f3c13.html",
+        "image": "../../assets/cards/CP05-SL19.jpg"
+      },
+      {
+        "name": "碧蓝幻想｜水gbf",
+        "value": 16,
+        "link": "decktypes/decktype-acdd830042ac.html",
+        "image": "../../assets/cards/CP05-SL11.jpg"
+      },
+      {
+        "name": "龙族｜五妹龙",
+        "value": 12,
+        "link": "decktypes/decktype-7e3b69cd0c30.html",
+        "image": "../../assets/cards/BP15-SL15.jpg"
+      },
+      {
+        "name": "碧蓝幻想｜光gbf",
+        "value": 11,
+        "link": "decktypes/decktype-c8c31a762ed2.html",
+        "image": "../../assets/cards/CP05-SL01.jpg"
+      },
+      {
+        "name": "碧蓝幻想｜风gbf",
+        "value": 10,
+        "link": "decktypes/decktype-94d56da6fdf5.html",
+        "image": "../../assets/cards/CP05-SL03.jpg"
+      },
+      {
+        "name": "皇家护卫｜雷维翁皇",
+        "value": 8,
+        "link": "decktypes/decktype-593b0d7a6099.html",
+        "image": "../../assets/cards/BP21-SL08.jpg"
+      },
+      {
+        "name": "主教｜控教",
+        "value": 4,
+        "link": "decktypes/decktype-da0c322184a8.html",
+        "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "name": "巫师｜二妹法",
+        "value": 4,
+        "link": "decktypes/decktype-f04045f27752.html",
+        "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "name": "巫师｜学院法",
+        "value": 2,
+        "link": "decktypes/decktype-b9263fb83a8a.html",
+        "image": "../../assets/cards/BP06-SL08.jpg"
+      },
+      {
+        "name": "梦魇｜哥布林梦",
+        "value": 2,
+        "link": "decktypes/decktype-f0af484e4c57.html",
+        "image": "../../assets/cards/PR-310.jpg"
+      },
+      {
+        "name": "皇家护卫｜金币皇",
+        "value": 2,
+        "link": "decktypes/decktype-bab8fae9b582.html",
+        "image": "../../assets/cards/BP14-022.jpg"
+      },
+      {
+        "name": "精灵｜猎人妖",
+        "value": 2,
+        "link": "decktypes/decktype-44ce1ca73386.html",
+        "image": "../../assets/cards/BP20-SL01.jpg"
+      },
+      {
+        "name": "巫师｜八狱法",
+        "value": 1,
+        "link": "decktypes/decktype-058fd7f22075.html",
+        "image": "../../assets/cards/BP19-SL10.jpg"
+      },
+      {
+        "name": "梦魇｜永火梦",
+        "value": 1,
+        "link": "decktypes/decktype-71c5492994cc.html",
+        "image": "../../assets/cards/BP14-SL16.jpg"
+      },
+      {
+        "name": "巫师｜超越法",
+        "value": 1,
+        "link": "decktypes/decktype-7459bf557907.html",
+        "image": "../../assets/cards/BP01-057.jpg"
+      },
+      {
+        "name": "梦魇｜nc梦",
+        "value": 1,
+        "link": "decktypes/decktype-bbc8f17f6035.html",
+        "image": "../../assets/cards/PR-399.jpg"
+      },
+      {
+        "name": "巫师｜小卖部法",
+        "value": 1,
+        "link": "decktypes/decktype-aa7a697c0ec2.html",
+        "image": "../../assets/cards/BP09-041.jpg"
+      },
+      {
+        "name": "主教｜护符教",
+        "value": 1,
+        "link": "decktypes/decktype-79c6992b28db.html",
+        "image": "../../assets/cards/BP19-SL23.jpg"
+      },
+      {
+        "name": "精灵｜兽妖",
+        "value": 1,
+        "link": "decktypes/decktype-c2ac43fe870c.html",
+        "image": "../../assets/cards/BP21-001.jpg"
+      },
+      {
+        "name": "巫师｜星星法",
+        "value": 1,
+        "link": "decktypes/decktype-87a84038db1f.html",
+        "image": "../../assets/cards/BP11-035.jpg"
+      },
+      {
+        "name": "公主连结Re:Dive｜法术PCR",
+        "value": 1,
+        "link": "decktypes/decktype-deb2d8e95565.html",
+        "image": "../../assets/cards/CP04-SP02.jpg"
+      },
+      {
+        "name": "碧蓝幻想｜土gbf",
+        "value": 1,
         "link": "decktypes/decktype-313c6e6a9522.html",
         "image": "../../assets/cards/CP05-091.jpg"
       },
       {
-        "class": "巫师",
-        "category": "学院法",
-        "count": 13,
-        "best": "1/18",
-        "link": "decktypes/decktype-b9263fb83a8a.html",
-        "image": "../../assets/cards/BP06-SL08.jpg"
+        "name": "主教｜纹章教",
+        "value": 1,
+        "link": "decktypes/decktype-c068a8ef6610.html",
+        "image": "../../assets/cards/BP20-093.jpg"
+      },
+      {
+        "name": "皇家护卫｜铺场皇",
+        "value": 1,
+        "link": "decktypes/decktype-73a3a8508e82.html",
+        "image": "../../assets/cards/BP06-SL05.jpg"
       }
     ],
-    "scope_summary": "截至本次周一早上9点的最后一次数据统计，总数据共收录111场有效赛事、720套有排名记录的卡组，其中上位卡组720套、冠军卡组131套。从上位职业分布看，碧蓝幻想458套（63.6%）、龙族72套（10.0%）构成本范围的主要出场面，冠军侧则以碧蓝幻想85套（64.9%）、龙族15套（11.5%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」175套（24.3%，最好1/51）、碧蓝幻想「水gbf」85套（11.8%，最好1/38）、碧蓝幻想「光gbf」77套（10.7%，最好1/38）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「风水gbf」，由ハセガワ使用，成绩为1/53，成绩系数0.0189。整体来看，前10%成绩卡组共有265套，占全部记录36.8%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
+    "top_types": [
+      {
+        "class": "碧蓝幻想",
+        "category": "暗gbf",
+        "count": 31,
+        "best": "1/26",
+        "link": "decktypes/decktype-99ca9d5f3c13.html",
+        "image": "../../assets/cards/CP05-SL19.jpg"
+      },
+      {
+        "class": "碧蓝幻想",
+        "category": "水gbf",
+        "count": 16,
+        "best": "1/25",
+        "link": "decktypes/decktype-acdd830042ac.html",
+        "image": "../../assets/cards/CP05-SL11.jpg"
+      },
+      {
+        "class": "龙族",
+        "category": "五妹龙",
+        "count": 12,
+        "best": "1/29",
+        "link": "decktypes/decktype-7e3b69cd0c30.html",
+        "image": "../../assets/cards/BP15-SL15.jpg"
+      },
+      {
+        "class": "碧蓝幻想",
+        "category": "光gbf",
+        "count": 11,
+        "best": "1/36",
+        "link": "decktypes/decktype-c8c31a762ed2.html",
+        "image": "../../assets/cards/CP05-SL01.jpg"
+      },
+      {
+        "class": "碧蓝幻想",
+        "category": "风gbf",
+        "count": 10,
+        "best": "1/16",
+        "link": "decktypes/decktype-94d56da6fdf5.html",
+        "image": "../../assets/cards/CP05-SL03.jpg"
+      },
+      {
+        "class": "皇家护卫",
+        "category": "雷维翁皇",
+        "count": 8,
+        "best": "1/12",
+        "link": "decktypes/decktype-593b0d7a6099.html",
+        "image": "../../assets/cards/BP21-SL08.jpg"
+      },
+      {
+        "class": "主教",
+        "category": "控教",
+        "count": 4,
+        "best": "1/10",
+        "link": "decktypes/decktype-da0c322184a8.html",
+        "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "class": "巫师",
+        "category": "二妹法",
+        "count": 4,
+        "best": "6/36",
+        "link": "decktypes/decktype-f04045f27752.html",
+        "image": "../../assets/cards/BP15-SL11.jpg"
+      },
+      {
+        "class": "巫师",
+        "category": "学院法",
+        "count": 2,
+        "best": "1/9",
+        "link": "decktypes/decktype-b9263fb83a8a.html",
+        "image": "../../assets/cards/BP06-SL08.jpg"
+      },
+      {
+        "class": "梦魇",
+        "category": "哥布林梦",
+        "count": 2,
+        "best": "1/8",
+        "link": "decktypes/decktype-f0af484e4c57.html",
+        "image": "../../assets/cards/PR-310.jpg"
+      },
+      {
+        "class": "皇家护卫",
+        "category": "金币皇",
+        "count": 2,
+        "best": "2/12",
+        "link": "decktypes/decktype-bab8fae9b582.html",
+        "image": "../../assets/cards/BP14-022.jpg"
+      },
+      {
+        "class": "精灵",
+        "category": "猎人妖",
+        "count": 2,
+        "best": "2/10",
+        "link": "decktypes/decktype-44ce1ca73386.html",
+        "image": "../../assets/cards/BP20-SL01.jpg"
+      }
+    ],
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/12/25-2026/12/31共收录18场有效赛事、116套有排名记录的卡组，其中上位卡组116套、冠军卡组22套。从上位职业分布看，碧蓝幻想69套（59.5%）、龙族12套（10.3%）构成本范围的主要出场面，冠军侧则以碧蓝幻想14套（63.6%）、龙族4套（18.2%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」31套（26.7%，最好1/26）、碧蓝幻想「水gbf」16套（13.8%，最好1/25）、龙族「五妹龙」12套（10.3%，最好1/29）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「光gbf」，由あけ使用，成绩为1/36，成绩系数0.0278。整体来看，前10%成绩卡组共有41套，占全部记录35.3%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。"
   },
   {
     "key": "2026/12/18",
@@ -836,7 +1167,7 @@
         "itemStyle": {
           "color": "#f1c40f"
         },
-        "image": "../../assets/cards/CP05-SL21.jpg"
+        "image": "../../assets/cards/BP15-SL26.jpg"
       },
       {
         "name": "🍃 精灵",
@@ -852,7 +1183,7 @@
         "itemStyle": {
           "color": "#e91e63"
         },
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       }
     ],
     "type_distribution": [
@@ -911,16 +1242,16 @@
         "image": "../../assets/cards/CP05-SL02.jpg"
       },
       {
+        "name": "主教｜守护教",
+        "value": 4,
+        "link": "decktypes/decktype-75396de72bcf.html",
+        "image": "../../assets/cards/BP15-SL26.jpg"
+      },
+      {
         "name": "巫师｜八狱法",
         "value": 3,
         "link": "decktypes/decktype-058fd7f22075.html",
         "image": "../../assets/cards/BP19-SL10.jpg"
-      },
-      {
-        "name": "主教｜守护教",
-        "value": 3,
-        "link": "decktypes/decktype-75396de72bcf.html",
-        "image": "../../assets/cards/BP15-SL26.jpg"
       },
       {
         "name": "皇家护卫｜金币皇",
@@ -971,12 +1302,6 @@
         "image": "../../assets/cards/CP05-091.jpg"
       },
       {
-        "name": "主教｜水gbf",
-        "value": 1,
-        "link": "decktypes/decktype-9f7b929bf9b4.html",
-        "image": "../../assets/cards/CP05-SL21.jpg"
-      },
-      {
         "name": "精灵｜连击妖",
         "value": 1,
         "link": "decktypes/decktype-826de03f0f61.html",
@@ -1016,7 +1341,7 @@
         "name": "公主连结Re:Dive｜法术PCR",
         "value": 1,
         "link": "decktypes/decktype-deb2d8e95565.html",
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       },
       {
         "name": "精灵｜哥布林妖",
@@ -1028,7 +1353,7 @@
         "name": "精灵｜人偶妖",
         "value": 1,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-U01.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "主教｜纹章教",
@@ -1117,20 +1442,20 @@
         "image": "../../assets/cards/CP05-SL02.jpg"
       },
       {
+        "class": "主教",
+        "category": "守护教",
+        "count": 4,
+        "best": "1/10",
+        "link": "decktypes/decktype-75396de72bcf.html",
+        "image": "../../assets/cards/BP15-SL26.jpg"
+      },
+      {
         "class": "巫师",
         "category": "八狱法",
         "count": 3,
         "best": "1/35",
         "link": "decktypes/decktype-058fd7f22075.html",
         "image": "../../assets/cards/BP19-SL10.jpg"
-      },
-      {
-        "class": "主教",
-        "category": "守护教",
-        "count": 3,
-        "best": "1/8",
-        "link": "decktypes/decktype-75396de72bcf.html",
-        "image": "../../assets/cards/BP15-SL26.jpg"
       },
       {
         "class": "皇家护卫",
@@ -1213,7 +1538,7 @@
         "itemStyle": {
           "color": "#e91e63"
         },
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       },
       {
         "name": "🏇 赛马娘",
@@ -1337,7 +1662,7 @@
         "name": "公主连结Re:Dive｜法术PCR",
         "value": 1,
         "link": "decktypes/decktype-deb2d8e95565.html",
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       },
       {
         "name": "赛马娘｜横马",
@@ -1534,7 +1859,7 @@
         "itemStyle": {
           "color": "#e91e63"
         },
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       }
     ],
     "type_distribution": [
@@ -1576,7 +1901,7 @@
       },
       {
         "name": "主教｜守护教",
-        "value": 7,
+        "value": 8,
         "link": "decktypes/decktype-75396de72bcf.html",
         "image": "../../assets/cards/BP15-SL26.jpg"
       },
@@ -1662,7 +1987,7 @@
         "name": "精灵｜人偶妖",
         "value": 1,
         "link": "decktypes/decktype-4347111b0e67.html",
-        "image": "../../assets/cards/BP16-U01.jpg"
+        "image": "../../assets/cards/BP19-008.jpg"
       },
       {
         "name": "精灵｜连击妖",
@@ -1674,7 +1999,7 @@
         "name": "公主连结Re:Dive｜法术PCR",
         "value": 1,
         "link": "decktypes/decktype-deb2d8e95565.html",
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       },
       {
         "name": "主教｜耶拉教",
@@ -1687,12 +2012,6 @@
         "value": 1,
         "link": "decktypes/decktype-a5b6cb81a5c2.html",
         "image": "../../assets/cards/CP05-SL02.jpg"
-      },
-      {
-        "name": "主教｜水gbf",
-        "value": 1,
-        "link": "decktypes/decktype-9f7b929bf9b4.html",
-        "image": "../../assets/cards/CP05-SL21.jpg"
       },
       {
         "name": "龙族｜大哥龙",
@@ -1765,7 +2084,7 @@
       {
         "class": "主教",
         "category": "守护教",
-        "count": 7,
+        "count": 8,
         "best": "2/23",
         "link": "decktypes/decktype-75396de72bcf.html",
         "image": "../../assets/cards/BP15-SL26.jpg"
@@ -1818,14 +2137,14 @@
   "total": {
     "key": "total",
     "label": "总数据",
-    "event_count": 111,
-    "deck_count": 720,
-    "top8_count": 720,
-    "top1_count": 131,
+    "event_count": 129,
+    "deck_count": 836,
+    "top8_count": 836,
+    "top1_count": 153,
     "top8_class_distribution": [
       {
         "name": "🐲 碧蓝幻想",
-        "value": 458,
+        "value": 527,
         "itemStyle": {
           "color": "#3f8fd1"
         },
@@ -1833,7 +2152,7 @@
       },
       {
         "name": "🐉 龙族",
-        "value": 72,
+        "value": 84,
         "itemStyle": {
           "color": "#e67e22"
         },
@@ -1841,7 +2160,7 @@
       },
       {
         "name": "🔮 巫师",
-        "value": 58,
+        "value": 68,
         "itemStyle": {
           "color": "#9b59b6"
         },
@@ -1849,7 +2168,7 @@
       },
       {
         "name": "⚔️ 皇家护卫",
-        "value": 44,
+        "value": 55,
         "itemStyle": {
           "color": "#3498db"
         },
@@ -1857,7 +2176,7 @@
       },
       {
         "name": "⛪ 主教",
-        "value": 38,
+        "value": 44,
         "itemStyle": {
           "color": "#f1c40f"
         },
@@ -1865,7 +2184,7 @@
       },
       {
         "name": "💀 梦魇",
-        "value": 27,
+        "value": 31,
         "itemStyle": {
           "color": "#2c3e50"
         },
@@ -1873,7 +2192,7 @@
       },
       {
         "name": "🍃 精灵",
-        "value": 18,
+        "value": 21,
         "itemStyle": {
           "color": "#27ae60"
         },
@@ -1881,11 +2200,11 @@
       },
       {
         "name": "💎 公主连结Re:Dive",
-        "value": 4,
+        "value": 5,
         "itemStyle": {
           "color": "#e91e63"
         },
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       },
       {
         "name": "🏇 赛马娘",
@@ -1899,7 +2218,7 @@
     "top1_class_distribution": [
       {
         "name": "🐲 碧蓝幻想",
-        "value": 85,
+        "value": 99,
         "itemStyle": {
           "color": "#3f8fd1"
         },
@@ -1907,7 +2226,7 @@
       },
       {
         "name": "🐉 龙族",
-        "value": 15,
+        "value": 19,
         "itemStyle": {
           "color": "#e67e22"
         },
@@ -1915,7 +2234,7 @@
       },
       {
         "name": "🔮 巫师",
-        "value": 11,
+        "value": 12,
         "itemStyle": {
           "color": "#9b59b6"
         },
@@ -1923,7 +2242,7 @@
       },
       {
         "name": "⚔️ 皇家护卫",
-        "value": 9,
+        "value": 10,
         "itemStyle": {
           "color": "#3498db"
         },
@@ -1931,7 +2250,7 @@
       },
       {
         "name": "⛪ 主教",
-        "value": 5,
+        "value": 6,
         "itemStyle": {
           "color": "#f1c40f"
         },
@@ -1939,7 +2258,7 @@
       },
       {
         "name": "💀 梦魇",
-        "value": 4,
+        "value": 5,
         "itemStyle": {
           "color": "#2c3e50"
         },
@@ -1957,49 +2276,49 @@
     "type_distribution": [
       {
         "name": "碧蓝幻想｜暗gbf",
-        "value": 175,
+        "value": 206,
         "link": "decktypes/decktype-99ca9d5f3c13.html",
         "image": "../../assets/cards/CP05-SL19.jpg"
       },
       {
         "name": "碧蓝幻想｜水gbf",
-        "value": 85,
+        "value": 101,
         "link": "decktypes/decktype-acdd830042ac.html",
         "image": "../../assets/cards/CP05-SL11.jpg"
       },
       {
         "name": "碧蓝幻想｜光gbf",
-        "value": 77,
+        "value": 88,
         "link": "decktypes/decktype-c8c31a762ed2.html",
         "image": "../../assets/cards/CP05-SL01.jpg"
       },
       {
         "name": "碧蓝幻想｜风gbf",
-        "value": 75,
+        "value": 85,
         "link": "decktypes/decktype-94d56da6fdf5.html",
         "image": "../../assets/cards/CP05-SL03.jpg"
       },
       {
         "name": "龙族｜五妹龙",
-        "value": 63,
+        "value": 75,
         "link": "decktypes/decktype-7e3b69cd0c30.html",
         "image": "../../assets/cards/BP15-SL15.jpg"
       },
       {
         "name": "皇家护卫｜雷维翁皇",
-        "value": 36,
+        "value": 44,
         "link": "decktypes/decktype-593b0d7a6099.html",
         "image": "../../assets/cards/BP21-SL08.jpg"
       },
       {
         "name": "巫师｜二妹法",
-        "value": 30,
+        "value": 34,
         "link": "decktypes/decktype-f04045f27752.html",
         "image": "../../assets/cards/BP15-SL11.jpg"
       },
       {
         "name": "Others",
-        "value": 179,
+        "value": 203,
         "itemStyle": {
           "color": "#667085"
         }
@@ -2008,63 +2327,291 @@
     "top1_type_distribution": [
       {
         "name": "碧蓝幻想｜暗gbf",
-        "value": 42,
+        "value": 49,
         "link": "decktypes/decktype-99ca9d5f3c13.html",
         "image": "../../assets/cards/CP05-SL19.jpg"
       },
       {
-        "name": "碧蓝幻想｜水gbf",
-        "value": 15,
-        "link": "decktypes/decktype-acdd830042ac.html",
-        "image": "../../assets/cards/CP05-SL11.jpg"
-      },
-      {
         "name": "龙族｜五妹龙",
-        "value": 14,
+        "value": 18,
         "link": "decktypes/decktype-7e3b69cd0c30.html",
         "image": "../../assets/cards/BP15-SL15.jpg"
       },
       {
+        "name": "碧蓝幻想｜水gbf",
+        "value": 18,
+        "link": "decktypes/decktype-acdd830042ac.html",
+        "image": "../../assets/cards/CP05-SL11.jpg"
+      },
+      {
         "name": "碧蓝幻想｜光gbf",
-        "value": 12,
+        "value": 14,
         "link": "decktypes/decktype-c8c31a762ed2.html",
         "image": "../../assets/cards/CP05-SL01.jpg"
       },
       {
         "name": "碧蓝幻想｜风gbf",
-        "value": 11,
+        "value": 13,
         "link": "decktypes/decktype-94d56da6fdf5.html",
         "image": "../../assets/cards/CP05-SL03.jpg"
       },
       {
         "name": "皇家护卫｜雷维翁皇",
-        "value": 7,
+        "value": 8,
         "link": "decktypes/decktype-593b0d7a6099.html",
         "image": "../../assets/cards/BP21-SL08.jpg"
       },
       {
-        "name": "巫师｜二妹法",
-        "value": 6,
-        "link": "decktypes/decktype-f04045f27752.html",
-        "image": "../../assets/cards/BP15-SL11.jpg"
-      },
-      {
         "name": "Others",
-        "value": 24,
+        "value": 33,
         "itemStyle": {
           "color": "#667085"
         }
       }
     ],
-    "type_other_count": 179,
-    "type_other_types": 37,
-    "top1_type_other_count": 24,
-    "top1_type_other_types": 17,
-    "top1_type_others_html": "<a class=\"others-chip\" href=\"decktypes/decktype-b9263fb83a8a.html\"><b>巫师｜学院法</b><span>3套，最好成绩 1/18</span></a><a class=\"others-chip\" href=\"decktypes/decktype-186a790847f6.html\"><b>碧蓝幻想｜风水gbf</b><span>2套，最好成绩 1/53</span></a><a class=\"others-chip\" href=\"decktypes/decktype-058fd7f22075.html\"><b>巫师｜八狱法</b><span>2套，最好成绩 1/35</span></a><a class=\"others-chip\" href=\"decktypes/decktype-bbc8f17f6035.html\"><b>梦魇｜nc梦</b><span>2套，最好成绩 1/23</span></a><a class=\"others-chip\" href=\"decktypes/decktype-71c5492994cc.html\"><b>梦魇｜永火梦</b><span>2套，最好成绩 1/22</span></a><a class=\"others-chip\" href=\"decktypes/decktype-75396de72bcf.html\"><b>主教｜守护教</b><span>2套，最好成绩 1/8</span></a><a class=\"others-chip\" href=\"decktypes/decktype-bab8fae9b582.html\"><b>皇家护卫｜金币皇</b><span>1套，最好成绩 1/27</span></a><a class=\"others-chip\" href=\"decktypes/decktype-2b0efb008539.html\"><b>皇家护卫｜天使皇</b><span>1套，最好成绩 1/18</span></a><a class=\"others-chip\" href=\"decktypes/decktype-313c6e6a9522.html\"><b>碧蓝幻想｜土gbf</b><span>1套，最好成绩 1/18</span></a><a class=\"others-chip\" href=\"decktypes/decktype-1f231c2e06c0.html\"><b>碧蓝幻想｜暗风gbf</b><span>1套，最好成绩 1/17</span></a><a class=\"others-chip\" href=\"decktypes/decktype-dcd030fb1902.html\"><b>碧蓝幻想｜暗水gbf</b><span>1套，最好成绩 1/16</span></a><a class=\"others-chip\" href=\"decktypes/decktype-b9c3d7da07ee.html\"><b>主教｜节奏教</b><span>1套，最好成绩 1/11</span></a><a class=\"others-chip\" href=\"decktypes/decktype-da0c322184a8.html\"><b>主教｜控教</b><span>1套，最好成绩 1/11</span></a><a class=\"others-chip\" href=\"decktypes/decktype-9f7b929bf9b4.html\"><b>主教｜水gbf</b><span>1套，最好成绩 1/10</span></a><a class=\"others-chip\" href=\"decktypes/decktype-b839e822b2c1.html\"><b>精灵｜透京妖</b><span>1套，最好成绩 1/10</span></a><a class=\"others-chip\" href=\"decktypes/decktype-44ce1ca73386.html\"><b>精灵｜猎人妖</b><span>1套，最好成绩 1/8</span></a><a class=\"others-chip\" href=\"decktypes/decktype-cd6d71f47cfb.html\"><b>龙族｜大哥龙</b><span>1套，最好成绩 1/8</span></a>",
-    "scope_summary": "截至本次周一早上9点的最后一次数据统计，总数据共收录111场有效赛事、720套有排名记录的卡组，其中上位卡组720套、冠军卡组131套。从上位职业分布看，碧蓝幻想458套（63.6%）、龙族72套（10.0%）构成本范围的主要出场面，冠军侧则以碧蓝幻想85套（64.9%）、龙族15套（11.5%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」175套（24.3%，最好1/51）、碧蓝幻想「水gbf」85套（11.8%，最好1/38）、碧蓝幻想「光gbf」77套（10.7%，最好1/38）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「风水gbf」，由ハセガワ使用，成绩为1/53，成绩系数0.0189。整体来看，前10%成绩卡组共有265套，占全部记录36.8%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。",
-    "popular_rows": "<tr data-count=\"175\" data-wr=\"56.4\" data-best=\"0.0196\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-99ca9d5f3c13.html\">暗gbf</a></td><td style=\"text-align:center\">175</td><td style=\"text-align:center\">172-133 (56.4%)</td><td style=\"text-align:center\">1/51 (0.0196)</td></tr><tr data-count=\"85\" data-wr=\"48.5\" data-best=\"0.0263\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-acdd830042ac.html\">水gbf</a></td><td style=\"text-align:center\">85</td><td style=\"text-align:center\">66-70 (48.5%)</td><td style=\"text-align:center\">1/38 (0.0263)</td></tr><tr data-count=\"77\" data-wr=\"51.9\" data-best=\"0.0263\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-c8c31a762ed2.html\">光gbf</a></td><td style=\"text-align:center\">77</td><td style=\"text-align:center\">70-65 (51.9%)</td><td style=\"text-align:center\">1/38 (0.0263)</td></tr><tr data-count=\"75\" data-wr=\"47.1\" data-best=\"0.0377\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-94d56da6fdf5.html\">风gbf</a></td><td style=\"text-align:center\">75</td><td style=\"text-align:center\">57-64 (47.1%)</td><td style=\"text-align:center\">2/53 (0.0377)</td></tr><tr data-count=\"63\" data-wr=\"53.8\" data-best=\"0.0250\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-7e3b69cd0c30.html\">五妹龙</a></td><td style=\"text-align:center\">63</td><td style=\"text-align:center\">57-49 (53.8%)</td><td style=\"text-align:center\">1/40 (0.0250)</td></tr><tr data-count=\"36\" data-wr=\"51.7\" data-best=\"0.0455\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-593b0d7a6099.html\">雷维翁皇</a></td><td style=\"text-align:center\">36</td><td style=\"text-align:center\">31-29 (51.7%)</td><td style=\"text-align:center\">1/22 (0.0455)</td></tr><tr data-count=\"30\" data-wr=\"46.7\" data-best=\"0.0392\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-f04045f27752.html\">二妹法</a></td><td style=\"text-align:center\">30</td><td style=\"text-align:center\">21-24 (46.7%)</td><td style=\"text-align:center\">2/51 (0.0392)</td></tr><tr data-count=\"16\" data-wr=\"46.2\" data-best=\"0.0189\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-186a790847f6.html\">风水gbf</a></td><td style=\"text-align:center\">16</td><td style=\"text-align:center\">12-14 (46.2%)</td><td style=\"text-align:center\">1/53 (0.0189)</td></tr><tr data-count=\"16\" data-wr=\"41.7\" data-best=\"0.0811\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-75396de72bcf.html\">守护教</a></td><td style=\"text-align:center\">16</td><td style=\"text-align:center\">10-14 (41.7%)</td><td style=\"text-align:center\">3/37 (0.0811)</td></tr><tr data-count=\"15\" data-wr=\"41.7\" data-best=\"0.0755\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-da0c322184a8.html\">控教</a></td><td style=\"text-align:center\">15</td><td style=\"text-align:center\">10-14 (41.7%)</td><td style=\"text-align:center\">4/53 (0.0755)</td></tr><tr data-count=\"13\" data-wr=\"45.5\" data-best=\"0.0556\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-313c6e6a9522.html\">土gbf</a></td><td style=\"text-align:center\">13</td><td style=\"text-align:center\">10-12 (45.5%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"13\" data-wr=\"58.3\" data-best=\"0.0556\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9263fb83a8a.html\">学院法</a></td><td style=\"text-align:center\">13</td><td style=\"text-align:center\">14-10 (58.3%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"11\" data-wr=\"50.0\" data-best=\"0.0286\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-058fd7f22075.html\">八狱法</a></td><td style=\"text-align:center\">11</td><td style=\"text-align:center\">9-9 (50.0%)</td><td style=\"text-align:center\">1/35 (0.0286)</td></tr><tr data-count=\"11\" data-wr=\"50.0\" data-best=\"0.0455\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-71c5492994cc.html\">永火梦</a></td><td style=\"text-align:center\">11</td><td style=\"text-align:center\">9-9 (50.0%)</td><td style=\"text-align:center\">1/22 (0.0455)</td></tr><tr data-count=\"11\" data-wr=\"15.4\" data-best=\"0.2000\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-f0af484e4c57.html\">哥布林梦</a></td><td style=\"text-align:center\">11</td><td style=\"text-align:center\">2-11 (15.4%)</td><td style=\"text-align:center\">2/10 (0.2000)</td></tr><tr data-count=\"10\" data-wr=\"9.1\" data-best=\"0.1481\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-a5b6cb81a5c2.html\">火gbf</a></td><td style=\"text-align:center\">10</td><td style=\"text-align:center\">1-10 (9.1%)</td><td style=\"text-align:center\">4/27 (0.1481)</td></tr><tr data-count=\"7\" data-wr=\"40.0\" data-best=\"0.0370\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-bab8fae9b582.html\">金币皇</a></td><td style=\"text-align:center\">7</td><td style=\"text-align:center\">4-6 (40.0%)</td><td style=\"text-align:center\">1/27 (0.0370)</td></tr><tr data-count=\"6\" data-wr=\"37.5\" data-best=\"0.1250\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-44ce1ca73386.html\">猎人妖</a></td><td style=\"text-align:center\">6</td><td style=\"text-align:center\">3-5 (37.5%)</td><td style=\"text-align:center\">1/8 (0.1250)</td></tr><tr data-count=\"6\" data-wr=\"28.6\" data-best=\"0.1250\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-cd6d71f47cfb.html\">大哥龙</a></td><td style=\"text-align:center\">6</td><td style=\"text-align:center\">2-5 (28.6%)</td><td style=\"text-align:center\">1/8 (0.1250)</td></tr><tr data-count=\"4\" data-wr=\"20.0\" data-best=\"0.1667\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-68652bfd1f96.html\">水火gbf</a></td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">1-4 (20.0%)</td><td style=\"text-align:center\">3/18 (0.1667)</td></tr><tr data-count=\"3\" data-wr=\"83.3\" data-best=\"0.0435\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-bbc8f17f6035.html\">nc梦</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">5-1 (83.3%)</td><td style=\"text-align:center\">1/23 (0.0435)</td></tr><tr data-count=\"3\" data-wr=\"60.0\" data-best=\"0.1000\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-b839e822b2c1.html\">透京妖</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">3-2 (60.0%)</td><td style=\"text-align:center\">1/10 (0.1000)</td></tr><tr data-count=\"3\" data-wr=\"40.0\" data-best=\"0.1143\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-7459bf557907.html\">超越法</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">2-3 (40.0%)</td><td style=\"text-align:center\">4/35 (0.1143)</td></tr><tr data-count=\"3\" data-wr=\"25.0\" data-best=\"0.2500\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-deb2d8e95565.html\">法术PCR</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">1-3 (25.0%)</td><td style=\"text-align:center\">2/8 (0.2500)</td></tr><tr data-count=\"2\" data-wr=\"50.0\" data-best=\"0.0500\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-217b5e054fbc.html\">妖精妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">2-2 (50.0%)</td><td style=\"text-align:center\">2/40 (0.0500)</td></tr><tr data-count=\"2\" data-wr=\"75.0\" data-best=\"0.0588\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-1f231c2e06c0.html\">暗风gbf</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">3-1 (75.0%)</td><td style=\"text-align:center\">1/17 (0.0588)</td></tr><tr data-count=\"2\" data-wr=\"66.7\" data-best=\"0.1000\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-9f7b929bf9b4.html\">水gbf</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">2-1 (66.7%)</td><td style=\"text-align:center\">1/10 (0.1000)</td></tr><tr data-count=\"2\" data-wr=\"50.0\" data-best=\"0.1667\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-826de03f0f61.html\">连击妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">2-2 (50.0%)</td><td style=\"text-align:center\">3/18 (0.1667)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.1750\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-4347111b0e67.html\">人偶妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">7/40 (0.1750)</td></tr><tr data-count=\"2\" data-wr=\"33.3\" data-best=\"0.2222\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-e966f3ffc9bd.html\">小凤龙</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">1-2 (33.3%)</td><td style=\"text-align:center\">4/18 (0.2222)</td></tr><tr data-count=\"2\" data-wr=\"33.3\" data-best=\"0.2500\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-786184f4fedc.html\">哥布林妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">1-2 (33.3%)</td><td style=\"text-align:center\">2/8 (0.2500)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.3333\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-c068a8ef6610.html\">纹章教</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">3/9 (0.3333)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0556\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-2b0efb008539.html\">天使皇</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">3-0 (100.0%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0625\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-dcd030fb1902.html\">暗水gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-0 (100.0%)</td><td style=\"text-align:center\">1/16 (0.0625)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0909\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9c3d7da07ee.html\">节奏教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-0 (100.0%)</td><td style=\"text-align:center\">1/11 (0.0909)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2143\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-c2ac43fe870c.html\">兽妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/14 (0.2143)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2500\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-87a84038db1f.html\">星星法</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/12 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2727\"><td>赛马娘</td><td><a class=\"type-link\" href=\"decktypes/decktype-5a0677b37803.html\">横马</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/11 (0.2727)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2800\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-7a481475a6b5.html\">八狱梦</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/25 (0.2800)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3077\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-754c9f89f7d7.html\">耶拉教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/13 (0.3077)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3750\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-6bdb34ded311.html\">宇宙教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/8 (0.3750)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4000\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-bfb6320cd8c6.html\">跳费PCR</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/10 (0.4000)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4118\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-dfb30b7dc558.html\">削手梦</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/17 (0.4118)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.5000\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-c4187e008e9c.html\">武斗龙</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/8 (0.5000)</td></tr>",
-    "class_sections": "\n    <div class=\"class-section\" id=\"碧蓝幻想\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3f8fd1\">\n        <h2><span class=\"class-icon\">🐲</span> 碧蓝幻想</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">458 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 177</span>\n          <span class=\"stat-pill percent\">63.6%</span>\n          <span class=\"stat-pill archetypes\">10 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"true\">收起</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-99ca9d5f3c13.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗gbf</b><em>175套 (38.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-acdd830042ac.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL11.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>85套 (18.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c8c31a762ed2.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL01.jpg\" alt=\"光gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>光gbf</b><em>77套 (16.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-94d56da6fdf5.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风gbf</b><em>75套 (16.4%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-186a790847f6.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风水gbf</b><em>16套 (3.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-313c6e6a9522.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-091.jpg\" alt=\"土gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>土gbf</b><em>13套 (2.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-a5b6cb81a5c2.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL02.jpg\" alt=\"火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>火gbf</b><em>10套 (2.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-68652bfd1f96.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL10.jpg\" alt=\"水火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水火gbf</b><em>4套 (0.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-1f231c2e06c0.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗风gbf</b><em>2套 (0.4%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-dcd030fb1902.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗水gbf</b><em>1套 (0.2%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"龙族\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e67e22\">\n        <h2><span class=\"class-icon\">🐉</span> 龙族</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">72 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 28</span>\n          <span class=\"stat-pill percent\">10.0%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-7e3b69cd0c30.html\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP15-SL15.jpg\" alt=\"五妹龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>五妹龙</b><em>63套 (87.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-cd6d71f47cfb.html\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"大哥龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>大哥龙</b><em>6套 (8.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-e966f3ffc9bd.html\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"小凤龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>小凤龙</b><em>2套 (2.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c4187e008e9c.html\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP18-058.jpg\" alt=\"武斗龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>武斗龙</b><em>1套 (1.4%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"巫师\">\n      <div class=\"class-header\" style=\"border-left:5px solid #9b59b6\">\n        <h2><span class=\"class-icon\">🔮</span> 巫师</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">58 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 24</span>\n          <span class=\"stat-pill percent\">8.1%</span>\n          <span class=\"stat-pill archetypes\">5 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f04045f27752.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP15-SL11.jpg\" alt=\"二妹法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>二妹法</b><em>30套 (51.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9263fb83a8a.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP06-SL08.jpg\" alt=\"学院法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>学院法</b><em>13套 (22.4%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-058fd7f22075.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP19-SL10.jpg\" alt=\"八狱法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱法</b><em>11套 (19.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-7459bf557907.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP01-057.jpg\" alt=\"超越法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>超越法</b><em>3套 (5.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-87a84038db1f.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP11-035.jpg\" alt=\"星星法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>星星法</b><em>1套 (1.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"皇家护卫\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3498db\">\n        <h2><span class=\"class-icon\">⚔️</span> 皇家护卫</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">44 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 15</span>\n          <span class=\"stat-pill percent\">6.1%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-593b0d7a6099.html\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP21-SL08.jpg\" alt=\"雷维翁皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>雷维翁皇</b><em>36套 (81.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bab8fae9b582.html\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP14-022.jpg\" alt=\"金币皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>金币皇</b><em>7套 (15.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-2b0efb008539.html\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP09-106.jpg\" alt=\"天使皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>天使皇</b><em>1套 (2.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"主教\">\n      <div class=\"class-header\" style=\"border-left:5px solid #f1c40f\">\n        <h2><span class=\"class-icon\">⛪</span> 主教</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">38 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 12</span>\n          <span class=\"stat-pill percent\">5.3%</span>\n          <span class=\"stat-pill archetypes\">7 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-75396de72bcf.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL26.jpg\" alt=\"守护教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>守护教</b><em>16套 (42.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-da0c322184a8.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL24.jpg\" alt=\"控教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>控教</b><em>15套 (39.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-9f7b929bf9b4.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/CP05-SL21.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>2套 (5.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c068a8ef6610.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP20-093.jpg\" alt=\"纹章教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>纹章教</b><em>2套 (5.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9c3d7da07ee.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/PR-415.jpg\" alt=\"节奏教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>节奏教</b><em>1套 (2.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-754c9f89f7d7.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP18-100.jpg\" alt=\"耶拉教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>耶拉教</b><em>1套 (2.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-6bdb34ded311.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/PR-514.jpg\" alt=\"宇宙教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>宇宙教</b><em>1套 (2.6%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"梦魇\">\n      <div class=\"class-header\" style=\"border-left:5px solid #2c3e50\">\n        <h2><span class=\"class-icon\">💀</span> 梦魇</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">27 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 5</span>\n          <span class=\"stat-pill percent\">3.8%</span>\n          <span class=\"stat-pill archetypes\">5 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-71c5492994cc.html\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP14-SL16.jpg\" alt=\"永火梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>永火梦</b><em>11套 (40.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-f0af484e4c57.html\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林梦</b><em>11套 (40.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bbc8f17f6035.html\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-399.jpg\" alt=\"nc梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>nc梦</b><em>3套 (11.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-7a481475a6b5.html\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP19-080.jpg\" alt=\"八狱梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱梦</b><em>1套 (3.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-dfb30b7dc558.html\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP05-SL14.jpg\" alt=\"削手梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>削手梦</b><em>1套 (3.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"精灵\">\n      <div class=\"class-header\" style=\"border-left:5px solid #27ae60\">\n        <h2><span class=\"class-icon\">🍃</span> 精灵</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">18 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 4</span>\n          <span class=\"stat-pill percent\">2.5%</span>\n          <span class=\"stat-pill archetypes\">7 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-44ce1ca73386.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP20-SL01.jpg\" alt=\"猎人妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>猎人妖</b><em>6套 (33.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b839e822b2c1.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP18-SL01.jpg\" alt=\"透京妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>透京妖</b><em>3套 (16.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-217b5e054fbc.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP16-SL01.jpg\" alt=\"妖精妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>妖精妖</b><em>2套 (11.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-826de03f0f61.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/ECP02-SL04.jpg\" alt=\"连击妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>连击妖</b><em>2套 (11.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-4347111b0e67.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP16-U01.jpg\" alt=\"人偶妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>人偶妖</b><em>2套 (11.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-786184f4fedc.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林妖</b><em>2套 (11.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c2ac43fe870c.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP21-001.jpg\" alt=\"兽妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>兽妖</b><em>1套 (5.6%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"公主连结ReDive\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e91e63\">\n        <h2><span class=\"class-icon\">💎</span> 公主连结Re:Dive</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">4 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.6%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-deb2d8e95565.html\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/CP04-U02.jpg\" alt=\"法术PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>法术PCR</b><em>3套 (75.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bfb6320cd8c6.html\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/PR-505.jpg\" alt=\"跳费PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>跳费PCR</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"赛马娘\">\n      <div class=\"class-header\" style=\"border-left:5px solid #8bd450\">\n        <h2><span class=\"class-icon\">🏇</span> 赛马娘</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">1 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.1%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-5a0677b37803.html\" style=\"border-color:#8bd450\"><img src=\"../../assets/cards/thumbs/ECP01-005.jpg\" alt=\"横马核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>横马</b><em>1套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>",
+    "type_other_count": 203,
+    "type_other_types": 39,
+    "top1_type_other_count": 33,
+    "top1_type_other_types": 18,
+    "top1_type_others_html": "<a class=\"others-chip\" href=\"decktypes/decktype-f04045f27752.html\"><b>巫师｜二妹法</b><span>6套，最好成绩 1/14</span></a><a class=\"others-chip\" href=\"decktypes/decktype-b9263fb83a8a.html\"><b>巫师｜学院法</b><span>4套，最好成绩 1/18</span></a><a class=\"others-chip\" href=\"decktypes/decktype-75396de72bcf.html\"><b>主教｜守护教</b><span>3套，最好成绩 1/10</span></a><a class=\"others-chip\" href=\"decktypes/decktype-186a790847f6.html\"><b>碧蓝幻想｜风水gbf</b><span>2套，最好成绩 1/53</span></a><a class=\"others-chip\" href=\"decktypes/decktype-058fd7f22075.html\"><b>巫师｜八狱法</b><span>2套，最好成绩 1/35</span></a><a class=\"others-chip\" href=\"decktypes/decktype-bbc8f17f6035.html\"><b>梦魇｜nc梦</b><span>2套，最好成绩 1/23</span></a><a class=\"others-chip\" href=\"decktypes/decktype-71c5492994cc.html\"><b>梦魇｜永火梦</b><span>2套，最好成绩 1/22</span></a><a class=\"others-chip\" href=\"decktypes/decktype-da0c322184a8.html\"><b>主教｜控教</b><span>2套，最好成绩 1/11</span></a><a class=\"others-chip\" href=\"decktypes/decktype-bab8fae9b582.html\"><b>皇家护卫｜金币皇</b><span>1套，最好成绩 1/27</span></a><a class=\"others-chip\" href=\"decktypes/decktype-2b0efb008539.html\"><b>皇家护卫｜天使皇</b><span>1套，最好成绩 1/18</span></a><a class=\"others-chip\" href=\"decktypes/decktype-313c6e6a9522.html\"><b>碧蓝幻想｜土gbf</b><span>1套，最好成绩 1/18</span></a><a class=\"others-chip\" href=\"decktypes/decktype-1f231c2e06c0.html\"><b>碧蓝幻想｜暗风gbf</b><span>1套，最好成绩 1/17</span></a><a class=\"others-chip\" href=\"decktypes/decktype-dcd030fb1902.html\"><b>碧蓝幻想｜暗水gbf</b><span>1套，最好成绩 1/16</span></a><a class=\"others-chip\" href=\"decktypes/decktype-b9c3d7da07ee.html\"><b>主教｜节奏教</b><span>1套，最好成绩 1/11</span></a><a class=\"others-chip\" href=\"decktypes/decktype-b839e822b2c1.html\"><b>精灵｜透京妖</b><span>1套，最好成绩 1/10</span></a><a class=\"others-chip\" href=\"decktypes/decktype-44ce1ca73386.html\"><b>精灵｜猎人妖</b><span>1套，最好成绩 1/8</span></a><a class=\"others-chip\" href=\"decktypes/decktype-cd6d71f47cfb.html\"><b>龙族｜大哥龙</b><span>1套，最好成绩 1/8</span></a><a class=\"others-chip\" href=\"decktypes/decktype-f0af484e4c57.html\"><b>梦魇｜哥布林梦</b><span>1套，最好成绩 1/8</span></a>",
+    "scope_summary": "截至本次周一早上9点的最后一次数据统计，总数据共收录129场有效赛事、836套有排名记录的卡组，其中上位卡组836套、冠军卡组153套。从上位职业分布看，碧蓝幻想527套（63.0%）、龙族84套（10.0%）构成本范围的主要出场面，冠军侧则以碧蓝幻想99套（64.7%）、龙族19套（12.4%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」206套（24.6%，最好1/51）、碧蓝幻想「水gbf」101套（12.1%，最好1/38）、碧蓝幻想「光gbf」88套（10.5%，最好1/38）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「风水gbf」，由ハセガワ使用，成绩为1/53，成绩系数0.0189。整体来看，前10%成绩卡组共有306套，占全部记录36.6%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。",
+    "popular_rows": "<tr data-count=\"206\" data-wr=\"56.1\" data-best=\"0.0196\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-99ca9d5f3c13.html\">暗gbf</a></td><td style=\"text-align:center\">206</td><td style=\"text-align:center\">201-157 (56.1%)</td><td style=\"text-align:center\">1/51 (0.0196)</td></tr><tr data-count=\"101\" data-wr=\"49.7\" data-best=\"0.0263\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-acdd830042ac.html\">水gbf</a></td><td style=\"text-align:center\">101</td><td style=\"text-align:center\">82-83 (49.7%)</td><td style=\"text-align:center\">1/38 (0.0263)</td></tr><tr data-count=\"88\" data-wr=\"51.6\" data-best=\"0.0263\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-c8c31a762ed2.html\">光gbf</a></td><td style=\"text-align:center\">88</td><td style=\"text-align:center\">79-74 (51.6%)</td><td style=\"text-align:center\">1/38 (0.0263)</td></tr><tr data-count=\"85\" data-wr=\"47.4\" data-best=\"0.0377\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-94d56da6fdf5.html\">风gbf</a></td><td style=\"text-align:center\">85</td><td style=\"text-align:center\">65-72 (47.4%)</td><td style=\"text-align:center\">2/53 (0.0377)</td></tr><tr data-count=\"75\" data-wr=\"54.8\" data-best=\"0.0250\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-7e3b69cd0c30.html\">五妹龙</a></td><td style=\"text-align:center\">75</td><td style=\"text-align:center\">69-57 (54.8%)</td><td style=\"text-align:center\">1/40 (0.0250)</td></tr><tr data-count=\"44\" data-wr=\"50.7\" data-best=\"0.0455\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-593b0d7a6099.html\">雷维翁皇</a></td><td style=\"text-align:center\">44</td><td style=\"text-align:center\">37-36 (50.7%)</td><td style=\"text-align:center\">1/22 (0.0455)</td></tr><tr data-count=\"34\" data-wr=\"42.9\" data-best=\"0.0392\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-f04045f27752.html\">二妹法</a></td><td style=\"text-align:center\">34</td><td style=\"text-align:center\">21-28 (42.9%)</td><td style=\"text-align:center\">2/51 (0.0392)</td></tr><tr data-count=\"19\" data-wr=\"45.2\" data-best=\"0.0755\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-da0c322184a8.html\">控教</a></td><td style=\"text-align:center\">19</td><td style=\"text-align:center\">14-17 (45.2%)</td><td style=\"text-align:center\">4/53 (0.0755)</td></tr><tr data-count=\"18\" data-wr=\"44.4\" data-best=\"0.0811\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-75396de72bcf.html\">守护教</a></td><td style=\"text-align:center\">18</td><td style=\"text-align:center\">12-15 (44.4%)</td><td style=\"text-align:center\">3/37 (0.0811)</td></tr><tr data-count=\"16\" data-wr=\"46.2\" data-best=\"0.0189\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-186a790847f6.html\">风水gbf</a></td><td style=\"text-align:center\">16</td><td style=\"text-align:center\">12-14 (46.2%)</td><td style=\"text-align:center\">1/53 (0.0189)</td></tr><tr data-count=\"15\" data-wr=\"59.3\" data-best=\"0.0556\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9263fb83a8a.html\">学院法</a></td><td style=\"text-align:center\">15</td><td style=\"text-align:center\">16-11 (59.3%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"14\" data-wr=\"43.5\" data-best=\"0.0556\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-313c6e6a9522.html\">土gbf</a></td><td style=\"text-align:center\">14</td><td style=\"text-align:center\">10-13 (43.5%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"13\" data-wr=\"29.4\" data-best=\"0.1250\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-f0af484e4c57.html\">哥布林梦</a></td><td style=\"text-align:center\">13</td><td style=\"text-align:center\">5-12 (29.4%)</td><td style=\"text-align:center\">1/8 (0.1250)</td></tr><tr data-count=\"12\" data-wr=\"50.0\" data-best=\"0.0286\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-058fd7f22075.html\">八狱法</a></td><td style=\"text-align:center\">12</td><td style=\"text-align:center\">10-10 (50.0%)</td><td style=\"text-align:center\">1/35 (0.0286)</td></tr><tr data-count=\"12\" data-wr=\"47.4\" data-best=\"0.0455\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-71c5492994cc.html\">永火梦</a></td><td style=\"text-align:center\">12</td><td style=\"text-align:center\">9-10 (47.4%)</td><td style=\"text-align:center\">1/22 (0.0455)</td></tr><tr data-count=\"10\" data-wr=\"9.1\" data-best=\"0.1481\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-a5b6cb81a5c2.html\">火gbf</a></td><td style=\"text-align:center\">10</td><td style=\"text-align:center\">1-10 (9.1%)</td><td style=\"text-align:center\">4/27 (0.1481)</td></tr><tr data-count=\"9\" data-wr=\"38.5\" data-best=\"0.0370\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-bab8fae9b582.html\">金币皇</a></td><td style=\"text-align:center\">9</td><td style=\"text-align:center\">5-8 (38.5%)</td><td style=\"text-align:center\">1/27 (0.0370)</td></tr><tr data-count=\"8\" data-wr=\"36.4\" data-best=\"0.1250\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-44ce1ca73386.html\">猎人妖</a></td><td style=\"text-align:center\">8</td><td style=\"text-align:center\">4-7 (36.4%)</td><td style=\"text-align:center\">1/8 (0.1250)</td></tr><tr data-count=\"6\" data-wr=\"28.6\" data-best=\"0.1250\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-cd6d71f47cfb.html\">大哥龙</a></td><td style=\"text-align:center\">6</td><td style=\"text-align:center\">2-5 (28.6%)</td><td style=\"text-align:center\">1/8 (0.1250)</td></tr><tr data-count=\"4\" data-wr=\"75.0\" data-best=\"0.0435\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-bbc8f17f6035.html\">nc梦</a></td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">6-2 (75.0%)</td><td style=\"text-align:center\">1/23 (0.0435)</td></tr><tr data-count=\"4\" data-wr=\"33.3\" data-best=\"0.1143\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-7459bf557907.html\">超越法</a></td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">2-4 (33.3%)</td><td style=\"text-align:center\">4/35 (0.1143)</td></tr><tr data-count=\"4\" data-wr=\"20.0\" data-best=\"0.1667\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-68652bfd1f96.html\">水火gbf</a></td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">1-4 (20.0%)</td><td style=\"text-align:center\">3/18 (0.1667)</td></tr><tr data-count=\"4\" data-wr=\"20.0\" data-best=\"0.2500\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-deb2d8e95565.html\">法术PCR</a></td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">1-4 (20.0%)</td><td style=\"text-align:center\">2/8 (0.2500)</td></tr><tr data-count=\"3\" data-wr=\"60.0\" data-best=\"0.1000\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-b839e822b2c1.html\">透京妖</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">3-2 (60.0%)</td><td style=\"text-align:center\">1/10 (0.1000)</td></tr><tr data-count=\"3\" data-wr=\"0.0\" data-best=\"0.3333\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-c068a8ef6610.html\">纹章教</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">0-3 (0.0%)</td><td style=\"text-align:center\">3/9 (0.3333)</td></tr><tr data-count=\"2\" data-wr=\"50.0\" data-best=\"0.0500\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-217b5e054fbc.html\">妖精妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">2-2 (50.0%)</td><td style=\"text-align:center\">2/40 (0.0500)</td></tr><tr data-count=\"2\" data-wr=\"75.0\" data-best=\"0.0588\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-1f231c2e06c0.html\">暗风gbf</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">3-1 (75.0%)</td><td style=\"text-align:center\">1/17 (0.0588)</td></tr><tr data-count=\"2\" data-wr=\"50.0\" data-best=\"0.1667\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-826de03f0f61.html\">连击妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">2-2 (50.0%)</td><td style=\"text-align:center\">3/18 (0.1667)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.1750\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-4347111b0e67.html\">人偶妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">7/40 (0.1750)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.2143\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-c2ac43fe870c.html\">兽妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">3/14 (0.2143)</td></tr><tr data-count=\"2\" data-wr=\"33.3\" data-best=\"0.2222\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-e966f3ffc9bd.html\">小凤龙</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">1-2 (33.3%)</td><td style=\"text-align:center\">4/18 (0.2222)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.2500\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-87a84038db1f.html\">星星法</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">3/12 (0.2500)</td></tr><tr data-count=\"2\" data-wr=\"33.3\" data-best=\"0.2500\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-786184f4fedc.html\">哥布林妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">1-2 (33.3%)</td><td style=\"text-align:center\">2/8 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0556\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-2b0efb008539.html\">天使皇</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">3-0 (100.0%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0625\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-dcd030fb1902.html\">暗水gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-0 (100.0%)</td><td style=\"text-align:center\">1/16 (0.0625)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0909\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9c3d7da07ee.html\">节奏教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-0 (100.0%)</td><td style=\"text-align:center\">1/11 (0.0909)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.2500\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-aa7a697c0ec2.html\">小卖部法</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">2/8 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2500\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-79c6992b28db.html\">护符教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/16 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2727\"><td>赛马娘</td><td><a class=\"type-link\" href=\"decktypes/decktype-5a0677b37803.html\">横马</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/11 (0.2727)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2800\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-7a481475a6b5.html\">八狱梦</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/25 (0.2800)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3077\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-754c9f89f7d7.html\">耶拉教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/13 (0.3077)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3750\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-6bdb34ded311.html\">宇宙教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/8 (0.3750)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4000\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-bfb6320cd8c6.html\">跳费PCR</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/10 (0.4000)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4118\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-dfb30b7dc558.html\">削手梦</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/17 (0.4118)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.5000\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-c4187e008e9c.html\">武斗龙</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/8 (0.5000)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.5000\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-73a3a8508e82.html\">铺场皇</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/8 (0.5000)</td></tr>",
+    "class_sections": "\n    <div class=\"class-section\" id=\"碧蓝幻想\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3f8fd1\">\n        <h2><span class=\"class-icon\">🐲</span> 碧蓝幻想</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">527 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 205</span>\n          <span class=\"stat-pill percent\">63.0%</span>\n          <span class=\"stat-pill archetypes\">10 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"true\">收起</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-99ca9d5f3c13.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗gbf</b><em>206套 (39.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-acdd830042ac.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL11.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>101套 (19.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c8c31a762ed2.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL01.jpg\" alt=\"光gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>光gbf</b><em>88套 (16.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-94d56da6fdf5.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风gbf</b><em>85套 (16.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-186a790847f6.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风水gbf</b><em>16套 (3.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-313c6e6a9522.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-091.jpg\" alt=\"土gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>土gbf</b><em>14套 (2.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-a5b6cb81a5c2.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL02.jpg\" alt=\"火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>火gbf</b><em>10套 (1.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-68652bfd1f96.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL10.jpg\" alt=\"水火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水火gbf</b><em>4套 (0.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-1f231c2e06c0.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗风gbf</b><em>2套 (0.4%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-dcd030fb1902.html\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗水gbf</b><em>1套 (0.2%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"龙族\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e67e22\">\n        <h2><span class=\"class-icon\">🐉</span> 龙族</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">84 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 33</span>\n          <span class=\"stat-pill percent\">10.0%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-7e3b69cd0c30.html\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP15-SL15.jpg\" alt=\"五妹龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>五妹龙</b><em>75套 (89.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-cd6d71f47cfb.html\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"大哥龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>大哥龙</b><em>6套 (7.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-e966f3ffc9bd.html\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"小凤龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>小凤龙</b><em>2套 (2.4%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c4187e008e9c.html\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP18-058.jpg\" alt=\"武斗龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>武斗龙</b><em>1套 (1.2%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"巫师\">\n      <div class=\"class-header\" style=\"border-left:5px solid #9b59b6\">\n        <h2><span class=\"class-icon\">🔮</span> 巫师</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">68 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 26</span>\n          <span class=\"stat-pill percent\">8.1%</span>\n          <span class=\"stat-pill archetypes\">6 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f04045f27752.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP15-SL11.jpg\" alt=\"二妹法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>二妹法</b><em>34套 (50.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9263fb83a8a.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP06-SL08.jpg\" alt=\"学院法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>学院法</b><em>15套 (22.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-058fd7f22075.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP19-SL10.jpg\" alt=\"八狱法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱法</b><em>12套 (17.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-7459bf557907.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP01-057.jpg\" alt=\"超越法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>超越法</b><em>4套 (5.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-87a84038db1f.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP11-035.jpg\" alt=\"星星法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>星星法</b><em>2套 (2.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-aa7a697c0ec2.html\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP09-041.jpg\" alt=\"小卖部法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>小卖部法</b><em>1套 (1.5%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"皇家护卫\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3498db\">\n        <h2><span class=\"class-icon\">⚔️</span> 皇家护卫</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">55 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 19</span>\n          <span class=\"stat-pill percent\">6.6%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-593b0d7a6099.html\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP21-SL08.jpg\" alt=\"雷维翁皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>雷维翁皇</b><em>44套 (80.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bab8fae9b582.html\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP14-022.jpg\" alt=\"金币皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>金币皇</b><em>9套 (16.4%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-2b0efb008539.html\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP09-106.jpg\" alt=\"天使皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>天使皇</b><em>1套 (1.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-73a3a8508e82.html\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP06-SL05.jpg\" alt=\"铺场皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>铺场皇</b><em>1套 (1.8%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"主教\">\n      <div class=\"class-header\" style=\"border-left:5px solid #f1c40f\">\n        <h2><span class=\"class-icon\">⛪</span> 主教</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">44 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 13</span>\n          <span class=\"stat-pill percent\">5.3%</span>\n          <span class=\"stat-pill archetypes\">7 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-da0c322184a8.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL24.jpg\" alt=\"控教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>控教</b><em>19套 (43.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-75396de72bcf.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL26.jpg\" alt=\"守护教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>守护教</b><em>18套 (40.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c068a8ef6610.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP20-093.jpg\" alt=\"纹章教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>纹章教</b><em>3套 (6.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9c3d7da07ee.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/PR-415.jpg\" alt=\"节奏教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>节奏教</b><em>1套 (2.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-79c6992b28db.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP19-SL23.jpg\" alt=\"护符教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>护符教</b><em>1套 (2.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-754c9f89f7d7.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP18-100.jpg\" alt=\"耶拉教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>耶拉教</b><em>1套 (2.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-6bdb34ded311.html\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/PR-514.jpg\" alt=\"宇宙教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>宇宙教</b><em>1套 (2.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"梦魇\">\n      <div class=\"class-header\" style=\"border-left:5px solid #2c3e50\">\n        <h2><span class=\"class-icon\">💀</span> 梦魇</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">31 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 6</span>\n          <span class=\"stat-pill percent\">3.7%</span>\n          <span class=\"stat-pill archetypes\">5 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f0af484e4c57.html\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林梦</b><em>13套 (41.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-71c5492994cc.html\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP14-SL16.jpg\" alt=\"永火梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>永火梦</b><em>12套 (38.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bbc8f17f6035.html\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-399.jpg\" alt=\"nc梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>nc梦</b><em>4套 (12.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-7a481475a6b5.html\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP19-080.jpg\" alt=\"八狱梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱梦</b><em>1套 (3.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-dfb30b7dc558.html\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP05-SL14.jpg\" alt=\"削手梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>削手梦</b><em>1套 (3.2%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"精灵\">\n      <div class=\"class-header\" style=\"border-left:5px solid #27ae60\">\n        <h2><span class=\"class-icon\">🍃</span> 精灵</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">21 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 4</span>\n          <span class=\"stat-pill percent\">2.5%</span>\n          <span class=\"stat-pill archetypes\">7 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-44ce1ca73386.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP20-SL01.jpg\" alt=\"猎人妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>猎人妖</b><em>8套 (38.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b839e822b2c1.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP18-SL01.jpg\" alt=\"透京妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>透京妖</b><em>3套 (14.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-217b5e054fbc.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP16-SL01.jpg\" alt=\"妖精妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>妖精妖</b><em>2套 (9.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-826de03f0f61.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/ECP02-SL04.jpg\" alt=\"连击妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>连击妖</b><em>2套 (9.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-4347111b0e67.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP19-008.jpg\" alt=\"人偶妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>人偶妖</b><em>2套 (9.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c2ac43fe870c.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP21-001.jpg\" alt=\"兽妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>兽妖</b><em>2套 (9.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-786184f4fedc.html\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林妖</b><em>2套 (9.5%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"公主连结ReDive\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e91e63\">\n        <h2><span class=\"class-icon\">💎</span> 公主连结Re:Dive</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">5 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.6%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-deb2d8e95565.html\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/CP04-SP02.jpg\" alt=\"法术PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>法术PCR</b><em>4套 (80.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bfb6320cd8c6.html\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/PR-505.jpg\" alt=\"跳费PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>跳费PCR</b><em>1套 (20.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"赛马娘\">\n      <div class=\"class-header\" style=\"border-left:5px solid #8bd450\">\n        <h2><span class=\"class-icon\">🏇</span> 赛马娘</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">1 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.1%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-5a0677b37803.html\" style=\"border-color:#8bd450\"><img src=\"../../assets/cards/thumbs/ECP01-005.jpg\" alt=\"横马核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>横马</b><em>1套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>",
     "nav_links": "<a href=\"#碧蓝幻想\">🐲 碧蓝幻想</a><a href=\"#龙族\">🐉 龙族</a><a href=\"#巫师\">🔮 巫师</a><a href=\"#皇家护卫\">⚔️ 皇家护卫</a><a href=\"#主教\">⛪ 主教</a><a href=\"#梦魇\">💀 梦魇</a><a href=\"#精灵\">🍃 精灵</a><a href=\"#公主连结ReDive\">💎 公主连结Re:Dive</a><a href=\"#赛马娘\">🏇 赛马娘</a>"
+  },
+  "2026/12/25": {
+    "key": "2026/12/25",
+    "label": "2026/12/25-2026/12/31",
+    "event_count": 18,
+    "deck_count": 116,
+    "top8_count": 116,
+    "top1_count": 22,
+    "top8_class_distribution": [
+      {
+        "name": "🐲 碧蓝幻想",
+        "value": 69,
+        "itemStyle": {
+          "color": "#3f8fd1"
+        },
+        "image": "../../assets/cards/PR-643.jpg"
+      },
+      {
+        "name": "🐉 龙族",
+        "value": 12,
+        "itemStyle": {
+          "color": "#e67e22"
+        },
+        "image": "../../assets/cards/BP15-SL15.jpg"
+      },
+      {
+        "name": "⚔️ 皇家护卫",
+        "value": 11,
+        "itemStyle": {
+          "color": "#3498db"
+        },
+        "image": "../../assets/cards/BP21-SL08.jpg"
+      },
+      {
+        "name": "🔮 巫师",
+        "value": 10,
+        "itemStyle": {
+          "color": "#9b59b6"
+        },
+        "image": "../../assets/cards/BP06-SL08.jpg"
+      },
+      {
+        "name": "⛪ 主教",
+        "value": 6,
+        "itemStyle": {
+          "color": "#f1c40f"
+        },
+        "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "name": "💀 梦魇",
+        "value": 4,
+        "itemStyle": {
+          "color": "#2c3e50"
+        },
+        "image": "../../assets/cards/PR-310.jpg"
+      },
+      {
+        "name": "🍃 精灵",
+        "value": 3,
+        "itemStyle": {
+          "color": "#27ae60"
+        },
+        "image": "../../assets/cards/BP20-SL01.jpg"
+      },
+      {
+        "name": "💎 公主连结Re:Dive",
+        "value": 1,
+        "itemStyle": {
+          "color": "#e91e63"
+        },
+        "image": "../../assets/cards/CP04-SP02.jpg"
+      }
+    ],
+    "top1_class_distribution": [
+      {
+        "name": "🐲 碧蓝幻想",
+        "value": 14,
+        "itemStyle": {
+          "color": "#3f8fd1"
+        },
+        "image": "../../assets/cards/PR-643.jpg"
+      },
+      {
+        "name": "🐉 龙族",
+        "value": 4,
+        "itemStyle": {
+          "color": "#e67e22"
+        },
+        "image": "../../assets/cards/BP15-SL15.jpg"
+      },
+      {
+        "name": "🔮 巫师",
+        "value": 1,
+        "itemStyle": {
+          "color": "#9b59b6"
+        },
+        "image": "../../assets/cards/BP06-SL08.jpg"
+      },
+      {
+        "name": "⛪ 主教",
+        "value": 1,
+        "itemStyle": {
+          "color": "#f1c40f"
+        },
+        "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "name": "⚔️ 皇家护卫",
+        "value": 1,
+        "itemStyle": {
+          "color": "#3498db"
+        },
+        "image": "../../assets/cards/BP21-SL08.jpg"
+      },
+      {
+        "name": "💀 梦魇",
+        "value": 1,
+        "itemStyle": {
+          "color": "#2c3e50"
+        },
+        "image": "../../assets/cards/PR-310.jpg"
+      }
+    ],
+    "type_distribution": [
+      {
+        "name": "碧蓝幻想｜暗gbf",
+        "value": 31,
+        "link": "decktypes/decktype-99ca9d5f3c13.html",
+        "image": "../../assets/cards/CP05-SL19.jpg"
+      },
+      {
+        "name": "碧蓝幻想｜水gbf",
+        "value": 16,
+        "link": "decktypes/decktype-acdd830042ac.html",
+        "image": "../../assets/cards/CP05-SL11.jpg"
+      },
+      {
+        "name": "龙族｜五妹龙",
+        "value": 12,
+        "link": "decktypes/decktype-7e3b69cd0c30.html",
+        "image": "../../assets/cards/BP15-SL15.jpg"
+      },
+      {
+        "name": "碧蓝幻想｜光gbf",
+        "value": 11,
+        "link": "decktypes/decktype-c8c31a762ed2.html",
+        "image": "../../assets/cards/CP05-SL01.jpg"
+      },
+      {
+        "name": "碧蓝幻想｜风gbf",
+        "value": 10,
+        "link": "decktypes/decktype-94d56da6fdf5.html",
+        "image": "../../assets/cards/CP05-SL03.jpg"
+      },
+      {
+        "name": "皇家护卫｜雷维翁皇",
+        "value": 8,
+        "link": "decktypes/decktype-593b0d7a6099.html",
+        "image": "../../assets/cards/BP21-SL08.jpg"
+      },
+      {
+        "name": "Others",
+        "value": 28,
+        "itemStyle": {
+          "color": "#667085"
+        }
+      }
+    ],
+    "top1_type_distribution": [
+      {
+        "name": "碧蓝幻想｜暗gbf",
+        "value": 7,
+        "link": "decktypes/decktype-99ca9d5f3c13.html",
+        "image": "../../assets/cards/CP05-SL19.jpg"
+      },
+      {
+        "name": "龙族｜五妹龙",
+        "value": 4,
+        "link": "decktypes/decktype-7e3b69cd0c30.html",
+        "image": "../../assets/cards/BP15-SL15.jpg"
+      },
+      {
+        "name": "碧蓝幻想｜水gbf",
+        "value": 3,
+        "link": "decktypes/decktype-acdd830042ac.html",
+        "image": "../../assets/cards/CP05-SL11.jpg"
+      },
+      {
+        "name": "碧蓝幻想｜光gbf",
+        "value": 2,
+        "link": "decktypes/decktype-c8c31a762ed2.html",
+        "image": "../../assets/cards/CP05-SL01.jpg"
+      },
+      {
+        "name": "碧蓝幻想｜风gbf",
+        "value": 2,
+        "link": "decktypes/decktype-94d56da6fdf5.html",
+        "image": "../../assets/cards/CP05-SL03.jpg"
+      },
+      {
+        "name": "皇家护卫｜雷维翁皇",
+        "value": 1,
+        "link": "decktypes/decktype-593b0d7a6099.html",
+        "image": "../../assets/cards/BP21-SL08.jpg"
+      },
+      {
+        "name": "主教｜控教",
+        "value": 1,
+        "link": "decktypes/decktype-da0c322184a8.html",
+        "image": "../../assets/cards/BP15-SL24.jpg"
+      },
+      {
+        "name": "巫师｜学院法",
+        "value": 1,
+        "link": "decktypes/decktype-b9263fb83a8a.html",
+        "image": "../../assets/cards/BP06-SL08.jpg"
+      },
+      {
+        "name": "梦魇｜哥布林梦",
+        "value": 1,
+        "link": "decktypes/decktype-f0af484e4c57.html",
+        "image": "../../assets/cards/PR-310.jpg"
+      }
+    ],
+    "type_other_count": 28,
+    "type_other_types": 18,
+    "top1_type_other_count": 0,
+    "top1_type_other_types": 0,
+    "top1_type_others_html": "<span class=\"others-empty\">无</span>",
+    "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/12/25-2026/12/31共收录18场有效赛事、116套有排名记录的卡组，其中上位卡组116套、冠军卡组22套。从上位职业分布看，碧蓝幻想69套（59.5%）、龙族12套（10.3%）构成本范围的主要出场面，冠军侧则以碧蓝幻想14套（63.6%）、龙族4套（18.2%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」31套（26.7%，最好1/26）、碧蓝幻想「水gbf」16套（13.8%，最好1/25）、龙族「五妹龙」12套（10.3%，最好1/29）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「光gbf」，由あけ使用，成绩为1/36，成绩系数0.0278。整体来看，前10%成绩卡组共有41套，占全部记录35.3%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。",
+    "popular_rows": "<tr data-count=\"31\" data-wr=\"54.7\" data-best=\"0.0385\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F12%2F25\">暗gbf</a></td><td style=\"text-align:center\">31</td><td style=\"text-align:center\">29-24 (54.7%)</td><td style=\"text-align:center\">1/26 (0.0385)</td></tr><tr data-count=\"16\" data-wr=\"55.2\" data-best=\"0.0400\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F12%2F25\">水gbf</a></td><td style=\"text-align:center\">16</td><td style=\"text-align:center\">16-13 (55.2%)</td><td style=\"text-align:center\">1/25 (0.0400)</td></tr><tr data-count=\"12\" data-wr=\"60.0\" data-best=\"0.0345\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F12%2F25\">五妹龙</a></td><td style=\"text-align:center\">12</td><td style=\"text-align:center\">12-8 (60.0%)</td><td style=\"text-align:center\">1/29 (0.0345)</td></tr><tr data-count=\"11\" data-wr=\"50.0\" data-best=\"0.0278\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F12%2F25\">光gbf</a></td><td style=\"text-align:center\">11</td><td style=\"text-align:center\">9-9 (50.0%)</td><td style=\"text-align:center\">1/36 (0.0278)</td></tr><tr data-count=\"10\" data-wr=\"50.0\" data-best=\"0.0625\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F12%2F25\">风gbf</a></td><td style=\"text-align:center\">10</td><td style=\"text-align:center\">8-8 (50.0%)</td><td style=\"text-align:center\">1/16 (0.0625)</td></tr><tr data-count=\"8\" data-wr=\"46.2\" data-best=\"0.0833\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F12%2F25\">雷维翁皇</a></td><td style=\"text-align:center\">8</td><td style=\"text-align:center\">6-7 (46.2%)</td><td style=\"text-align:center\">1/12 (0.0833)</td></tr><tr data-count=\"4\" data-wr=\"57.1\" data-best=\"0.1000\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F12%2F25\">控教</a></td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">4-3 (57.1%)</td><td style=\"text-align:center\">1/10 (0.1000)</td></tr><tr data-count=\"4\" data-wr=\"0.0\" data-best=\"0.1667\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F12%2F25\">二妹法</a></td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">0-4 (0.0%)</td><td style=\"text-align:center\">6/36 (0.1667)</td></tr><tr data-count=\"2\" data-wr=\"66.7\" data-best=\"0.1111\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F12%2F25\">学院法</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">2-1 (66.7%)</td><td style=\"text-align:center\">1/9 (0.1111)</td></tr><tr data-count=\"2\" data-wr=\"75.0\" data-best=\"0.1250\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F12%2F25\">哥布林梦</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">3-1 (75.0%)</td><td style=\"text-align:center\">1/8 (0.1250)</td></tr><tr data-count=\"2\" data-wr=\"33.3\" data-best=\"0.1667\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F12%2F25\">金币皇</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">1-2 (33.3%)</td><td style=\"text-align:center\">2/12 (0.1667)</td></tr><tr data-count=\"2\" data-wr=\"33.3\" data-best=\"0.2000\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-44ce1ca73386.html?scope=2026%2F12%2F25\">猎人妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">1-2 (33.3%)</td><td style=\"text-align:center\">2/10 (0.2000)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.1667\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-058fd7f22075.html?scope=2026%2F12%2F25\">八狱法</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">2/12 (0.1667)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2000\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F12%2F25\">永火梦</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">5/25 (0.2000)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2069\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-7459bf557907.html?scope=2026%2F12%2F25\">超越法</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">6/29 (0.2069)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.2222\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-bbc8f17f6035.html?scope=2026%2F12%2F25\">nc梦</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">2/9 (0.2222)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.2500\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-aa7a697c0ec2.html?scope=2026%2F12%2F25\">小卖部法</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">2/8 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2500\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-79c6992b28db.html?scope=2026%2F12%2F25\">护符教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/16 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3000\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-c2ac43fe870c.html?scope=2026%2F12%2F25\">兽妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/10 (0.3000)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3333\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-87a84038db1f.html?scope=2026%2F12%2F25\">星星法</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/9 (0.3333)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3750\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F12%2F25\">法术PCR</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/8 (0.3750)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4444\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F12%2F25\">土gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/9 (0.4444)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4444\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-c068a8ef6610.html?scope=2026%2F12%2F25\">纹章教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/9 (0.4444)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.5000\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-73a3a8508e82.html?scope=2026%2F12%2F25\">铺场皇</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/8 (0.5000)</td></tr>",
+    "class_sections": "\n    <div class=\"class-section\" id=\"碧蓝幻想\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3f8fd1\">\n        <h2><span class=\"class-icon\">🐲</span> 碧蓝幻想</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">69 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 28</span>\n          <span class=\"stat-pill percent\">59.5%</span>\n          <span class=\"stat-pill archetypes\">5 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"true\">收起</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F12%2F25\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗gbf</b><em>31套 (44.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F12%2F25\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL11.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>16套 (23.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F12%2F25\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL01.jpg\" alt=\"光gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>光gbf</b><em>11套 (15.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F12%2F25\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风gbf</b><em>10套 (14.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F12%2F25\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-091.jpg\" alt=\"土gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>土gbf</b><em>1套 (1.4%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"龙族\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e67e22\">\n        <h2><span class=\"class-icon\">🐉</span> 龙族</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">12 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 5</span>\n          <span class=\"stat-pill percent\">10.3%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F12%2F25\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP15-SL15.jpg\" alt=\"五妹龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>五妹龙</b><em>12套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"巫师\">\n      <div class=\"class-header\" style=\"border-left:5px solid #9b59b6\">\n        <h2><span class=\"class-icon\">🔮</span> 巫师</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">10 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 2</span>\n          <span class=\"stat-pill percent\">8.6%</span>\n          <span class=\"stat-pill archetypes\">6 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F12%2F25\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP15-SL11.jpg\" alt=\"二妹法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>二妹法</b><em>4套 (40.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F12%2F25\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP06-SL08.jpg\" alt=\"学院法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>学院法</b><em>2套 (20.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-058fd7f22075.html?scope=2026%2F12%2F25\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP19-SL10.jpg\" alt=\"八狱法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱法</b><em>1套 (10.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-7459bf557907.html?scope=2026%2F12%2F25\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP01-057.jpg\" alt=\"超越法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>超越法</b><em>1套 (10.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-aa7a697c0ec2.html?scope=2026%2F12%2F25\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP09-041.jpg\" alt=\"小卖部法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>小卖部法</b><em>1套 (10.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-87a84038db1f.html?scope=2026%2F12%2F25\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP11-035.jpg\" alt=\"星星法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>星星法</b><em>1套 (10.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"皇家护卫\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3498db\">\n        <h2><span class=\"class-icon\">⚔️</span> 皇家护卫</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">11 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 4</span>\n          <span class=\"stat-pill percent\">9.5%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F12%2F25\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP21-SL08.jpg\" alt=\"雷维翁皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>雷维翁皇</b><em>8套 (72.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F12%2F25\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP14-022.jpg\" alt=\"金币皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>金币皇</b><em>2套 (18.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-73a3a8508e82.html?scope=2026%2F12%2F25\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP06-SL05.jpg\" alt=\"铺场皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>铺场皇</b><em>1套 (9.1%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"主教\">\n      <div class=\"class-header\" style=\"border-left:5px solid #f1c40f\">\n        <h2><span class=\"class-icon\">⛪</span> 主教</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">6 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 1</span>\n          <span class=\"stat-pill percent\">5.2%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F12%2F25\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL24.jpg\" alt=\"控教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>控教</b><em>4套 (66.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-79c6992b28db.html?scope=2026%2F12%2F25\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP19-SL23.jpg\" alt=\"护符教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>护符教</b><em>1套 (16.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c068a8ef6610.html?scope=2026%2F12%2F25\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP20-093.jpg\" alt=\"纹章教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>纹章教</b><em>1套 (16.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"梦魇\">\n      <div class=\"class-header\" style=\"border-left:5px solid #2c3e50\">\n        <h2><span class=\"class-icon\">💀</span> 梦魇</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">4 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 1</span>\n          <span class=\"stat-pill percent\">3.4%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F12%2F25\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林梦</b><em>2套 (50.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F12%2F25\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP14-SL16.jpg\" alt=\"永火梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>永火梦</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bbc8f17f6035.html?scope=2026%2F12%2F25\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-399.jpg\" alt=\"nc梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>nc梦</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"精灵\">\n      <div class=\"class-header\" style=\"border-left:5px solid #27ae60\">\n        <h2><span class=\"class-icon\">🍃</span> 精灵</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">3 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">2.6%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-44ce1ca73386.html?scope=2026%2F12%2F25\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP20-SL01.jpg\" alt=\"猎人妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>猎人妖</b><em>2套 (66.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c2ac43fe870c.html?scope=2026%2F12%2F25\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP21-001.jpg\" alt=\"兽妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>兽妖</b><em>1套 (33.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"公主连结ReDive\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e91e63\">\n        <h2><span class=\"class-icon\">💎</span> 公主连结Re:Dive</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">1 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.9%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F12%2F25\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/CP04-SP02.jpg\" alt=\"法术PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>法术PCR</b><em>1套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>",
+    "nav_links": "<a href=\"#碧蓝幻想\">🐲 碧蓝幻想</a><a href=\"#龙族\">🐉 龙族</a><a href=\"#巫师\">🔮 巫师</a><a href=\"#皇家护卫\">⚔️ 皇家护卫</a><a href=\"#主教\">⛪ 主教</a><a href=\"#梦魇\">💀 梦魇</a><a href=\"#精灵\">🍃 精灵</a><a href=\"#公主连结ReDive\">💎 公主连结Re:Dive</a>"
   },
   "2026/12/18": {
     "key": "2026/12/18",
@@ -2361,7 +2908,7 @@
         "itemStyle": {
           "color": "#f1c40f"
         },
-        "image": "../../assets/cards/CP05-SL21.jpg"
+        "image": "../../assets/cards/BP15-SL26.jpg"
       },
       {
         "name": "🍃 精灵",
@@ -2377,7 +2924,7 @@
         "itemStyle": {
           "color": "#e91e63"
         },
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       }
     ],
     "top1_class_distribution": [
@@ -2411,7 +2958,7 @@
         "itemStyle": {
           "color": "#f1c40f"
         },
-        "image": "../../assets/cards/CP05-SL21.jpg"
+        "image": "../../assets/cards/BP15-SL26.jpg"
       },
       {
         "name": "⚔️ 皇家护卫",
@@ -2519,6 +3066,12 @@
         "image": "../../assets/cards/BP21-SL08.jpg"
       },
       {
+        "name": "主教｜守护教",
+        "value": 2,
+        "link": "decktypes/decktype-75396de72bcf.html",
+        "image": "../../assets/cards/BP15-SL26.jpg"
+      },
+      {
         "name": "巫师｜二妹法",
         "value": 2,
         "link": "decktypes/decktype-f04045f27752.html",
@@ -2526,20 +3079,20 @@
       },
       {
         "name": "Others",
-        "value": 3,
+        "value": 1,
         "itemStyle": {
           "color": "#667085"
         }
       }
     ],
     "type_other_count": 53,
-    "type_other_types": 25,
-    "top1_type_other_count": 3,
-    "top1_type_other_types": 3,
-    "top1_type_others_html": "<a class=\"others-chip\" href=\"decktypes/decktype-bbc8f17f6035.html?scope=2026%2F12%2F11\"><b>梦魇｜nc梦</b><span>1套，最好成绩 1/23</span></a><a class=\"others-chip\" href=\"decktypes/decktype-9f7b929bf9b4.html?scope=2026%2F12%2F11\"><b>主教｜水gbf</b><span>1套，最好成绩 1/10</span></a><a class=\"others-chip\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F12%2F11\"><b>主教｜守护教</b><span>1套，最好成绩 1/8</span></a>",
+    "type_other_types": 24,
+    "top1_type_other_count": 1,
+    "top1_type_other_types": 1,
+    "top1_type_others_html": "<a class=\"others-chip\" href=\"decktypes/decktype-bbc8f17f6035.html?scope=2026%2F12%2F11\"><b>梦魇｜nc梦</b><span>1套，最好成绩 1/23</span></a>",
     "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/12/11-2026/12/17共收录29场有效赛事、204套有排名记录的卡组，其中上位卡组204套、冠军卡组39套。从上位职业分布看，碧蓝幻想128套（62.7%）、龙族25套（12.3%）构成本范围的主要出场面，冠军侧则以碧蓝幻想23套（59.0%）、巫师6套（15.4%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」54套（26.5%，最好1/47）、碧蓝幻想「水gbf」24套（11.8%，最好1/29）、碧蓝幻想「光gbf」23套（11.3%，最好1/38）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「暗gbf」，由べるて使用，成绩为1/47，成绩系数0.0213。整体来看，前10%成绩卡组共有71套，占全部记录34.8%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。",
-    "popular_rows": "<tr data-count=\"54\" data-wr=\"55.3\" data-best=\"0.0213\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F12%2F11\">暗gbf</a></td><td style=\"text-align:center\">54</td><td style=\"text-align:center\">52-42 (55.3%)</td><td style=\"text-align:center\">1/47 (0.0213)</td></tr><tr data-count=\"24\" data-wr=\"58.5\" data-best=\"0.0345\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F12%2F11\">水gbf</a></td><td style=\"text-align:center\">24</td><td style=\"text-align:center\">24-17 (58.5%)</td><td style=\"text-align:center\">1/29 (0.0345)</td></tr><tr data-count=\"23\" data-wr=\"52.5\" data-best=\"0.0263\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F12%2F11\">光gbf</a></td><td style=\"text-align:center\">23</td><td style=\"text-align:center\">21-19 (52.5%)</td><td style=\"text-align:center\">1/38 (0.0263)</td></tr><tr data-count=\"23\" data-wr=\"53.8\" data-best=\"0.0857\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F12%2F11\">五妹龙</a></td><td style=\"text-align:center\">23</td><td style=\"text-align:center\">21-18 (53.8%)</td><td style=\"text-align:center\">3/35 (0.0857)</td></tr><tr data-count=\"18\" data-wr=\"28.0\" data-best=\"0.1277\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F12%2F11\">风gbf</a></td><td style=\"text-align:center\">18</td><td style=\"text-align:center\">7-18 (28.0%)</td><td style=\"text-align:center\">6/47 (0.1277)</td></tr><tr data-count=\"9\" data-wr=\"53.3\" data-best=\"0.0833\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F12%2F11\">雷维翁皇</a></td><td style=\"text-align:center\">9</td><td style=\"text-align:center\">8-7 (53.3%)</td><td style=\"text-align:center\">1/12 (0.0833)</td></tr><tr data-count=\"8\" data-wr=\"45.5\" data-best=\"0.1250\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F12%2F11\">二妹法</a></td><td style=\"text-align:center\">8</td><td style=\"text-align:center\">5-6 (45.5%)</td><td style=\"text-align:center\">1/8 (0.1250)</td></tr><tr data-count=\"6\" data-wr=\"55.6\" data-best=\"0.0714\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F12%2F11\">学院法</a></td><td style=\"text-align:center\">6</td><td style=\"text-align:center\">5-4 (55.6%)</td><td style=\"text-align:center\">1/14 (0.0714)</td></tr><tr data-count=\"5\" data-wr=\"0.0\" data-best=\"0.1842\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F12%2F11\">火gbf</a></td><td style=\"text-align:center\">5</td><td style=\"text-align:center\">0-5 (0.0%)</td><td style=\"text-align:center\">7/38 (0.1842)</td></tr><tr data-count=\"3\" data-wr=\"83.3\" data-best=\"0.0286\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-058fd7f22075.html?scope=2026%2F12%2F11\">八狱法</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">5-1 (83.3%)</td><td style=\"text-align:center\">1/35 (0.0286)</td></tr><tr data-count=\"3\" data-wr=\"50.0\" data-best=\"0.1250\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F12%2F11\">守护教</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">2-2 (50.0%)</td><td style=\"text-align:center\">1/8 (0.1250)</td></tr><tr data-count=\"3\" data-wr=\"25.0\" data-best=\"0.2000\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F12%2F11\">金币皇</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">1-3 (25.0%)</td><td style=\"text-align:center\">2/10 (0.2000)</td></tr><tr data-count=\"2\" data-wr=\"75.0\" data-best=\"0.0435\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-bbc8f17f6035.html?scope=2026%2F12%2F11\">nc梦</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">3-1 (75.0%)</td><td style=\"text-align:center\">1/23 (0.0435)</td></tr><tr data-count=\"2\" data-wr=\"50.0\" data-best=\"0.1143\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-7459bf557907.html?scope=2026%2F12%2F11\">超越法</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">2-2 (50.0%)</td><td style=\"text-align:center\">4/35 (0.1143)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.1579\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F12%2F11\">风水gbf</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">6/38 (0.1579)</td></tr><tr data-count=\"2\" data-wr=\"33.3\" data-best=\"0.1818\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F12%2F11\">控教</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">1-2 (33.3%)</td><td style=\"text-align:center\">4/22 (0.1818)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.2414\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F12%2F11\">永火梦</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">7/29 (0.2414)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.3636\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F12%2F11\">哥布林梦</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">4/11 (0.3636)</td></tr><tr data-count=\"1\" data-wr=\"66.7\" data-best=\"0.0571\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F12%2F11\">土gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-1 (66.7%)</td><td style=\"text-align:center\">2/35 (0.0571)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.1000\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-9f7b929bf9b4.html?scope=2026%2F12%2F11\">水gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-0 (100.0%)</td><td style=\"text-align:center\">1/10 (0.1000)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.1667\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-826de03f0f61.html?scope=2026%2F12%2F11\">连击妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">3/18 (0.1667)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.1667\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F12%2F11\">水火gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">3/18 (0.1667)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.2222\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-e966f3ffc9bd.html?scope=2026%2F12%2F11\">小凤龙</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">4/18 (0.2222)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2500\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-87a84038db1f.html?scope=2026%2F12%2F11\">星星法</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/12 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.2500\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-b839e822b2c1.html?scope=2026%2F12%2F11\">透京妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">2/8 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2727\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F12%2F11\">大哥龙</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/11 (0.2727)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2727\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F12%2F11\">法术PCR</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/11 (0.2727)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3636\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-786184f4fedc.html?scope=2026%2F12%2F11\">哥布林妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/11 (0.3636)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3750\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-4347111b0e67.html?scope=2026%2F12%2F11\">人偶妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/8 (0.3750)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4000\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-c068a8ef6610.html?scope=2026%2F12%2F11\">纹章教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/10 (0.4000)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4118\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-dfb30b7dc558.html?scope=2026%2F12%2F11\">削手梦</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/17 (0.4118)</td></tr>",
-    "class_sections": "\n    <div class=\"class-section\" id=\"碧蓝幻想\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3f8fd1\">\n        <h2><span class=\"class-icon\">🐲</span> 碧蓝幻想</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">128 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 47</span>\n          <span class=\"stat-pill percent\">62.7%</span>\n          <span class=\"stat-pill archetypes\">8 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"true\">收起</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗gbf</b><em>54套 (42.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL11.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>24套 (18.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL01.jpg\" alt=\"光gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>光gbf</b><em>23套 (18.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风gbf</b><em>18套 (14.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL02.jpg\" alt=\"火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>火gbf</b><em>5套 (3.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风水gbf</b><em>2套 (1.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-091.jpg\" alt=\"土gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>土gbf</b><em>1套 (0.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL10.jpg\" alt=\"水火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水火gbf</b><em>1套 (0.8%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"龙族\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e67e22\">\n        <h2><span class=\"class-icon\">🐉</span> 龙族</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">25 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 10</span>\n          <span class=\"stat-pill percent\">12.3%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F12%2F11\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP15-SL15.jpg\" alt=\"五妹龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>五妹龙</b><em>23套 (92.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-e966f3ffc9bd.html?scope=2026%2F12%2F11\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"小凤龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>小凤龙</b><em>1套 (4.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F12%2F11\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"大哥龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>大哥龙</b><em>1套 (4.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"巫师\">\n      <div class=\"class-header\" style=\"border-left:5px solid #9b59b6\">\n        <h2><span class=\"class-icon\">🔮</span> 巫师</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">20 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 9</span>\n          <span class=\"stat-pill percent\">9.8%</span>\n          <span class=\"stat-pill archetypes\">5 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F12%2F11\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP15-SL11.jpg\" alt=\"二妹法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>二妹法</b><em>8套 (40.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F12%2F11\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP06-SL08.jpg\" alt=\"学院法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>学院法</b><em>6套 (30.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-058fd7f22075.html?scope=2026%2F12%2F11\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP19-SL10.jpg\" alt=\"八狱法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱法</b><em>3套 (15.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-7459bf557907.html?scope=2026%2F12%2F11\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP01-057.jpg\" alt=\"超越法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>超越法</b><em>2套 (10.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-87a84038db1f.html?scope=2026%2F12%2F11\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP11-035.jpg\" alt=\"星星法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>星星法</b><em>1套 (5.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"皇家护卫\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3498db\">\n        <h2><span class=\"class-icon\">⚔️</span> 皇家护卫</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">12 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 2</span>\n          <span class=\"stat-pill percent\">5.9%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F12%2F11\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP21-SL08.jpg\" alt=\"雷维翁皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>雷维翁皇</b><em>9套 (75.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F12%2F11\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP14-022.jpg\" alt=\"金币皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>金币皇</b><em>3套 (25.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"主教\">\n      <div class=\"class-header\" style=\"border-left:5px solid #f1c40f\">\n        <h2><span class=\"class-icon\">⛪</span> 主教</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">7 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 2</span>\n          <span class=\"stat-pill percent\">3.4%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F12%2F11\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL26.jpg\" alt=\"守护教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>守护教</b><em>3套 (42.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F12%2F11\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL24.jpg\" alt=\"控教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>控教</b><em>2套 (28.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-9f7b929bf9b4.html?scope=2026%2F12%2F11\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/CP05-SL21.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>1套 (14.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c068a8ef6610.html?scope=2026%2F12%2F11\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP20-093.jpg\" alt=\"纹章教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>纹章教</b><em>1套 (14.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"梦魇\">\n      <div class=\"class-header\" style=\"border-left:5px solid #2c3e50\">\n        <h2><span class=\"class-icon\">💀</span> 梦魇</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">7 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 1</span>\n          <span class=\"stat-pill percent\">3.4%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-bbc8f17f6035.html?scope=2026%2F12%2F11\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-399.jpg\" alt=\"nc梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>nc梦</b><em>2套 (28.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F12%2F11\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP14-SL16.jpg\" alt=\"永火梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>永火梦</b><em>2套 (28.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F12%2F11\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林梦</b><em>2套 (28.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-dfb30b7dc558.html?scope=2026%2F12%2F11\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP05-SL14.jpg\" alt=\"削手梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>削手梦</b><em>1套 (14.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"精灵\">\n      <div class=\"class-header\" style=\"border-left:5px solid #27ae60\">\n        <h2><span class=\"class-icon\">🍃</span> 精灵</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">4 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">2.0%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-826de03f0f61.html?scope=2026%2F12%2F11\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/ECP02-SL04.jpg\" alt=\"连击妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>连击妖</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b839e822b2c1.html?scope=2026%2F12%2F11\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP18-SL01.jpg\" alt=\"透京妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>透京妖</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-786184f4fedc.html?scope=2026%2F12%2F11\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林妖</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-4347111b0e67.html?scope=2026%2F12%2F11\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP16-U01.jpg\" alt=\"人偶妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>人偶妖</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"公主连结ReDive\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e91e63\">\n        <h2><span class=\"class-icon\">💎</span> 公主连结Re:Dive</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">1 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.5%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F12%2F11\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/CP04-U02.jpg\" alt=\"法术PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>法术PCR</b><em>1套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>",
+    "popular_rows": "<tr data-count=\"54\" data-wr=\"55.3\" data-best=\"0.0213\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F12%2F11\">暗gbf</a></td><td style=\"text-align:center\">54</td><td style=\"text-align:center\">52-42 (55.3%)</td><td style=\"text-align:center\">1/47 (0.0213)</td></tr><tr data-count=\"24\" data-wr=\"58.5\" data-best=\"0.0345\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F12%2F11\">水gbf</a></td><td style=\"text-align:center\">24</td><td style=\"text-align:center\">24-17 (58.5%)</td><td style=\"text-align:center\">1/29 (0.0345)</td></tr><tr data-count=\"23\" data-wr=\"52.5\" data-best=\"0.0263\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F12%2F11\">光gbf</a></td><td style=\"text-align:center\">23</td><td style=\"text-align:center\">21-19 (52.5%)</td><td style=\"text-align:center\">1/38 (0.0263)</td></tr><tr data-count=\"23\" data-wr=\"53.8\" data-best=\"0.0857\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F12%2F11\">五妹龙</a></td><td style=\"text-align:center\">23</td><td style=\"text-align:center\">21-18 (53.8%)</td><td style=\"text-align:center\">3/35 (0.0857)</td></tr><tr data-count=\"18\" data-wr=\"28.0\" data-best=\"0.1277\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F12%2F11\">风gbf</a></td><td style=\"text-align:center\">18</td><td style=\"text-align:center\">7-18 (28.0%)</td><td style=\"text-align:center\">6/47 (0.1277)</td></tr><tr data-count=\"9\" data-wr=\"53.3\" data-best=\"0.0833\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F12%2F11\">雷维翁皇</a></td><td style=\"text-align:center\">9</td><td style=\"text-align:center\">8-7 (53.3%)</td><td style=\"text-align:center\">1/12 (0.0833)</td></tr><tr data-count=\"8\" data-wr=\"45.5\" data-best=\"0.1250\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F12%2F11\">二妹法</a></td><td style=\"text-align:center\">8</td><td style=\"text-align:center\">5-6 (45.5%)</td><td style=\"text-align:center\">1/8 (0.1250)</td></tr><tr data-count=\"6\" data-wr=\"55.6\" data-best=\"0.0714\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F12%2F11\">学院法</a></td><td style=\"text-align:center\">6</td><td style=\"text-align:center\">5-4 (55.6%)</td><td style=\"text-align:center\">1/14 (0.0714)</td></tr><tr data-count=\"5\" data-wr=\"0.0\" data-best=\"0.1842\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F12%2F11\">火gbf</a></td><td style=\"text-align:center\">5</td><td style=\"text-align:center\">0-5 (0.0%)</td><td style=\"text-align:center\">7/38 (0.1842)</td></tr><tr data-count=\"4\" data-wr=\"66.7\" data-best=\"0.1000\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F12%2F11\">守护教</a></td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">4-2 (66.7%)</td><td style=\"text-align:center\">1/10 (0.1000)</td></tr><tr data-count=\"3\" data-wr=\"83.3\" data-best=\"0.0286\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-058fd7f22075.html?scope=2026%2F12%2F11\">八狱法</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">5-1 (83.3%)</td><td style=\"text-align:center\">1/35 (0.0286)</td></tr><tr data-count=\"3\" data-wr=\"25.0\" data-best=\"0.2000\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F12%2F11\">金币皇</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">1-3 (25.0%)</td><td style=\"text-align:center\">2/10 (0.2000)</td></tr><tr data-count=\"2\" data-wr=\"75.0\" data-best=\"0.0435\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-bbc8f17f6035.html?scope=2026%2F12%2F11\">nc梦</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">3-1 (75.0%)</td><td style=\"text-align:center\">1/23 (0.0435)</td></tr><tr data-count=\"2\" data-wr=\"50.0\" data-best=\"0.1143\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-7459bf557907.html?scope=2026%2F12%2F11\">超越法</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">2-2 (50.0%)</td><td style=\"text-align:center\">4/35 (0.1143)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.1579\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F12%2F11\">风水gbf</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">6/38 (0.1579)</td></tr><tr data-count=\"2\" data-wr=\"33.3\" data-best=\"0.1818\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F12%2F11\">控教</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">1-2 (33.3%)</td><td style=\"text-align:center\">4/22 (0.1818)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.2414\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F12%2F11\">永火梦</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">7/29 (0.2414)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.3636\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F12%2F11\">哥布林梦</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">4/11 (0.3636)</td></tr><tr data-count=\"1\" data-wr=\"66.7\" data-best=\"0.0571\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F12%2F11\">土gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-1 (66.7%)</td><td style=\"text-align:center\">2/35 (0.0571)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.1667\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-826de03f0f61.html?scope=2026%2F12%2F11\">连击妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">3/18 (0.1667)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.1667\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F12%2F11\">水火gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">3/18 (0.1667)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.2222\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-e966f3ffc9bd.html?scope=2026%2F12%2F11\">小凤龙</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">4/18 (0.2222)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2500\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-87a84038db1f.html?scope=2026%2F12%2F11\">星星法</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/12 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.2500\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-b839e822b2c1.html?scope=2026%2F12%2F11\">透京妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">2/8 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2727\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F12%2F11\">大哥龙</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/11 (0.2727)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2727\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F12%2F11\">法术PCR</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/11 (0.2727)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3636\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-786184f4fedc.html?scope=2026%2F12%2F11\">哥布林妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/11 (0.3636)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3750\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-4347111b0e67.html?scope=2026%2F12%2F11\">人偶妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/8 (0.3750)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4000\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-c068a8ef6610.html?scope=2026%2F12%2F11\">纹章教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/10 (0.4000)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4118\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-dfb30b7dc558.html?scope=2026%2F12%2F11\">削手梦</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/17 (0.4118)</td></tr>",
+    "class_sections": "\n    <div class=\"class-section\" id=\"碧蓝幻想\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3f8fd1\">\n        <h2><span class=\"class-icon\">🐲</span> 碧蓝幻想</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">128 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 47</span>\n          <span class=\"stat-pill percent\">62.7%</span>\n          <span class=\"stat-pill archetypes\">8 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"true\">收起</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗gbf</b><em>54套 (42.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL11.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>24套 (18.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL01.jpg\" alt=\"光gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>光gbf</b><em>23套 (18.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风gbf</b><em>18套 (14.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL02.jpg\" alt=\"火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>火gbf</b><em>5套 (3.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风水gbf</b><em>2套 (1.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-091.jpg\" alt=\"土gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>土gbf</b><em>1套 (0.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F12%2F11\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL10.jpg\" alt=\"水火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水火gbf</b><em>1套 (0.8%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"龙族\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e67e22\">\n        <h2><span class=\"class-icon\">🐉</span> 龙族</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">25 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 10</span>\n          <span class=\"stat-pill percent\">12.3%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F12%2F11\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP15-SL15.jpg\" alt=\"五妹龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>五妹龙</b><em>23套 (92.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-e966f3ffc9bd.html?scope=2026%2F12%2F11\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"小凤龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>小凤龙</b><em>1套 (4.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F12%2F11\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"大哥龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>大哥龙</b><em>1套 (4.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"巫师\">\n      <div class=\"class-header\" style=\"border-left:5px solid #9b59b6\">\n        <h2><span class=\"class-icon\">🔮</span> 巫师</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">20 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 9</span>\n          <span class=\"stat-pill percent\">9.8%</span>\n          <span class=\"stat-pill archetypes\">5 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F12%2F11\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP15-SL11.jpg\" alt=\"二妹法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>二妹法</b><em>8套 (40.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F12%2F11\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP06-SL08.jpg\" alt=\"学院法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>学院法</b><em>6套 (30.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-058fd7f22075.html?scope=2026%2F12%2F11\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP19-SL10.jpg\" alt=\"八狱法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱法</b><em>3套 (15.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-7459bf557907.html?scope=2026%2F12%2F11\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP01-057.jpg\" alt=\"超越法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>超越法</b><em>2套 (10.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-87a84038db1f.html?scope=2026%2F12%2F11\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP11-035.jpg\" alt=\"星星法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>星星法</b><em>1套 (5.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"皇家护卫\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3498db\">\n        <h2><span class=\"class-icon\">⚔️</span> 皇家护卫</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">12 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 2</span>\n          <span class=\"stat-pill percent\">5.9%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F12%2F11\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP21-SL08.jpg\" alt=\"雷维翁皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>雷维翁皇</b><em>9套 (75.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F12%2F11\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP14-022.jpg\" alt=\"金币皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>金币皇</b><em>3套 (25.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"主教\">\n      <div class=\"class-header\" style=\"border-left:5px solid #f1c40f\">\n        <h2><span class=\"class-icon\">⛪</span> 主教</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">7 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 2</span>\n          <span class=\"stat-pill percent\">3.4%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F12%2F11\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL26.jpg\" alt=\"守护教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>守护教</b><em>4套 (57.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F12%2F11\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL24.jpg\" alt=\"控教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>控教</b><em>2套 (28.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c068a8ef6610.html?scope=2026%2F12%2F11\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP20-093.jpg\" alt=\"纹章教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>纹章教</b><em>1套 (14.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"梦魇\">\n      <div class=\"class-header\" style=\"border-left:5px solid #2c3e50\">\n        <h2><span class=\"class-icon\">💀</span> 梦魇</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">7 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 1</span>\n          <span class=\"stat-pill percent\">3.4%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-bbc8f17f6035.html?scope=2026%2F12%2F11\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-399.jpg\" alt=\"nc梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>nc梦</b><em>2套 (28.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F12%2F11\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP14-SL16.jpg\" alt=\"永火梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>永火梦</b><em>2套 (28.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F12%2F11\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林梦</b><em>2套 (28.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-dfb30b7dc558.html?scope=2026%2F12%2F11\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP05-SL14.jpg\" alt=\"削手梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>削手梦</b><em>1套 (14.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"精灵\">\n      <div class=\"class-header\" style=\"border-left:5px solid #27ae60\">\n        <h2><span class=\"class-icon\">🍃</span> 精灵</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">4 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">2.0%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-826de03f0f61.html?scope=2026%2F12%2F11\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/ECP02-SL04.jpg\" alt=\"连击妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>连击妖</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b839e822b2c1.html?scope=2026%2F12%2F11\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP18-SL01.jpg\" alt=\"透京妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>透京妖</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-786184f4fedc.html?scope=2026%2F12%2F11\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林妖</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-4347111b0e67.html?scope=2026%2F12%2F11\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP19-008.jpg\" alt=\"人偶妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>人偶妖</b><em>1套 (25.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"公主连结ReDive\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e91e63\">\n        <h2><span class=\"class-icon\">💎</span> 公主连结Re:Dive</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">1 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.5%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F12%2F11\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/CP04-SP02.jpg\" alt=\"法术PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>法术PCR</b><em>1套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>",
     "nav_links": "<a href=\"#碧蓝幻想\">🐲 碧蓝幻想</a><a href=\"#龙族\">🐉 龙族</a><a href=\"#巫师\">🔮 巫师</a><a href=\"#皇家护卫\">⚔️ 皇家护卫</a><a href=\"#主教\">⛪ 主教</a><a href=\"#梦魇\">💀 梦魇</a><a href=\"#精灵\">🍃 精灵</a><a href=\"#公主连结ReDive\">💎 公主连结Re:Dive</a>"
   },
   "2026/12/04": {
@@ -2612,7 +3165,7 @@
         "itemStyle": {
           "color": "#e91e63"
         },
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       },
       {
         "name": "🏇 赛马娘",
@@ -2758,7 +3311,7 @@
     "top1_type_others_html": "<a class=\"others-chip\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F12%2F04\"><b>碧蓝幻想｜风水gbf</b><span>1套，最好成绩 1/23</span></a><a class=\"others-chip\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F12%2F04\"><b>碧蓝幻想｜水gbf</b><span>1套，最好成绩 1/19</span></a><a class=\"others-chip\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F12%2F04\"><b>巫师｜学院法</b><span>1套，最好成绩 1/18</span></a><a class=\"others-chip\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F12%2F04\"><b>碧蓝幻想｜土gbf</b><span>1套，最好成绩 1/18</span></a><a class=\"others-chip\" href=\"decktypes/decktype-1f231c2e06c0.html?scope=2026%2F12%2F04\"><b>碧蓝幻想｜暗风gbf</b><span>1套，最好成绩 1/17</span></a><a class=\"others-chip\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F12%2F04\"><b>巫师｜二妹法</b><span>1套，最好成绩 1/14</span></a><a class=\"others-chip\" href=\"decktypes/decktype-44ce1ca73386.html?scope=2026%2F12%2F04\"><b>精灵｜猎人妖</b><span>1套，最好成绩 1/8</span></a><a class=\"others-chip\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F12%2F04\"><b>主教｜守护教</b><span>1套，最好成绩 1/8</span></a><a class=\"others-chip\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F12%2F04\"><b>皇家护卫｜雷维翁皇</b><span>1套，最好成绩 1/8</span></a>",
     "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/12/04-2026/12/10共收录26场有效赛事、152套有排名记录的卡组，其中上位卡组152套、冠军卡组26套。从上位职业分布看，碧蓝幻想108套（71.1%）、巫师14套（9.2%）构成本范围的主要出场面，冠军侧则以碧蓝幻想19套（73.1%）、龙族2套（7.7%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」42套（27.6%，最好1/29）、碧蓝幻想「水gbf」19套（12.5%，最好1/19）、碧蓝幻想「光gbf」16套（10.5%，最好1/37）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「光gbf」，由ハセガワ使用，成绩为1/37，成绩系数0.0270。整体来看，前10%成绩卡组共有54套，占全部记录35.5%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。",
     "popular_rows": "<tr data-count=\"42\" data-wr=\"50.7\" data-best=\"0.0345\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F12%2F04\">暗gbf</a></td><td style=\"text-align:center\">42</td><td style=\"text-align:center\">34-33 (50.7%)</td><td style=\"text-align:center\">1/29 (0.0345)</td></tr><tr data-count=\"19\" data-wr=\"35.7\" data-best=\"0.0526\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F12%2F04\">水gbf</a></td><td style=\"text-align:center\">19</td><td style=\"text-align:center\">10-18 (35.7%)</td><td style=\"text-align:center\">1/19 (0.0526)</td></tr><tr data-count=\"16\" data-wr=\"63.6\" data-best=\"0.0270\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F12%2F04\">光gbf</a></td><td style=\"text-align:center\">16</td><td style=\"text-align:center\">21-12 (63.6%)</td><td style=\"text-align:center\">1/37 (0.0270)</td></tr><tr data-count=\"15\" data-wr=\"45.8\" data-best=\"0.0400\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F12%2F04\">风gbf</a></td><td style=\"text-align:center\">15</td><td style=\"text-align:center\">11-13 (45.8%)</td><td style=\"text-align:center\">1/25 (0.0400)</td></tr><tr data-count=\"11\" data-wr=\"33.3\" data-best=\"0.0714\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F12%2F04\">二妹法</a></td><td style=\"text-align:center\">11</td><td style=\"text-align:center\">5-10 (33.3%)</td><td style=\"text-align:center\">1/14 (0.0714)</td></tr><tr data-count=\"8\" data-wr=\"46.2\" data-best=\"0.0435\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F12%2F04\">风水gbf</a></td><td style=\"text-align:center\">8</td><td style=\"text-align:center\">6-7 (46.2%)</td><td style=\"text-align:center\">1/23 (0.0435)</td></tr><tr data-count=\"6\" data-wr=\"66.7\" data-best=\"0.0556\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F12%2F04\">五妹龙</a></td><td style=\"text-align:center\">6</td><td style=\"text-align:center\">8-4 (66.7%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"5\" data-wr=\"55.6\" data-best=\"0.1111\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F12%2F04\">雷维翁皇</a></td><td style=\"text-align:center\">5</td><td style=\"text-align:center\">5-4 (55.6%)</td><td style=\"text-align:center\">2/18 (0.1111)</td></tr><tr data-count=\"4\" data-wr=\"57.1\" data-best=\"0.0811\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F12%2F04\">守护教</a></td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">4-3 (57.1%)</td><td style=\"text-align:center\">3/37 (0.0811)</td></tr><tr data-count=\"4\" data-wr=\"33.3\" data-best=\"0.1111\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F12%2F04\">永火梦</a></td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">2-4 (33.3%)</td><td style=\"text-align:center\">3/27 (0.1111)</td></tr><tr data-count=\"3\" data-wr=\"75.0\" data-best=\"0.0556\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F12%2F04\">学院法</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">6-2 (75.0%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"3\" data-wr=\"57.1\" data-best=\"0.1053\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F12%2F04\">控教</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">4-3 (57.1%)</td><td style=\"text-align:center\">2/19 (0.1053)</td></tr><tr data-count=\"3\" data-wr=\"25.0\" data-best=\"0.1481\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F12%2F04\">火gbf</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">1-3 (25.0%)</td><td style=\"text-align:center\">4/27 (0.1481)</td></tr><tr data-count=\"2\" data-wr=\"75.0\" data-best=\"0.0588\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-1f231c2e06c0.html?scope=2026%2F12%2F04\">暗风gbf</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">3-1 (75.0%)</td><td style=\"text-align:center\">1/17 (0.0588)</td></tr><tr data-count=\"2\" data-wr=\"66.7\" data-best=\"0.1250\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-44ce1ca73386.html?scope=2026%2F12%2F04\">猎人妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">2-1 (66.7%)</td><td style=\"text-align:center\">1/8 (0.1250)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.4444\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F12%2F04\">水火gbf</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">8/18 (0.4444)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0556\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F12%2F04\">土gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">3-0 (100.0%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2174\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F12%2F04\">金币皇</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">5/23 (0.2174)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.2500\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F12%2F04\">法术PCR</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">2/8 (0.2500)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2727\"><td>赛马娘</td><td><a class=\"type-link\" href=\"decktypes/decktype-5a0677b37803.html?scope=2026%2F12%2F04\">横马</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">3/11 (0.2727)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2800\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-7a481475a6b5.html?scope=2026%2F12%2F04\">八狱梦</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/25 (0.2800)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3043\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F12%2F04\">大哥龙</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/23 (0.3043)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3200\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F12%2F04\">哥布林梦</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">8/25 (0.3200)</td></tr>",
-    "class_sections": "\n    <div class=\"class-section\" id=\"碧蓝幻想\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3f8fd1\">\n        <h2><span class=\"class-icon\">🐲</span> 碧蓝幻想</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">108 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 36</span>\n          <span class=\"stat-pill percent\">71.1%</span>\n          <span class=\"stat-pill archetypes\">9 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"true\">收起</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗gbf</b><em>42套 (38.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL11.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>19套 (17.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL01.jpg\" alt=\"光gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>光gbf</b><em>16套 (14.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风gbf</b><em>15套 (13.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风水gbf</b><em>8套 (7.4%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL02.jpg\" alt=\"火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>火gbf</b><em>3套 (2.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-1f231c2e06c0.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗风gbf</b><em>2套 (1.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL10.jpg\" alt=\"水火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水火gbf</b><em>2套 (1.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-091.jpg\" alt=\"土gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>土gbf</b><em>1套 (0.9%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"龙族\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e67e22\">\n        <h2><span class=\"class-icon\">🐉</span> 龙族</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">7 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 4</span>\n          <span class=\"stat-pill percent\">4.6%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F12%2F04\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP15-SL15.jpg\" alt=\"五妹龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>五妹龙</b><em>6套 (85.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F12%2F04\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"大哥龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>大哥龙</b><em>1套 (14.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"巫师\">\n      <div class=\"class-header\" style=\"border-left:5px solid #9b59b6\">\n        <h2><span class=\"class-icon\">🔮</span> 巫师</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">14 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 6</span>\n          <span class=\"stat-pill percent\">9.2%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F12%2F04\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP15-SL11.jpg\" alt=\"二妹法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>二妹法</b><em>11套 (78.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F12%2F04\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP06-SL08.jpg\" alt=\"学院法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>学院法</b><em>3套 (21.4%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"皇家护卫\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3498db\">\n        <h2><span class=\"class-icon\">⚔️</span> 皇家护卫</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">6 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 2</span>\n          <span class=\"stat-pill percent\">3.9%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F12%2F04\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP21-SL08.jpg\" alt=\"雷维翁皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>雷维翁皇</b><em>5套 (83.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F12%2F04\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP14-022.jpg\" alt=\"金币皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>金币皇</b><em>1套 (16.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"主教\">\n      <div class=\"class-header\" style=\"border-left:5px solid #f1c40f\">\n        <h2><span class=\"class-icon\">⛪</span> 主教</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">7 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 4</span>\n          <span class=\"stat-pill percent\">4.6%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F12%2F04\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL26.jpg\" alt=\"守护教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>守护教</b><em>4套 (57.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F12%2F04\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL24.jpg\" alt=\"控教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>控教</b><em>3套 (42.9%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"梦魇\">\n      <div class=\"class-header\" style=\"border-left:5px solid #2c3e50\">\n        <h2><span class=\"class-icon\">💀</span> 梦魇</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">6 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 1</span>\n          <span class=\"stat-pill percent\">3.9%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F12%2F04\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP14-SL16.jpg\" alt=\"永火梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>永火梦</b><em>4套 (66.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-7a481475a6b5.html?scope=2026%2F12%2F04\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP19-080.jpg\" alt=\"八狱梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱梦</b><em>1套 (16.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F12%2F04\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林梦</b><em>1套 (16.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"精灵\">\n      <div class=\"class-header\" style=\"border-left:5px solid #27ae60\">\n        <h2><span class=\"class-icon\">🍃</span> 精灵</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">2 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 1</span>\n          <span class=\"stat-pill percent\">1.3%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-44ce1ca73386.html?scope=2026%2F12%2F04\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP20-SL01.jpg\" alt=\"猎人妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>猎人妖</b><em>2套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"公主连结ReDive\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e91e63\">\n        <h2><span class=\"class-icon\">💎</span> 公主连结Re:Dive</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">1 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.7%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F12%2F04\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/CP04-U02.jpg\" alt=\"法术PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>法术PCR</b><em>1套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"赛马娘\">\n      <div class=\"class-header\" style=\"border-left:5px solid #8bd450\">\n        <h2><span class=\"class-icon\">🏇</span> 赛马娘</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">1 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.7%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-5a0677b37803.html?scope=2026%2F12%2F04\" style=\"border-color:#8bd450\"><img src=\"../../assets/cards/thumbs/ECP01-005.jpg\" alt=\"横马核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>横马</b><em>1套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>",
+    "class_sections": "\n    <div class=\"class-section\" id=\"碧蓝幻想\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3f8fd1\">\n        <h2><span class=\"class-icon\">🐲</span> 碧蓝幻想</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">108 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 36</span>\n          <span class=\"stat-pill percent\">71.1%</span>\n          <span class=\"stat-pill archetypes\">9 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"true\">收起</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗gbf</b><em>42套 (38.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL11.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>19套 (17.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL01.jpg\" alt=\"光gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>光gbf</b><em>16套 (14.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风gbf</b><em>15套 (13.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风水gbf</b><em>8套 (7.4%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL02.jpg\" alt=\"火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>火gbf</b><em>3套 (2.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-1f231c2e06c0.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗风gbf</b><em>2套 (1.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL10.jpg\" alt=\"水火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水火gbf</b><em>2套 (1.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F12%2F04\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-091.jpg\" alt=\"土gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>土gbf</b><em>1套 (0.9%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"龙族\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e67e22\">\n        <h2><span class=\"class-icon\">🐉</span> 龙族</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">7 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 4</span>\n          <span class=\"stat-pill percent\">4.6%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F12%2F04\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP15-SL15.jpg\" alt=\"五妹龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>五妹龙</b><em>6套 (85.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F12%2F04\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"大哥龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>大哥龙</b><em>1套 (14.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"巫师\">\n      <div class=\"class-header\" style=\"border-left:5px solid #9b59b6\">\n        <h2><span class=\"class-icon\">🔮</span> 巫师</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">14 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 6</span>\n          <span class=\"stat-pill percent\">9.2%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F12%2F04\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP15-SL11.jpg\" alt=\"二妹法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>二妹法</b><em>11套 (78.6%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F12%2F04\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP06-SL08.jpg\" alt=\"学院法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>学院法</b><em>3套 (21.4%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"皇家护卫\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3498db\">\n        <h2><span class=\"class-icon\">⚔️</span> 皇家护卫</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">6 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 2</span>\n          <span class=\"stat-pill percent\">3.9%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F12%2F04\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP21-SL08.jpg\" alt=\"雷维翁皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>雷维翁皇</b><em>5套 (83.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F12%2F04\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP14-022.jpg\" alt=\"金币皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>金币皇</b><em>1套 (16.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"主教\">\n      <div class=\"class-header\" style=\"border-left:5px solid #f1c40f\">\n        <h2><span class=\"class-icon\">⛪</span> 主教</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">7 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 4</span>\n          <span class=\"stat-pill percent\">4.6%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F12%2F04\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL26.jpg\" alt=\"守护教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>守护教</b><em>4套 (57.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F12%2F04\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL24.jpg\" alt=\"控教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>控教</b><em>3套 (42.9%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"梦魇\">\n      <div class=\"class-header\" style=\"border-left:5px solid #2c3e50\">\n        <h2><span class=\"class-icon\">💀</span> 梦魇</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">6 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 1</span>\n          <span class=\"stat-pill percent\">3.9%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F12%2F04\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP14-SL16.jpg\" alt=\"永火梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>永火梦</b><em>4套 (66.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-7a481475a6b5.html?scope=2026%2F12%2F04\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP19-080.jpg\" alt=\"八狱梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱梦</b><em>1套 (16.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F12%2F04\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林梦</b><em>1套 (16.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"精灵\">\n      <div class=\"class-header\" style=\"border-left:5px solid #27ae60\">\n        <h2><span class=\"class-icon\">🍃</span> 精灵</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">2 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 1</span>\n          <span class=\"stat-pill percent\">1.3%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-44ce1ca73386.html?scope=2026%2F12%2F04\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP20-SL01.jpg\" alt=\"猎人妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>猎人妖</b><em>2套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"公主连结ReDive\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e91e63\">\n        <h2><span class=\"class-icon\">💎</span> 公主连结Re:Dive</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">1 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.7%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F12%2F04\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/CP04-SP02.jpg\" alt=\"法术PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>法术PCR</b><em>1套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"赛马娘\">\n      <div class=\"class-header\" style=\"border-left:5px solid #8bd450\">\n        <h2><span class=\"class-icon\">🏇</span> 赛马娘</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">1 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.7%</span>\n          <span class=\"stat-pill archetypes\">1 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-5a0677b37803.html?scope=2026%2F12%2F04\" style=\"border-color:#8bd450\"><img src=\"../../assets/cards/thumbs/ECP01-005.jpg\" alt=\"横马核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>横马</b><em>1套 (100.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>",
     "nav_links": "<a href=\"#碧蓝幻想\">🐲 碧蓝幻想</a><a href=\"#龙族\">🐉 龙族</a><a href=\"#巫师\">🔮 巫师</a><a href=\"#皇家护卫\">⚔️ 皇家护卫</a><a href=\"#主教\">⛪ 主教</a><a href=\"#梦魇\">💀 梦魇</a><a href=\"#精灵\">🍃 精灵</a><a href=\"#公主连结ReDive\">💎 公主连结Re:Dive</a><a href=\"#赛马娘\">🏇 赛马娘</a>"
   },
   "2026/11/27": {
@@ -2831,7 +3384,7 @@
         "itemStyle": {
           "color": "#e91e63"
         },
-        "image": "../../assets/cards/CP04-U02.jpg"
+        "image": "../../assets/cards/CP04-SP02.jpg"
       }
     ],
     "top1_class_distribution": [
@@ -2975,13 +3528,13 @@
       }
     ],
     "type_other_count": 59,
-    "type_other_types": 23,
+    "type_other_types": 22,
     "top1_type_other_count": 6,
     "top1_type_other_types": 6,
     "top1_type_others_html": "<a class=\"others-chip\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F11%2F27\"><b>碧蓝幻想｜风水gbf</b><span>1套，最好成绩 1/53</span></a><a class=\"others-chip\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F11%2F27\"><b>皇家护卫｜金币皇</b><span>1套，最好成绩 1/27</span></a><a class=\"others-chip\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F11%2F27\"><b>梦魇｜永火梦</b><span>1套，最好成绩 1/22</span></a><a class=\"others-chip\" href=\"decktypes/decktype-2b0efb008539.html?scope=2026%2F11%2F27\"><b>皇家护卫｜天使皇</b><span>1套，最好成绩 1/18</span></a><a class=\"others-chip\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F11%2F27\"><b>巫师｜二妹法</b><span>1套，最好成绩 1/13</span></a><a class=\"others-chip\" href=\"decktypes/decktype-b9c3d7da07ee.html?scope=2026%2F11%2F27\"><b>主教｜节奏教</b><span>1套，最好成绩 1/11</span></a>",
     "scope_summary": "本周在周一早上9点完成最后一次数据统计后，2026/11/27-2026/12/03共收录32场有效赛事、216套有排名记录的卡组，其中上位卡组216套、冠军卡组34套。从上位职业分布看，碧蓝幻想137套（63.4%）、龙族21套（9.7%）构成本范围的主要出场面，冠军侧则以碧蓝幻想23套（67.6%）、皇家护卫4套（11.8%）表现最突出。卡组类型方面，碧蓝幻想「暗gbf」42套（19.4%，最好1/51）、碧蓝幻想「风gbf」30套（13.9%，最好2/53）、碧蓝幻想「水gbf」26套（12.0%，最好1/38）位居前列，说明环境核心集中在少数成熟体系。单套成绩最佳的是碧蓝幻想「风水gbf」，由ハセガワ使用，成绩为1/53，成绩系数0.0189。整体来看，前10%成绩卡组共有87套，占全部记录40.3%；后续应继续跟踪头部卡组占比变化，以及中小众类型是否能稳定进入高顺位。",
-    "popular_rows": "<tr data-count=\"42\" data-wr=\"59.0\" data-best=\"0.0196\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F11%2F27\">暗gbf</a></td><td style=\"text-align:center\">42</td><td style=\"text-align:center\">46-32 (59.0%)</td><td style=\"text-align:center\">1/51 (0.0196)</td></tr><tr data-count=\"30\" data-wr=\"58.2\" data-best=\"0.0377\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F11%2F27\">风gbf</a></td><td style=\"text-align:center\">30</td><td style=\"text-align:center\">32-23 (58.2%)</td><td style=\"text-align:center\">2/53 (0.0377)</td></tr><tr data-count=\"26\" data-wr=\"42.5\" data-best=\"0.0263\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F11%2F27\">水gbf</a></td><td style=\"text-align:center\">26</td><td style=\"text-align:center\">17-23 (42.5%)</td><td style=\"text-align:center\">1/38 (0.0263)</td></tr><tr data-count=\"24\" data-wr=\"45.0\" data-best=\"0.0526\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F11%2F27\">光gbf</a></td><td style=\"text-align:center\">24</td><td style=\"text-align:center\">18-22 (45.0%)</td><td style=\"text-align:center\">1/19 (0.0526)</td></tr><tr data-count=\"20\" data-wr=\"52.9\" data-best=\"0.0250\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F11%2F27\">五妹龙</a></td><td style=\"text-align:center\">20</td><td style=\"text-align:center\">18-16 (52.9%)</td><td style=\"text-align:center\">1/40 (0.0250)</td></tr><tr data-count=\"15\" data-wr=\"50.0\" data-best=\"0.0455\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F11%2F27\">雷维翁皇</a></td><td style=\"text-align:center\">15</td><td style=\"text-align:center\">13-13 (50.0%)</td><td style=\"text-align:center\">1/22 (0.0455)</td></tr><tr data-count=\"7\" data-wr=\"36.4\" data-best=\"0.0870\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F11%2F27\">守护教</a></td><td style=\"text-align:center\">7</td><td style=\"text-align:center\">4-7 (36.4%)</td><td style=\"text-align:center\">2/23 (0.0870)</td></tr><tr data-count=\"7\" data-wr=\"30.0\" data-best=\"0.1111\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F11%2F27\">土gbf</a></td><td style=\"text-align:center\">7</td><td style=\"text-align:center\">3-7 (30.0%)</td><td style=\"text-align:center\">3/27 (0.1111)</td></tr><tr data-count=\"6\" data-wr=\"54.5\" data-best=\"0.0189\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F11%2F27\">风水gbf</a></td><td style=\"text-align:center\">6</td><td style=\"text-align:center\">6-5 (54.5%)</td><td style=\"text-align:center\">1/53 (0.0189)</td></tr><tr data-count=\"5\" data-wr=\"55.6\" data-best=\"0.0392\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F11%2F27\">二妹法</a></td><td style=\"text-align:center\">5</td><td style=\"text-align:center\">5-4 (55.6%)</td><td style=\"text-align:center\">2/51 (0.0392)</td></tr><tr data-count=\"5\" data-wr=\"16.7\" data-best=\"0.2000\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F11%2F27\">哥布林梦</a></td><td style=\"text-align:center\">5</td><td style=\"text-align:center\">1-5 (16.7%)</td><td style=\"text-align:center\">2/10 (0.2000)</td></tr><tr data-count=\"3\" data-wr=\"60.0\" data-best=\"0.0370\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F11%2F27\">金币皇</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">3-2 (60.0%)</td><td style=\"text-align:center\">1/27 (0.0370)</td></tr><tr data-count=\"3\" data-wr=\"66.7\" data-best=\"0.0455\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F11%2F27\">永火梦</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">4-2 (66.7%)</td><td style=\"text-align:center\">1/22 (0.0455)</td></tr><tr data-count=\"3\" data-wr=\"40.0\" data-best=\"0.0566\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F11%2F27\">学院法</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">2-3 (40.0%)</td><td style=\"text-align:center\">3/53 (0.0566)</td></tr><tr data-count=\"3\" data-wr=\"25.0\" data-best=\"0.0755\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F11%2F27\">控教</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">1-3 (25.0%)</td><td style=\"text-align:center\">4/53 (0.0755)</td></tr><tr data-count=\"3\" data-wr=\"25.0\" data-best=\"0.1522\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-058fd7f22075.html?scope=2026%2F11%2F27\">八狱法</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">1-3 (25.0%)</td><td style=\"text-align:center\">7/46 (0.1522)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.2778\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-44ce1ca73386.html?scope=2026%2F11%2F27\">猎人妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">5/18 (0.2778)</td></tr><tr data-count=\"1\" data-wr=\"66.7\" data-best=\"0.0500\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-217b5e054fbc.html?scope=2026%2F11%2F27\">妖精妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-1 (66.7%)</td><td style=\"text-align:center\">2/40 (0.0500)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0556\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-2b0efb008539.html?scope=2026%2F11%2F27\">天使皇</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">3-0 (100.0%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0909\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9c3d7da07ee.html?scope=2026%2F11%2F27\">节奏教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-0 (100.0%)</td><td style=\"text-align:center\">1/11 (0.0909)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.1750\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-4347111b0e67.html?scope=2026%2F11%2F27\">人偶妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/40 (0.1750)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.1818\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-826de03f0f61.html?scope=2026%2F11%2F27\">连击妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">2/11 (0.1818)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2857\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F11%2F27\">法术PCR</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/14 (0.2857)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3077\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-754c9f89f7d7.html?scope=2026%2F11%2F27\">耶拉教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/13 (0.3077)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3182\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F11%2F27\">火gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/22 (0.3182)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3636\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-9f7b929bf9b4.html?scope=2026%2F11%2F27\">水gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/11 (0.3636)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3636\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F11%2F27\">大哥龙</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">8/22 (0.3636)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4000\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-bfb6320cd8c6.html?scope=2026%2F11%2F27\">跳费PCR</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/10 (0.4000)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4211\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F11%2F27\">水火gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">8/19 (0.4211)</td></tr>",
-    "class_sections": "\n    <div class=\"class-section\" id=\"碧蓝幻想\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3f8fd1\">\n        <h2><span class=\"class-icon\">🐲</span> 碧蓝幻想</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">137 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 59</span>\n          <span class=\"stat-pill percent\">63.4%</span>\n          <span class=\"stat-pill archetypes\">8 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"true\">收起</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗gbf</b><em>42套 (30.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风gbf</b><em>30套 (21.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL11.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>26套 (19.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL01.jpg\" alt=\"光gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>光gbf</b><em>24套 (17.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-091.jpg\" alt=\"土gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>土gbf</b><em>7套 (5.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风水gbf</b><em>6套 (4.4%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL02.jpg\" alt=\"火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>火gbf</b><em>1套 (0.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL10.jpg\" alt=\"水火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水火gbf</b><em>1套 (0.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"龙族\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e67e22\">\n        <h2><span class=\"class-icon\">🐉</span> 龙族</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">21 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 8</span>\n          <span class=\"stat-pill percent\">9.7%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F11%2F27\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP15-SL15.jpg\" alt=\"五妹龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>五妹龙</b><em>20套 (95.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F11%2F27\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"大哥龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>大哥龙</b><em>1套 (4.8%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"巫师\">\n      <div class=\"class-header\" style=\"border-left:5px solid #9b59b6\">\n        <h2><span class=\"class-icon\">🔮</span> 巫师</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">11 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 5</span>\n          <span class=\"stat-pill percent\">5.1%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F11%2F27\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP15-SL11.jpg\" alt=\"二妹法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>二妹法</b><em>5套 (45.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F11%2F27\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP06-SL08.jpg\" alt=\"学院法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>学院法</b><em>3套 (27.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-058fd7f22075.html?scope=2026%2F11%2F27\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP19-SL10.jpg\" alt=\"八狱法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱法</b><em>3套 (27.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"皇家护卫\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3498db\">\n        <h2><span class=\"class-icon\">⚔️</span> 皇家护卫</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">19 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 8</span>\n          <span class=\"stat-pill percent\">8.8%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F11%2F27\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP21-SL08.jpg\" alt=\"雷维翁皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>雷维翁皇</b><em>15套 (78.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F11%2F27\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP14-022.jpg\" alt=\"金币皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>金币皇</b><em>3套 (15.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-2b0efb008539.html?scope=2026%2F11%2F27\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP09-106.jpg\" alt=\"天使皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>天使皇</b><em>1套 (5.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"主教\">\n      <div class=\"class-header\" style=\"border-left:5px solid #f1c40f\">\n        <h2><span class=\"class-icon\">⛪</span> 主教</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">13 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 4</span>\n          <span class=\"stat-pill percent\">6.0%</span>\n          <span class=\"stat-pill archetypes\">5 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F11%2F27\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL26.jpg\" alt=\"守护教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>守护教</b><em>7套 (53.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F11%2F27\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL24.jpg\" alt=\"控教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>控教</b><em>3套 (23.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9c3d7da07ee.html?scope=2026%2F11%2F27\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/PR-415.jpg\" alt=\"节奏教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>节奏教</b><em>1套 (7.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-754c9f89f7d7.html?scope=2026%2F11%2F27\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP18-100.jpg\" alt=\"耶拉教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>耶拉教</b><em>1套 (7.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-9f7b929bf9b4.html?scope=2026%2F11%2F27\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/CP05-SL21.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>1套 (7.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"梦魇\">\n      <div class=\"class-header\" style=\"border-left:5px solid #2c3e50\">\n        <h2><span class=\"class-icon\">💀</span> 梦魇</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">8 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 1</span>\n          <span class=\"stat-pill percent\">3.7%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F11%2F27\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林梦</b><em>5套 (62.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F11%2F27\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP14-SL16.jpg\" alt=\"永火梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>永火梦</b><em>3套 (37.5%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"精灵\">\n      <div class=\"class-header\" style=\"border-left:5px solid #27ae60\">\n        <h2><span class=\"class-icon\">🍃</span> 精灵</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">5 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 2</span>\n          <span class=\"stat-pill percent\">2.3%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-44ce1ca73386.html?scope=2026%2F11%2F27\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP20-SL01.jpg\" alt=\"猎人妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>猎人妖</b><em>2套 (40.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-217b5e054fbc.html?scope=2026%2F11%2F27\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP16-SL01.jpg\" alt=\"妖精妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>妖精妖</b><em>1套 (20.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-4347111b0e67.html?scope=2026%2F11%2F27\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP16-U01.jpg\" alt=\"人偶妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>人偶妖</b><em>1套 (20.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-826de03f0f61.html?scope=2026%2F11%2F27\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/ECP02-SL04.jpg\" alt=\"连击妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>连击妖</b><em>1套 (20.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"公主连结ReDive\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e91e63\">\n        <h2><span class=\"class-icon\">💎</span> 公主连结Re:Dive</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">2 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.9%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F11%2F27\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/CP04-U02.jpg\" alt=\"法术PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>法术PCR</b><em>1套 (50.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bfb6320cd8c6.html?scope=2026%2F11%2F27\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/PR-505.jpg\" alt=\"跳费PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>跳费PCR</b><em>1套 (50.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>",
+    "popular_rows": "<tr data-count=\"42\" data-wr=\"59.0\" data-best=\"0.0196\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F11%2F27\">暗gbf</a></td><td style=\"text-align:center\">42</td><td style=\"text-align:center\">46-32 (59.0%)</td><td style=\"text-align:center\">1/51 (0.0196)</td></tr><tr data-count=\"30\" data-wr=\"58.2\" data-best=\"0.0377\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F11%2F27\">风gbf</a></td><td style=\"text-align:center\">30</td><td style=\"text-align:center\">32-23 (58.2%)</td><td style=\"text-align:center\">2/53 (0.0377)</td></tr><tr data-count=\"26\" data-wr=\"42.5\" data-best=\"0.0263\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F11%2F27\">水gbf</a></td><td style=\"text-align:center\">26</td><td style=\"text-align:center\">17-23 (42.5%)</td><td style=\"text-align:center\">1/38 (0.0263)</td></tr><tr data-count=\"24\" data-wr=\"45.0\" data-best=\"0.0526\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F11%2F27\">光gbf</a></td><td style=\"text-align:center\">24</td><td style=\"text-align:center\">18-22 (45.0%)</td><td style=\"text-align:center\">1/19 (0.0526)</td></tr><tr data-count=\"20\" data-wr=\"52.9\" data-best=\"0.0250\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F11%2F27\">五妹龙</a></td><td style=\"text-align:center\">20</td><td style=\"text-align:center\">18-16 (52.9%)</td><td style=\"text-align:center\">1/40 (0.0250)</td></tr><tr data-count=\"15\" data-wr=\"50.0\" data-best=\"0.0455\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F11%2F27\">雷维翁皇</a></td><td style=\"text-align:center\">15</td><td style=\"text-align:center\">13-13 (50.0%)</td><td style=\"text-align:center\">1/22 (0.0455)</td></tr><tr data-count=\"8\" data-wr=\"33.3\" data-best=\"0.0870\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F11%2F27\">守护教</a></td><td style=\"text-align:center\">8</td><td style=\"text-align:center\">4-8 (33.3%)</td><td style=\"text-align:center\">2/23 (0.0870)</td></tr><tr data-count=\"7\" data-wr=\"30.0\" data-best=\"0.1111\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F11%2F27\">土gbf</a></td><td style=\"text-align:center\">7</td><td style=\"text-align:center\">3-7 (30.0%)</td><td style=\"text-align:center\">3/27 (0.1111)</td></tr><tr data-count=\"6\" data-wr=\"54.5\" data-best=\"0.0189\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F11%2F27\">风水gbf</a></td><td style=\"text-align:center\">6</td><td style=\"text-align:center\">6-5 (54.5%)</td><td style=\"text-align:center\">1/53 (0.0189)</td></tr><tr data-count=\"5\" data-wr=\"55.6\" data-best=\"0.0392\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F11%2F27\">二妹法</a></td><td style=\"text-align:center\">5</td><td style=\"text-align:center\">5-4 (55.6%)</td><td style=\"text-align:center\">2/51 (0.0392)</td></tr><tr data-count=\"5\" data-wr=\"16.7\" data-best=\"0.2000\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F11%2F27\">哥布林梦</a></td><td style=\"text-align:center\">5</td><td style=\"text-align:center\">1-5 (16.7%)</td><td style=\"text-align:center\">2/10 (0.2000)</td></tr><tr data-count=\"3\" data-wr=\"60.0\" data-best=\"0.0370\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F11%2F27\">金币皇</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">3-2 (60.0%)</td><td style=\"text-align:center\">1/27 (0.0370)</td></tr><tr data-count=\"3\" data-wr=\"66.7\" data-best=\"0.0455\"><td>梦魇</td><td><a class=\"type-link\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F11%2F27\">永火梦</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">4-2 (66.7%)</td><td style=\"text-align:center\">1/22 (0.0455)</td></tr><tr data-count=\"3\" data-wr=\"40.0\" data-best=\"0.0566\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F11%2F27\">学院法</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">2-3 (40.0%)</td><td style=\"text-align:center\">3/53 (0.0566)</td></tr><tr data-count=\"3\" data-wr=\"25.0\" data-best=\"0.0755\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F11%2F27\">控教</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">1-3 (25.0%)</td><td style=\"text-align:center\">4/53 (0.0755)</td></tr><tr data-count=\"3\" data-wr=\"25.0\" data-best=\"0.1522\"><td>巫师</td><td><a class=\"type-link\" href=\"decktypes/decktype-058fd7f22075.html?scope=2026%2F11%2F27\">八狱法</a></td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">1-3 (25.0%)</td><td style=\"text-align:center\">7/46 (0.1522)</td></tr><tr data-count=\"2\" data-wr=\"0.0\" data-best=\"0.2778\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-44ce1ca73386.html?scope=2026%2F11%2F27\">猎人妖</a></td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">0-2 (0.0%)</td><td style=\"text-align:center\">5/18 (0.2778)</td></tr><tr data-count=\"1\" data-wr=\"66.7\" data-best=\"0.0500\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-217b5e054fbc.html?scope=2026%2F11%2F27\">妖精妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-1 (66.7%)</td><td style=\"text-align:center\">2/40 (0.0500)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0556\"><td>皇家护卫</td><td><a class=\"type-link\" href=\"decktypes/decktype-2b0efb008539.html?scope=2026%2F11%2F27\">天使皇</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">3-0 (100.0%)</td><td style=\"text-align:center\">1/18 (0.0556)</td></tr><tr data-count=\"1\" data-wr=\"100.0\" data-best=\"0.0909\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-b9c3d7da07ee.html?scope=2026%2F11%2F27\">节奏教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">2-0 (100.0%)</td><td style=\"text-align:center\">1/11 (0.0909)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.1750\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-4347111b0e67.html?scope=2026%2F11%2F27\">人偶妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/40 (0.1750)</td></tr><tr data-count=\"1\" data-wr=\"50.0\" data-best=\"0.1818\"><td>精灵</td><td><a class=\"type-link\" href=\"decktypes/decktype-826de03f0f61.html?scope=2026%2F11%2F27\">连击妖</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">1-1 (50.0%)</td><td style=\"text-align:center\">2/11 (0.1818)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.2857\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F11%2F27\">法术PCR</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/14 (0.2857)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3077\"><td>主教</td><td><a class=\"type-link\" href=\"decktypes/decktype-754c9f89f7d7.html?scope=2026%2F11%2F27\">耶拉教</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/13 (0.3077)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3182\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F11%2F27\">火gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">7/22 (0.3182)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.3636\"><td>龙族</td><td><a class=\"type-link\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F11%2F27\">大哥龙</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">8/22 (0.3636)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4000\"><td>公主连结Re:Dive</td><td><a class=\"type-link\" href=\"decktypes/decktype-bfb6320cd8c6.html?scope=2026%2F11%2F27\">跳费PCR</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">4/10 (0.4000)</td></tr><tr data-count=\"1\" data-wr=\"0.0\" data-best=\"0.4211\"><td>碧蓝幻想</td><td><a class=\"type-link\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F11%2F27\">水火gbf</a></td><td style=\"text-align:center\">1</td><td style=\"text-align:center\">0-1 (0.0%)</td><td style=\"text-align:center\">8/19 (0.4211)</td></tr>",
+    "class_sections": "\n    <div class=\"class-section\" id=\"碧蓝幻想\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3f8fd1\">\n        <h2><span class=\"class-icon\">🐲</span> 碧蓝幻想</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">137 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 59</span>\n          <span class=\"stat-pill percent\">63.4%</span>\n          <span class=\"stat-pill archetypes\">8 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"true\">收起</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-99ca9d5f3c13.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL19.jpg\" alt=\"暗gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>暗gbf</b><em>42套 (30.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-94d56da6fdf5.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风gbf</b><em>30套 (21.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-acdd830042ac.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL11.jpg\" alt=\"水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水gbf</b><em>26套 (19.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-c8c31a762ed2.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL01.jpg\" alt=\"光gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>光gbf</b><em>24套 (17.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-313c6e6a9522.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-091.jpg\" alt=\"土gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>土gbf</b><em>7套 (5.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-186a790847f6.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL03.jpg\" alt=\"风水gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>风水gbf</b><em>6套 (4.4%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-a5b6cb81a5c2.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL02.jpg\" alt=\"火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>火gbf</b><em>1套 (0.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-68652bfd1f96.html?scope=2026%2F11%2F27\" style=\"border-color:#3f8fd1\"><img src=\"../../assets/cards/thumbs/CP05-SL10.jpg\" alt=\"水火gbf核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>水火gbf</b><em>1套 (0.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"龙族\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e67e22\">\n        <h2><span class=\"class-icon\">🐉</span> 龙族</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">21 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 8</span>\n          <span class=\"stat-pill percent\">9.7%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-7e3b69cd0c30.html?scope=2026%2F11%2F27\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP15-SL15.jpg\" alt=\"五妹龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>五妹龙</b><em>20套 (95.2%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-cd6d71f47cfb.html?scope=2026%2F11%2F27\" style=\"border-color:#e67e22\"><img src=\"../../assets/cards/thumbs/BP16-SL15.jpg\" alt=\"大哥龙核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>大哥龙</b><em>1套 (4.8%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"巫师\">\n      <div class=\"class-header\" style=\"border-left:5px solid #9b59b6\">\n        <h2><span class=\"class-icon\">🔮</span> 巫师</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">11 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 5</span>\n          <span class=\"stat-pill percent\">5.1%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f04045f27752.html?scope=2026%2F11%2F27\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP15-SL11.jpg\" alt=\"二妹法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>二妹法</b><em>5套 (45.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9263fb83a8a.html?scope=2026%2F11%2F27\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP06-SL08.jpg\" alt=\"学院法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>学院法</b><em>3套 (27.3%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-058fd7f22075.html?scope=2026%2F11%2F27\" style=\"border-color:#9b59b6\"><img src=\"../../assets/cards/thumbs/BP19-SL10.jpg\" alt=\"八狱法核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>八狱法</b><em>3套 (27.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"皇家护卫\">\n      <div class=\"class-header\" style=\"border-left:5px solid #3498db\">\n        <h2><span class=\"class-icon\">⚔️</span> 皇家护卫</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">19 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 8</span>\n          <span class=\"stat-pill percent\">8.8%</span>\n          <span class=\"stat-pill archetypes\">3 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-593b0d7a6099.html?scope=2026%2F11%2F27\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP21-SL08.jpg\" alt=\"雷维翁皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>雷维翁皇</b><em>15套 (78.9%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bab8fae9b582.html?scope=2026%2F11%2F27\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP14-022.jpg\" alt=\"金币皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>金币皇</b><em>3套 (15.8%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-2b0efb008539.html?scope=2026%2F11%2F27\" style=\"border-color:#3498db\"><img src=\"../../assets/cards/thumbs/BP09-106.jpg\" alt=\"天使皇核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>天使皇</b><em>1套 (5.3%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"主教\">\n      <div class=\"class-header\" style=\"border-left:5px solid #f1c40f\">\n        <h2><span class=\"class-icon\">⛪</span> 主教</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">13 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 4</span>\n          <span class=\"stat-pill percent\">6.0%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-75396de72bcf.html?scope=2026%2F11%2F27\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL26.jpg\" alt=\"守护教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>守护教</b><em>8套 (61.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-da0c322184a8.html?scope=2026%2F11%2F27\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP15-SL24.jpg\" alt=\"控教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>控教</b><em>3套 (23.1%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-b9c3d7da07ee.html?scope=2026%2F11%2F27\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/PR-415.jpg\" alt=\"节奏教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>节奏教</b><em>1套 (7.7%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-754c9f89f7d7.html?scope=2026%2F11%2F27\" style=\"border-color:#f1c40f\"><img src=\"../../assets/cards/thumbs/BP18-100.jpg\" alt=\"耶拉教核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>耶拉教</b><em>1套 (7.7%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"梦魇\">\n      <div class=\"class-header\" style=\"border-left:5px solid #2c3e50\">\n        <h2><span class=\"class-icon\">💀</span> 梦魇</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">8 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 1</span>\n          <span class=\"stat-pill percent\">3.7%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-f0af484e4c57.html?scope=2026%2F11%2F27\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/PR-310.jpg\" alt=\"哥布林梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>哥布林梦</b><em>5套 (62.5%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-71c5492994cc.html?scope=2026%2F11%2F27\" style=\"border-color:#2c3e50\"><img src=\"../../assets/cards/thumbs/BP14-SL16.jpg\" alt=\"永火梦核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>永火梦</b><em>3套 (37.5%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"精灵\">\n      <div class=\"class-header\" style=\"border-left:5px solid #27ae60\">\n        <h2><span class=\"class-icon\">🍃</span> 精灵</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">5 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 2</span>\n          <span class=\"stat-pill percent\">2.3%</span>\n          <span class=\"stat-pill archetypes\">4 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-44ce1ca73386.html?scope=2026%2F11%2F27\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP20-SL01.jpg\" alt=\"猎人妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>猎人妖</b><em>2套 (40.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-217b5e054fbc.html?scope=2026%2F11%2F27\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP16-SL01.jpg\" alt=\"妖精妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>妖精妖</b><em>1套 (20.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-4347111b0e67.html?scope=2026%2F11%2F27\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/BP19-008.jpg\" alt=\"人偶妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>人偶妖</b><em>1套 (20.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-826de03f0f61.html?scope=2026%2F11%2F27\" style=\"border-color:#27ae60\"><img src=\"../../assets/cards/thumbs/ECP02-SL04.jpg\" alt=\"连击妖核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>连击妖</b><em>1套 (20.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>\n    <div class=\"class-section is-collapsed\" id=\"公主连结ReDive\">\n      <div class=\"class-header\" style=\"border-left:5px solid #e91e63\">\n        <h2><span class=\"class-icon\">💎</span> 公主连结Re:Dive</h2>\n        <div class=\"class-stats\">\n          <span class=\"stat-pill\">2 套卡组</span>\n          <span class=\"stat-pill top10\">前10%: 0</span>\n          <span class=\"stat-pill percent\">0.9%</span>\n          <span class=\"stat-pill archetypes\">2 种卡组</span>\n          <button class=\"toggle-btn\" type=\"button\" aria-expanded=\"false\">展开</button>\n        </div>\n      </div>\n      <div class=\"class-content\">\n        <div class=\"archetype-summary\"><a class=\"archetype-tag\" href=\"decktypes/decktype-deb2d8e95565.html?scope=2026%2F11%2F27\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/CP04-SP02.jpg\" alt=\"法术PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>法术PCR</b><em>1套 (50.0%)</em><span>点击查看卡组详情</span></span></a><a class=\"archetype-tag\" href=\"decktypes/decktype-bfb6320cd8c6.html?scope=2026%2F11%2F27\" style=\"border-color:#e91e63\"><img src=\"../../assets/cards/thumbs/PR-505.jpg\" alt=\"跳费PCR核心卡\" loading=\"lazy\" decoding=\"async\"><span class=\"archetype-tag-body\"><b>跳费PCR</b><em>1套 (50.0%)</em><span>点击查看卡组详情</span></span></a></div>\n      </div>\n    </div>",
     "nav_links": "<a href=\"#碧蓝幻想\">🐲 碧蓝幻想</a><a href=\"#龙族\">🐉 龙族</a><a href=\"#巫师\">🔮 巫师</a><a href=\"#皇家护卫\">⚔️ 皇家护卫</a><a href=\"#主教\">⛪ 主教</a><a href=\"#梦魇\">💀 梦魇</a><a href=\"#精灵\">🍃 精灵</a><a href=\"#公主连结ReDive\">💎 公主连结Re:Dive</a>"
   }
 };
