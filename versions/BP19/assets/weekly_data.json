@@ -173,7 +173,7 @@
       },
       {
         "name": "精灵｜人偶妖",
-        "value": 38,
+        "value": 37,
         "link": "decktypes/decktype-4347111b0e67.html",
         "image": "../../assets/cards/BP19-008.jpg"
       },
@@ -370,6 +370,12 @@
         "image": "../../assets/cards/BP01-SL02.jpg"
       },
       {
+        "name": "精灵｜连击人偶妖",
+        "value": 2,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
+      },
+      {
         "name": "精灵｜法术妖",
         "value": 2,
         "link": "decktypes/decktype-092822144f93.html",
@@ -416,12 +422,6 @@
         "value": 1,
         "link": "decktypes/decktype-d93287d60ff1.html",
         "image": "../../assets/cards/PR-343.jpg"
-      },
-      {
-        "name": "精灵｜连击人偶妖",
-        "value": 1,
-        "link": "decktypes/decktype-159e13c8ed5d.html",
-        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "巫师｜消失法",
@@ -2627,7 +2627,7 @@
       },
       {
         "name": "精灵｜人偶妖",
-        "value": 7,
+        "value": 6,
         "link": "decktypes/decktype-4347111b0e67.html",
         "image": "../../assets/cards/BP19-008.jpg"
       },
@@ -2732,6 +2732,12 @@
         "value": 1,
         "link": "decktypes/decktype-ed7dbad0b4d0.html",
         "image": "../../assets/cards/BP07-SL04.jpg"
+      },
+      {
+        "name": "精灵｜连击人偶妖",
+        "value": 1,
+        "link": "decktypes/decktype-159e13c8ed5d.html",
+        "image": "../../assets/cards/ECP02-SL04.jpg"
       },
       {
         "name": "公主连结Re:Dive｜涅妃PCR",
